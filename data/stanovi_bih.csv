@@ -1,0 +1,1541 @@
+id_oglasa,grad,kvadratura,broj_soba,sprat,godina_izgradnje,lift,parking,balkon,stanje,grijanje,cijena_km
+21943395,Sarajevo ,74.8,3,1,2025.0,Da,Ne,Ne,Novogradnja,Struja,274000 KM
+67400168,bijeljina,64.8,2,4. sprat,,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,141000
+67684621,Banja Luka,76.0,3,10,1967.0,Da,Ne,Da,Za renoviranje,Struja,159.000 KM
+47741298,mostar,67.8,2,8,1982.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),210000
+21023048,Bihac,82.5,3,11,2005.0,Da,Ne,Da,Za renoviranje,Plin,135000
+37491532,Bihać,55.0,2,9. sprat,1950.0,Da,Ne,Da,Renoviran,Centralno (gradsko),105.000 KM
+29570187,mostar,78.9,3,Suteren,2013.0,,Ne,Da,Uobičajeno,Plin,182000
+69335763,Sarajevo,96.6,4,3,1968.0,Ne,Da,,Uobičajeno,Centralno (gradsko),317.000 KM
+37047525,Bijeljina,88.4,3,7,1974.0,Da,Ne,Ne,Uobičajeno,Struja,150000 KM
+44068243,Bihać,47.8,2,Suteren,1984.0,Ne,Ne,Da,Uobičajeno,Struja,75.000 KM
+33518429,vitez,,3,2. sprat,2005.0,Ne,Da,,Renoviran,Centralno (gradsko),165.000 KM
+25149731,Tuzla,65.7,2,Prizemlje,1990.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),115.000 KM
+83054414,Mostar,86.4,4,Suteren,2023.0,Da,Da,Da,Novogradnja,Centralno (gradsko),237000
+53516221,bijeljina,59.7,2,1. sprat,2013.0,Da,Da,Ne,Renoviran,Centralno (gradsko),166000 KM
+61409554,Sarajevo ,63.2,2,10,1963.0,Da,Ne,Da,Renoviran,Centralno (gradsko),231.000 KM
+36026446,Sarajevo,61.7,2,6. sprat,2011.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),239000 KM
+17869862,Tuzla,76.2,2,2. sprat,2002.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,150000
+57330619,mostar,78.9,3,Suteren,2013.0,,Ne,Da,Uobičajeno,Plin,182000
+74988451,Banja Luka,33.5,1,6,,Da,Ne,Ne,Novogradnja,Centralno (gradsko),137.000 KM
+14236042,Bihac,93.4,4,4. sprat,2022.0,Da,Ne,Da,Novogradnja,,242.000 KM
+89767008,Sarajevo ,77.8,3,6,1967.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),184000 KM
+86755954,sarajevo,84.2,3,7,1975.0,Da,Da,Da,Za renoviranje,Struja,212000
+86384207,sarajevo,64.1,3,5,2021.0,Da,Da,Ne,Novogradnja,Plin,270.000 KM
+51521163,banja luka,94.8,3,8,,Da,Da,Da,Novogradnja,Struja,422000 KM
+72443854,Travnik,52.1,2,4,1982.0,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,69.000 KM
+11434944,sarajevo,71.1,3,4,1968.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),262000
+63857234,Sarajevo ,66.9,2,11,2009.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),261000
+22002621,Banjaluka,132.6,5,6,,Da,Da,,Uobičajeno,Čvrsto gorivo,312000
+91836595,banja luka,80.0,3,10,1957.0,Da,,,Renoviran,Čvrsto gorivo,169000
+95089642,Bihać,85.0,3,6,2026.0,,Ne,Da,Novogradnja,Čvrsto gorivo,215.000 KM
+23539488,vitez,58.4,2,Suteren,1973.0,Ne,Da,Da,Renoviran,Struja,Po dogovoru
+58330599,sarajevo,77.4,3,6,2023.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),355.000 KM
+63301631,SARAJEVO,51.7,2,5,1997.0,Da,Ne,Da,Uobičajeno,,221000
+79169079,Banjaluka,49.2,1,6,2016.0,Da,Ne,Da,Renoviran,Centralno (gradsko),171000
+53990175,Travnik,,2,Suteren,2021.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),100000
+89449948,Banja Luka,52.9,2,3. sprat,2023.0,Da,,Ne,Novogradnja,Plin,250000
+41091773,sarajevo,64.1,2,8,2025.0,Da,Ne,Da,Novogradnja,Struja,265000 KM
+38827482,Bihać,58.5,2,2. sprat,2014.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,99000 KM
+75621816,bijeljina,52.8,2,4. sprat,1980.0,Da,Da,Ne,Za renoviranje,Centralno (gradsko),106.000 KM
+59222531,Bihać,68.5,2,6. sprat,1985.0,Da,Ne,Ne,Renoviran,Plin,Po dogovoru
+17366460,Travnik,61.3,2,Suteren,1983.0,Ne,,Da,Za renoviranje,,78.000 KM
+68529155,Sarajevo,957.0,4,10,1980.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,267000
+35144099,mostar,71.6,3,10,1986.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),144.000 KM
+85742658,Bijeljina,50.6,2,5,2011.0,Da,Da,Da,Za renoviranje,Centralno (gradsko),105.000 KM
+85282528,tuzla ,79.5,3,2,1963.0,Ne,Ne,Ne,Za renoviranje,Centralno (gradsko),148.000 KM
+47808044,Travnik,83.6,3,0,2012.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),102000
+86790496,mostar,62.5,2,9,1953.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),189000
+95657749,Zenica,107.5,5,6,1999.0,Da,Da,Da,Renoviran,Struja,190.000 KM
+75650445,zenica,,4,7,1963.0,Da,Da,,Za renoviranje,Centralno (gradsko),141.000 KM
+64640860,Zenica,78.3,2,6,1971.0,Da,Ne,,Renoviran,Centralno (gradsko),153000
+93971016,sarajevo,65.3,3,5,2011.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),296.000 KM
+88648506,Travnik,30.5,1,5. sprat,1983.0,Da,,Da,Za renoviranje,Struja,49000
+53020445,Sarajevo ,78.4,3,9,1994.0,,Ne,Da,Uobičajeno,,355.000 KM
+17502222,Mostar,58.9,2,2. sprat,1999.0,Ne,Da,Da,Za renoviranje,Plin,126000
+64067305,sarajevo,66.4,2,0,1987.0,Ne,Ne,Ne,Uobičajeno,Čvrsto gorivo,193.000 KM
+44000325,Sarajevo,61.7,2,6. sprat,2011.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),239000 KM
+42918538,mostar,89.0,3,10. sprat,2026.0,Da,Da,Da,Novogradnja,Struja,278000
+26125251,vitez,54.8,2,3,1953.0,Ne,Ne,Ne,Uobičajeno,Struja,61.000 KM
+74493408,Travnik,56.7,2,10. sprat,1958.0,Da,,Da,Renoviran,Čvrsto gorivo,106.000 KM
+92069480,Tuzla,77.1,3,8,2007.0,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,123000
+63783631,mostar,107.5,4,6,2019.0,Da,Ne,Da,Novogradnja,Čvrsto gorivo,320.000 KM
+31148858,Bihać,66.8,2,5. sprat,2018.0,Da,Da,Da,Novogradnja,Centralno (gradsko),168000
+74168211,Banjaluka,66.5,3,7,1984.0,Da,,Da,Uobičajeno,Plin,159000
+24188262,bijeljina,,2,2. sprat,1976.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),63000
+15658244,Zenica,50.3,2,7. sprat,1997.0,Da,Ne,,Za renoviranje,Struja,55000
+27751185,SARAJEVO,66.0,2,8,1977.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,270000 KM
+28076017,zenica,76.3,3,Suteren,1964.0,Ne,Ne,Da,Uobičajeno,,129000
+40546044,Banjaluka,30.7,1,10. sprat,1971.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,70.000 KM
+38786722,sarajevo,54.7,1,7,2007.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),229000
+27769033,Banja Luka,61.6,2,7. sprat,2012.0,Da,Ne,Ne,Uobičajeno,Struja,180000
+80368598,Sarajevo,40.0,2,7,2021.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),182.000 KM
+84355972,Zenica,49.6,2,9. sprat,1991.0,Da,Ne,,Uobičajeno,Struja,86000
+32605009,mostar,49.1,1,5,1979.0,Da,Ne,Ne,Uobičajeno,Struja,95000 KM
+43151276,banja luka,83.4,3,4,1957.0,Da,Ne,,Uobičajeno,Centralno (gradsko),237.000 KM
+83519594,Mostar,75.9,3,11,1950.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),180000
+95754879,Banjaluka,95.0,4,Suteren,1961.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),244000
+80974967,banja luka,106.7,4,6,1956.0,Da,,Da,Za renoviranje,Centralno (gradsko),216.000 KM
+59785628,zenica,48.1,2,9,,,Da,Ne,Uobičajeno,Struja,84.000 KM
+99298300,Sarajevo ,40.5,1,2,1995.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),162.000 KM
+75439193,banja luka,90.5,3,prizemlje,2009.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),257.000 KM
+70942643,Sarajevo,110.2,5,6,1969.0,Da,Da,Ne,Renoviran,Plin,414000
+12681858,Mostar,,2,Prizemlje,1958.0,Ne,,Da,Uobičajeno,Plin,122000
+67369385,Tuzla,56.6,2,1,2018.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,190000
+35918461,Mostar,127.1,5,0,1961.0,Ne,Ne,Da,Uobičajeno,Plin,273.000 KM
+64138232,Banja Luka,111.5,5,5. sprat,1963.0,Da,Ne,Da,Za renoviranje,,219.000 KM
+61571939,mostar,64.7,2,0,2009.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),158000
+19865722,banja luka,114.1,4,4. sprat,1986.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,296000
+51521120,zenica,,1,6,1975.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),69.000 KM
+56189992,Bihać,46.2,1,6. sprat,1997.0,,Ne,Ne,Za renoviranje,,73.000 KM
+14283017,mostar,62.4,3,8,2025.0,Da,Ne,Da,Novogradnja,Struja,Po dogovoru
+86633458,sarajevo,,3,2,1980.0,Ne,Da,Da,Uobičajeno,,281.000 KM
+94379026,SARAJEVO,49.1,1,4. sprat,2021.0,Da,Da,Ne,Novogradnja,Plin,256.000 KM
+20820627,Tuzla,72.6,3,2. sprat,2020.0,Da,Ne,Da,Novogradnja,Plin,228.000 KM
+21398960,Sarajevo,67.7,2,1,,Da,Da,Da,Novogradnja,Centralno (gradsko),429.000 KM
+49710872,mostar,52.0,2,6. sprat,1952.0,Da,Da,Da,Za renoviranje,Čvrsto gorivo,103000
+64049433,Bijeljina,58.0,2,1,1967.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),125.000 KM
+31736794,banja luka,52.9,2,3. sprat,2016.0,Da,Da,Ne,Renoviran,Struja,146000
+86231425,Vitez,,2,3,2022.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),129.000 KM
+37949723,vitez,75.1,3,9. sprat,1996.0,Da,Ne,Da,Renoviran,Centralno (gradsko),138.000 KM
+37659858,Banja Luka,85.3,3,3. sprat,1990.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),237.000 KM
+62923635,Mostar,77.9,2,6,1950.0,Da,Ne,Da,Uobičajeno,Struja,208.000 KM
+88433040,bijeljina,105.5,4,6,,Da,Da,Da,Uobičajeno,Struja,Po dogovoru
+32405458,banja luka,77.3,3,10,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),289.000 KM
+40377395,tuzla ,99.6,4,8. sprat,1985.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),140.000 KM
+40486046,Banjaluka,60.6,2,9,1982.0,Da,Ne,Da,Za renoviranje,Plin,131.000 KM
+51891253,Sarajevo ,55.4,2,11,2026.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,217.000 KM
+48604261,Travnik,38.1,1,6,1964.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),49000
+95772759,Bihać,72.2,2,9. sprat,2023.0,Da,Ne,Da,Novogradnja,Struja,170000
+23186341,tuzla ,50.2,2,4. sprat,2018.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),164000 KM
+47583287,SARAJEVO,74.5,2,6,1998.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,180.000 KM
+32838947,sarajevo,58.6,2,2,1958.0,Ne,,Da,Za renoviranje,Centralno (gradsko),146000
+63953312,Bihać,59.6,2,3,2025.0,Ne,Da,Da,Novogradnja,Čvrsto gorivo,144.000 KM
+80297398,Banjaluka,45.8,1,10,1976.0,Da,Ne,Da,Uobičajeno,Plin,131000
+94191912,SARAJEVO,110.8,4,2. sprat,1961.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,268000
+49390521,banja luka,44.0,1,7,2016.0,Da,Ne,Da,Za renoviranje,Struja,105000
+33794395,Vitez,49.8,2,10,1957.0,Da,Ne,Ne,Za renoviranje,Čvrsto gorivo,56000
+96745339,bijeljina,86.2,3,Suteren,1970.0,Ne,Ne,Da,Uobičajeno,Struja,148000
+18274233,Travnik,,2,6. sprat,1987.0,Da,Ne,Da,Uobičajeno,Struja,62000
+21819765,Mostar,76.9,3,Prizemlje,1988.0,Ne,Da,Da,Renoviran,Centralno (gradsko),153000 KM
+96222687,sarajevo,75.5,3,Prizemlje,2025.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),355000
+89777745,sarajevo,82.6,3,9. sprat,2001.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),383.000 KM
+60384663,Sarajevo,72.2,3,9,1953.0,Da,Da,,Renoviran,Plin,288.000 KM
+39574761,sarajevo,54.0,2,2,2019.0,Da,Da,Da,Novogradnja,Plin,305.000 KM
+96925647,Tuzla,115.6,5,prizemlje,1998.0,Ne,Da,,Uobičajeno,Centralno (gradsko),229000
+96239448,mostar,61.6,2,1,1952.0,Ne,Da,Da,Renoviran,Centralno (gradsko),161.000 KM
+88007015,mostar,,1,5,2004.0,Da,Ne,,Uobičajeno,Centralno (gradsko),91000
+79467296,Bihać,65.2,2,3,1979.0,Ne,Da,Ne,Za renoviranje,Struja,91.000 KM
+63516384,banja luka,97.5,4,5,1991.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),240000
+43459732,SARAJEVO,44.0,1,2,1959.0,Ne,Ne,Da,Uobičajeno,Struja,Po dogovoru
+52420660,vitez,60.9,2,3. sprat,2005.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+58829273,tuzla ,62.3,2,4,2010.0,Da,Ne,Ne,Za renoviranje,Plin,114.000 KM
+53222519,sarajevo,75.7,3,9,1984.0,Da,Da,,Za renoviranje,Centralno (gradsko),192.000 KM
+87516696,Travnik,115.9,4,8,2024.0,Da,Ne,,Novogradnja,Struja,251.000 KM
+24941484,Mostar,81.1,3,1,1996.0,Ne,,Da,Renoviran,Plin,222000
+17462816,banja luka,,2,8. sprat,,Da,Da,Da,Novogradnja,Čvrsto gorivo,207.000 KM
+50820581,banja luka,73.2,2,Suteren,1991.0,Ne,Ne,Ne,Uobičajeno,Struja,181.000 KM
+28623765,vitez,56.3,2,Prizemlje,1956.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),67.000 KM
+83955874,Mostar,40.9,2,2. sprat,2017.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),109000
+86355665,sarajevo,53.5,2,3. sprat,,Da,Ne,Ne,Renoviran,Centralno (gradsko),240000
+98990938,mostar,28.4,1,prizemlje,1957.0,Ne,Ne,Da,Za renoviranje,Čvrsto gorivo,48000
+44749334,Bijeljina,61.1,2,5,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),164000
+96430784,Tuzla,52.9,1,6,2002.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),125.000 KM
+19121608,zenica,83.2,3,prizemlje,1958.0,Ne,Ne,Da,Uobičajeno,,146000
+96596072,tuzla ,50.3,2,10,1965.0,Da,Ne,Da,Renoviran,Plin,122000
+32147086,sarajevo,,4,9,2002.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),391000 KM
+11710979,Travnik,,2,4. sprat,2014.0,Da,Da,Ne,Uobičajeno,Čvrsto gorivo,100000
+84292029,Zenica,124.0,5,11. sprat,1965.0,Da,Ne,Da,Renoviran,Centralno (gradsko),203.000 KM
+56419484,Sarajevo,85.3,3,10,1995.0,Da,Ne,Da,Renoviran,Centralno (gradsko),331000
+47159330,Zenica,37.8,1,1,1954.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),76.000 KM
+28011800,Sarajevo ,80.2,3,4,2023.0,Da,Da,Ne,Novogradnja,Struja,482.000 KM
+47407964,Banjaluka,48.0,1,11,1953.0,Da,Da,Da,Uobičajeno,Struja,134000 KM
+65375579,Banjaluka,97.8,4,0,2026.0,Da,Ne,Da,Novogradnja,Struja,281000
+22932910,mostar,20.8,1,3. sprat,2007.0,Ne,Da,Ne,Uobičajeno,Centralno (gradsko),52.000 KM
+95125320,Sarajevo ,58.7,2,4,1975.0,Da,Ne,Da,Renoviran,Plin,220.000 KM
+75129291,Zenica,77.5,3,2,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),176.000 KM
+88898594,Sarajevo,57.2,1,prizemlje,2001.0,Ne,Ne,Da,Uobičajeno,Struja,178000 KM
+14013063,Sarajevo ,34.5,1,6,2019.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),191.000 KM
+87992422,zenica,,3,4,,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,85.000 KM
+87917990,Mostar,37.9,1,10,1989.0,Da,,Ne,Uobičajeno,Čvrsto gorivo,74.000 KM
+42914656,sarajevo,61.7,2,prizemlje,2000.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),207000
+61269291,tuzla ,,3,5. sprat,1996.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),212.000 KM
+55105416,Banjaluka,87.4,3,7. sprat,2017.0,Da,Da,Ne,Uobičajeno,Čvrsto gorivo,206.000 KM
+84349829,SARAJEVO,94.9,3,prizemlje,1999.0,Ne,Da,Da,Uobičajeno,Plin,Po dogovoru
+35374987,SARAJEVO,60.5,2,6,1995.0,Da,Da,Da,Renoviran,Centralno (gradsko),250.000 KM
+92760856,sarajevo,66.7,2,Suteren,1990.0,Ne,Ne,Da,Uobičajeno,Struja,184000 KM
+59846889,zenica,99.6,4,4,1982.0,Da,Ne,Ne,Uobičajeno,,173.000 KM
+10011887,Tuzla,65.5,2,8,,Da,Ne,Da,Za renoviranje,Centralno (gradsko),127000
+37304906,Banja Luka,73.5,2,3,2023.0,Da,,Ne,Novogradnja,Centralno (gradsko),Po dogovoru
+22831796,tuzla ,82.5,3,2. sprat,2010.0,Da,Da,,Renoviran,Centralno (gradsko),201.000 KM
+82785814,SARAJEVO,57.5,2,1. sprat,2005.0,Ne,Ne,Ne,Uobičajeno,Plin,198.000 KM
+46822019,banja luka,72.0,3,5,1982.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),196.000 KM
+51797738,Sarajevo ,70.0,2,Prizemlje,2018.0,Da,,Da,Novogradnja,Struja,341.000 KM
+41514586,Bijeljina,41.5,1,4,2019.0,Da,Da,Da,Novogradnja,,Po dogovoru
+73035890,zenica,116.8,4,Suteren,1995.0,Ne,Da,Da,Uobičajeno,Plin,166.000 KM
+99406379,Tuzla,62.8,2,11,1998.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),139000
+88540047,Sarajevo,57.8,2,3,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),287.000 KM
+99059251,Tuzla,39.4,1,6,2011.0,Da,Ne,Da,Uobičajeno,Struja,78000
+36977417,sarajevo,71.6,3,7. sprat,2025.0,Da,Da,Da,Novogradnja,Centralno (gradsko),477.000 KM
+69791441,mostar,82.0,3,10. sprat,2021.0,Da,Da,Da,Novogradnja,Struja,257000 KM
+65988235,tuzla ,55.1,2,5,1979.0,Da,Ne,Da,Uobičajeno,Struja,101000
+37220195,Banjaluka,57.1,2,8. sprat,2011.0,Da,Da,Da,Uobičajeno,,Po dogovoru
+86123186,Sarajevo,71.9,2,4. sprat,2007.0,Da,Ne,Ne,Renoviran,Struja,283.000 KM
+92764128,Mostar,83.2,3,1. sprat,1968.0,Ne,Ne,Ne,Za renoviranje,Struja,129000
+95565932,Zenica,88.3,3,1. sprat,2014.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),198000 KM
+98913441,Banja Luka,98.5,4,Suteren,2026.0,Da,Da,,Novogradnja,Centralno (gradsko),352000 KM
+24675996,SARAJEVO,75.9,3,5,2024.0,Da,Da,Ne,Novogradnja,Plin,311000
+23254323,sarajevo,46.6,1,3. sprat,2022.0,,,Ne,Novogradnja,Centralno (gradsko),264.000 KM
+71327819,Sarajevo ,78.7,3,8,2008.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),325.000 KM
+75310574,Bijeljina,50.4,1,6,2025.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),163000
+49169692,tuzla ,39.8,1,9,1966.0,Da,Ne,Da,Uobičajeno,Struja,79000
+24693587,SARAJEVO,59.6,2,7. sprat,1950.0,Da,Ne,Da,Renoviran,Centralno (gradsko),302.000 KM
+35697078,Sarajevo ,89.1,4,11,1983.0,Da,Ne,,Renoviran,Centralno (gradsko),330000
+21553977,vitez,75.1,3,4,,Da,Ne,Ne,Novogradnja,Centralno (gradsko),Po dogovoru
+24195655,Sarajevo ,58.4,2,Suteren,,Da,Da,Da,Uobičajeno,Struja,234000
+26913109,SARAJEVO,64.1,3,10. sprat,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),375000
+62684256,Bihac,91.5,4,6. sprat,1976.0,Da,Da,Ne,Uobičajeno,Struja,161000 KM
+56188850,Sarajevo ,64.4,2,4,1990.0,Da,Ne,Da,Uobičajeno,Struja,256.000 KM
+40067903,SARAJEVO,45.7,2,11,2021.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,266000
+58856933,SARAJEVO,88.2,3,5,2025.0,Da,Ne,Da,Novogradnja,,374000
+70114931,Zenica,73.7,3,3. sprat,1993.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,102000 KM
+18775597,Vitez,115.5,5,Suteren,1968.0,Ne,Da,Ne,Za renoviranje,Čvrsto gorivo,96000
+35289713,Banja Luka,78.7,3,11,1995.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),182.000 KM
+28104491,Mostar,46.8,1,2,2023.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),162000
+10053236,banja luka,69.6,3,5,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),262000
+20442738,tuzla ,,2,8,2023.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),229.000 KM
+79050499,tuzla ,135.5,5,8,2018.0,Da,Da,,Novogradnja,Plin,346000
+88803293,Bihać,59.8,2,7. sprat,1984.0,Da,Ne,Da,Renoviran,Plin,138.000 KM
+24519446,tuzla ,69.2,3,10,1972.0,Da,Ne,Da,Uobičajeno,Struja,147000
+79052092,Bijeljina,111.8,5,6. sprat,1995.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),Po dogovoru
+32725302,SARAJEVO,,2,1,2017.0,Ne,Ne,Da,Renoviran,Struja,259000
+22595012,SARAJEVO,73.9,2,9,1954.0,Da,Da,Da,Uobičajeno,Struja,253.000 KM
+31181878,Vitez,107.6,4,2. sprat,2026.0,Da,Da,Da,Novogradnja,Plin,184000 KM
+92740902,Sarajevo ,64.4,2,8. sprat,,Da,Da,Da,Novogradnja,Centralno (gradsko),Po dogovoru
+40801691,sarajevo,69.4,3,prizemlje,1981.0,Ne,Ne,,Za renoviranje,Centralno (gradsko),169000
+76668263,sarajevo,48.6,1,3,,Ne,Ne,Da,Uobičajeno,Plin,188.000 KM
+53680772,Banjaluka,60.6,2,2. sprat,1974.0,,Ne,,Za renoviranje,Centralno (gradsko),113.000 KM
+49219050,Sarajevo ,42.4,1,7,1978.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),142000
+83120697,sarajevo,70.6,3,9,2021.0,Da,Da,Da,Novogradnja,Struja,265000
+99233050,Sarajevo ,41.9,1,8,2008.0,,Ne,Da,Uobičajeno,,156000
+68519796,tuzla ,94.6,3,11,1957.0,Da,Da,Da,Uobičajeno,Plin,198000
+23139846,Zenica,26.9,1,11,2024.0,Da,Ne,Da,Novogradnja,Struja,57.000 KM
+26530844,Sarajevo,53.7,1,8. sprat,1990.0,Da,,Da,Uobičajeno,Čvrsto gorivo,146000
+27145588,Mostar,74.2,3,4. sprat,1964.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),220000 KM
+86235637,Banja Luka,45.1,2,10,2018.0,Da,Da,,Novogradnja,Centralno (gradsko),171000
+53458251,SARAJEVO,82.5,3,Suteren,1961.0,Ne,Ne,Da,Za renoviranje,Plin,151.000 KM
+32486990,Bihac,57.5,2,9,,,Da,Da,Renoviran,Plin,113000
+12453059,tuzla ,65.9,3,Suteren,2015.0,Da,Da,,Za renoviranje,Struja,103000
+29681479,Tuzla,79.5,3,11,1986.0,Da,,Ne,Uobičajeno,Plin,144000
+84190577,SARAJEVO,67.1,3,6. sprat,2015.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+10321310,Bijeljina,61.5,2,11,2020.0,Da,Da,Da,Novogradnja,Centralno (gradsko),151.000 KM
+92820186,Banjaluka,55.2,2,4. sprat,1959.0,Da,Da,Ne,Uobičajeno,Čvrsto gorivo,134.000 KM
+79666814,Banja Luka,55.1,2,5,,Da,Ne,Ne,Uobičajeno,Struja,151.000 KM
+28420460,Mostar,,2,7. sprat,1981.0,Da,Ne,Da,Za renoviranje,Plin,98000
+76460663,Sarajevo,60.5,2,6,1985.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),233.000 KM
+56665121,Bihać,79.3,3,Prizemlje,1952.0,Ne,Ne,Ne,Uobičajeno,Plin,163.000 KM
+41285273,SARAJEVO,80.1,3,6,2006.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),312000
+55485533,Tuzla,67.8,2,7,1978.0,Da,,Da,Uobičajeno,Struja,128.000 KM
+10658336,Banjaluka,47.3,2,9,2025.0,,Da,Ne,Novogradnja,Centralno (gradsko),202.000 KM
+89237582,tuzla ,69.1,2,Suteren,2023.0,Ne,Ne,Da,Novogradnja,Centralno (gradsko),161000
+80701779,vitez,41.2,2,10,1976.0,Da,Da,,Uobičajeno,Centralno (gradsko),59.000 KM
+26153584,tuzla ,42.8,1,3,1990.0,Ne,Ne,Da,Uobičajeno,,90000
+48109487,zenica,77.0,3,4. sprat,2019.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),198000
+51442113,Tuzla,53.5,2,11. sprat,1964.0,Da,Da,Da,Za renoviranje,Struja,90000
+79519540,Mostar,57.8,2,9,2025.0,Da,,Da,Novogradnja,Plin,232.000 KM
+85613284,bijeljina,48.9,2,Prizemlje,1985.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),87000
+15735970,vitez,,2,9,1964.0,Da,Ne,Da,Za renoviranje,Struja,87000
+31985390,Bihać,51.8,1,Suteren,2022.0,Da,Da,Da,Novogradnja,Struja,119000
+62767959,zenica,94.7,3,11. sprat,1982.0,Da,Ne,Da,Uobičajeno,Plin,168.000 KM
+44170182,banja luka,94.4,4,4. sprat,1966.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),270000
+99161824,banja luka,,4,9,2020.0,Da,Da,Da,Novogradnja,Centralno (gradsko),Po dogovoru
+69477062,Mostar,44.3,1,2. sprat,,Da,Da,Ne,Novogradnja,,Po dogovoru
+39031805,Vitez,87.4,4,2,2019.0,Ne,Ne,Da,Novogradnja,Centralno (gradsko),188000
+70584647,Travnik,68.8,3,9,1995.0,Da,,Da,Renoviran,,140000
+48745702,Mostar,29.3,1,Prizemlje,1993.0,Ne,,Da,Uobičajeno,Čvrsto gorivo,55.000 KM
+51643573,sarajevo,75.9,3,Suteren,2023.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),367000
+74329172,Tuzla,57.3,2,6. sprat,2026.0,,Ne,Da,Novogradnja,Čvrsto gorivo,150.000 KM
+49037734,Mostar,,2,5,2010.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),175000
+72682632,vitez,61.3,2,1,1951.0,Ne,Ne,Da,Uobičajeno,Struja,75000 KM
+47755828,Mostar,80.3,3,1,,Da,Da,Ne,Novogradnja,Centralno (gradsko),309000
+63486239,zenica,102.1,4,10,2011.0,Da,Da,Da,Za renoviranje,Centralno (gradsko),143.000 KM
+53742942,Mostar,101.9,4,4,2024.0,Da,Ne,Ne,Novogradnja,Plin,423000
+61644020,zenica,78.4,3,3,2007.0,Ne,Ne,Da,Uobičajeno,Struja,127.000 KM
+41198051,zenica,110.7,4,3,2022.0,Da,Da,Da,Novogradnja,Centralno (gradsko),275.000 KM
+20796686,Mostar,82.7,4,1,2021.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),342000
+33077300,mostar,82.3,3,11,2023.0,Da,Ne,Da,Novogradnja,Čvrsto gorivo,298.000 KM
+42054132,Mostar,94.4,3,11,1998.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),234.000 KM
+38444624,Bihać,55.1,2,7. sprat,2025.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),159000 KM
+28012064,Travnik,,2,6. sprat,1987.0,Da,Ne,Da,Uobičajeno,Struja,62000
+52999054,zenica,51.0,1,3,1982.0,,Ne,Da,Uobičajeno,Struja,99.000 KM
+32663314,mostar,71.4,2,5,2022.0,Da,Da,Da,Novogradnja,Struja,206000
+44392678,Zenica,36.4,1,10,1973.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),56000 KM
+35408623,sarajevo,58.5,2,9. sprat,1962.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),192000 KM
+62698420,Sarajevo ,66.9,3,2,1952.0,Ne,Ne,,Uobičajeno,Centralno (gradsko),249000
+52853852,Travnik,88.7,3,7,1955.0,Da,Da,Da,Uobičajeno,Struja,122.000 KM
+66802707,banja luka,46.6,1,Prizemlje,2016.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),163.000 KM
+48872231,SARAJEVO,74.7,3,9,2019.0,Da,Da,Da,Novogradnja,Centralno (gradsko),385.000 KM
+99652933,Bihać,51.9,2,7,1962.0,Da,Ne,Ne,Renoviran,Čvrsto gorivo,96.000 KM
+53627182,Zenica,89.8,4,6,2017.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),173000
+65365251,tuzla ,81.4,3,8. sprat,,Da,Ne,Da,Uobičajeno,Centralno (gradsko),185000
+49789460,Bijeljina,43.4,2,9,2012.0,Da,Da,Ne,Uobičajeno,Struja,99.000 KM
+76116985,Sarajevo,70.3,3,2. sprat,1987.0,Ne,Da,Ne,Renoviran,Centralno (gradsko),215.000 KM
+60284062,Banja Luka,54.3,2,Suteren,1950.0,Ne,Da,Da,Uobičajeno,Čvrsto gorivo,119000
+18822860,Mostar,54.2,2,7,1984.0,Da,Ne,Da,Renoviran,Struja,109.000 KM
+75642794,tuzla ,62.5,2,7. sprat,2020.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),183000
+78440392,Banjaluka,89.1,3,10,1959.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+46219833,SARAJEVO,73.4,2,10,2024.0,Da,Da,Ne,Novogradnja,,343.000 KM
+55801313,Zenica,83.5,4,3,2002.0,Ne,Da,Da,Uobičajeno,Plin,136.000 KM
+10985457,Vitez,73.6,3,3,1972.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),113000
+87990227,Sarajevo ,57.3,2,5,1997.0,Da,Ne,,Uobičajeno,Centralno (gradsko),198000
+80073276,sarajevo,76.9,3,1,1988.0,,Da,Da,Za renoviranje,Čvrsto gorivo,216000
+97381787,SARAJEVO,36.8,1,11,2017.0,Da,Ne,Da,Renoviran,Struja,171000
+63947340,Travnik,126.0,5,1,1962.0,,Ne,Da,Uobičajeno,Centralno (gradsko),221.000 KM
+30732904,Bihac,91.6,3,11. sprat,1964.0,Da,Da,Da,Za renoviranje,Centralno (gradsko),153000
+36099122,sarajevo,83.1,3,9,,Da,Da,Da,Uobičajeno,Plin,311.000 KM
+93580759,Sarajevo ,72.2,3,4,1968.0,Da,Da,Da,Uobičajeno,Struja,247000
+13880088,SARAJEVO,64.1,2,11,1959.0,Da,Ne,,Uobičajeno,Struja,239.000 KM
+70447678,zenica,,5,9,1994.0,,Ne,Da,Za renoviranje,Čvrsto gorivo,118.000 KM
+16121492,mostar,41.6,1,9,,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),92.000 KM
+76520227,SARAJEVO,94.3,4,8,2016.0,,Da,,Renoviran,Čvrsto gorivo,409.000 KM
+62308521,Tuzla,80.5,3,1,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),273000
+52512495,Banja Luka,46.5,1,1,1981.0,Ne,Da,Ne,Uobičajeno,Struja,112000
+73037358,tuzla ,89.4,4,7. sprat,,Da,Da,Ne,Uobičajeno,,179000
+61601708,Banjaluka,98.3,4,3,2023.0,Da,Da,Da,Novogradnja,Plin,385000
+82003061,sarajevo,45.6,2,10. sprat,1981.0,Da,Da,,Za renoviranje,,140.000 KM
+51250756,zenica,112.7,5,6,2006.0,,Ne,,Uobičajeno,Struja,183.000 KM
+11977461,Bijeljina,78.0,3,9,1955.0,Da,Ne,Ne,Za renoviranje,Čvrsto gorivo,100000
+99456639,Banja Luka,102.1,4,3,1964.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),309.000 KM
+58653614,Bijeljina,78.0,3,11,2014.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),162.000 KM
+48678941,sarajevo,78.9,3,6,2004.0,Da,Da,Ne,Uobičajeno,Čvrsto gorivo,279000
+16644679,Bijeljina,69.8,3,1. sprat,1988.0,,,Da,Za renoviranje,Plin,107.000 KM
+18141212,Sarajevo ,47.7,2,6. sprat,2017.0,Da,Da,Da,Za renoviranje,Struja,133.000 KM
+32917134,Bihac,61.4,2,6. sprat,1999.0,Da,Ne,Da,Renoviran,Plin,180.000 KM
+93095879,Mostar,60.9,2,3,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),286.000 KM
+75267919,Banja Luka,71.9,3,7,2018.0,Da,Da,Da,Novogradnja,Centralno (gradsko),295.000 KM
+47198280,Vitez,66.8,3,6,1992.0,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,1000
+77926474,Travnik,,2,10,1951.0,,Da,Da,Uobičajeno,,65.000 KM
+45264937,Bihać,,3,10,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),187000
+90013899,Sarajevo,60.2,2,Suteren,1959.0,Ne,Da,Da,Renoviran,Čvrsto gorivo,225000
+39442130,tuzla ,67.8,2,1,2026.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,159.000 KM
+74389350,Zenica,84.8,3,Prizemlje,2025.0,Ne,Da,Da,Novogradnja,,198.000 KM
+70727137,Bihać,57.8,2,10. sprat,2023.0,Da,Da,Da,Novogradnja,Plin,146.000 KM
+26782857,sarajevo,51.3,2,9,1980.0,Da,Da,,Uobičajeno,,228.000 KM
+95060555,Sarajevo ,62.0,2,9. sprat,2020.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),295000
+35773740,SARAJEVO,,4,5,2020.0,,Da,Ne,Novogradnja,,479000 KM
+15604489,Bijeljina,69.8,3,1. sprat,1988.0,,,Da,Za renoviranje,Plin,107.000 KM
+71862563,Sarajevo,97.1,3,9,2026.0,Da,Da,Ne,Novogradnja,,448000
+68849347,sarajevo,71.7,3,8,2026.0,,Da,Da,Novogradnja,Centralno (gradsko),423000
+59914781,Sarajevo,97.6,4,10,2012.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),278.000 KM
+88125655,Zenica,95.2,4,1,2007.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),175000
+97264254,banja luka,61.8,2,4. sprat,1989.0,Da,Ne,Da,Uobičajeno,Struja,130.000 KM
+78732562,mostar,58.9,2,9,2018.0,Da,Da,Da,Novogradnja,Centralno (gradsko),224.000 KM
+26604495,banja luka,63.0,2,5,1964.0,Da,Ne,Da,Za renoviranje,Plin,128.000 KM
+79293298,Zenica,88.0,4,10,1958.0,Da,Da,Da,Renoviran,Čvrsto gorivo,172.000 KM
+55303856,mostar,92.4,4,11,1971.0,Da,Ne,Da,Uobičajeno,Struja,251.000 KM
+58308021,vitez,55.8,2,5,2023.0,Da,Ne,Da,Novogradnja,Struja,114000
+94733343,SARAJEVO,19.8,1,1,1974.0,Ne,Ne,Da,Uobičajeno,Struja,71000
+57506032,Bihac,65.2,2,4,1992.0,Da,Ne,Da,Uobičajeno,,105.000 KM
+86570620,bijeljina,74.6,3,1. sprat,1975.0,Ne,Da,Da,Za renoviranje,Plin,125.000 KM
+68383601,sarajevo,34.8,1,2,2000.0,Ne,Ne,Ne,Uobičajeno,Struja,103000
+17861102,Banjaluka,74.8,3,6. sprat,2009.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),193000
+73049174,mostar,,1,11,2023.0,Da,Da,Da,Novogradnja,Centralno (gradsko),138.000 KM
+54543294,tuzla ,87.3,3,3,1965.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),195000
+59149165,Banjaluka,73.7,3,7,2026.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),291000
+37243391,zenica,82.4,4,3,2022.0,Da,Ne,Da,Novogradnja,Plin,193000
+26692024,Vitez,64.2,3,3,1954.0,Ne,Ne,Da,Uobičajeno,Struja,89.000 KM
+76957976,mostar,60.2,2,3,2021.0,Da,Da,Da,Novogradnja,Centralno (gradsko),217.000 KM
+32357047,Banja Luka,71.2,3,0,2010.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),161.000 KM
+18386647,Bijeljina,47.4,2,Prizemlje,2006.0,Da,Da,Da,Renoviran,Centralno (gradsko),102000
+54376759,bijeljina,70.2,2,3,1956.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),174.000 KM
+74053015,Bihać,86.9,3,6. sprat,1953.0,Da,Ne,Da,Renoviran,,169.000 KM
+28365837,zenica,68.2,3,4,1954.0,Da,Ne,Da,Uobičajeno,Struja,122000
+42565278,Banjaluka,91.2,3,6. sprat,1991.0,Da,Ne,Da,Uobičajeno,Plin,250000
+48113863,tuzla ,89.8,3,4,1978.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),159000
+93121722,SARAJEVO,75.1,2,11,2012.0,Da,Ne,,Uobičajeno,Struja,242000
+23242691,Tuzla,72.2,3,9. sprat,2008.0,Da,Ne,Da,Renoviran,Centralno (gradsko),169000
+92637726,mostar,87.4,3,6. sprat,2025.0,Da,Da,,Novogradnja,Centralno (gradsko),292.000 KM
+23160918,Mostar,95.6,4,6,2012.0,Da,Ne,Ne,Uobičajeno,Čvrsto gorivo,222.000 KM
+11444376,sarajevo,84.2,3,7,1975.0,Da,Da,Da,Za renoviranje,Struja,212000
+85889364,Bihac,91.8,4,11,2019.0,Da,Da,Da,Novogradnja,Centralno (gradsko),267000
+91383008,Bihać,50.4,2,5,2018.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),132000
+54374925,tuzla ,45.1,1,1,2020.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),111000 KM
+80239139,Sarajevo,86.3,3,2,1956.0,Ne,Ne,Da,Renoviran,Čvrsto gorivo,305000
+27275537,Banjaluka,57.1,2,8. sprat,2011.0,Da,Da,Da,Uobičajeno,,Po dogovoru
+11038543,Sarajevo ,92.2,3,2,1959.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),346.000 KM
+33585078,Zenica,62.5,2,5,1967.0,Da,Ne,Ne,Renoviran,Struja,130000
+35706786,Bihać,42.3,1,5,2018.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),118000
+85000401,SARAJEVO,,1,9. sprat,1995.0,Da,,Ne,Uobičajeno,Struja,121000
+11591257,Sarajevo ,,5,8. sprat,2019.0,Da,,Ne,Novogradnja,Struja,568000
+35435984,SARAJEVO,,1,9. sprat,1995.0,Da,,Ne,Uobičajeno,Struja,121000
+10304393,Sarajevo ,97.2,4,2,,,,Da,Novogradnja,Centralno (gradsko),508.000 KM
+95765422,mostar,91.4,3,8. sprat,1983.0,Da,Ne,Da,Renoviran,Struja,284000
+12881476,Bihać,66.2,3,6,1984.0,Da,Da,Da,Renoviran,Čvrsto gorivo,118.000 KM
+20789932,SARAJEVO,74.7,3,9,2019.0,Da,Da,Da,Novogradnja,Centralno (gradsko),385.000 KM
+56937182,tuzla ,,3,Prizemlje,2015.0,Da,Ne,Da,Uobičajeno,,205000
+41383722,Vitez,,3,9,,Da,Ne,Da,Uobičajeno,Centralno (gradsko),137.000 KM
+18173984,Vitez,87.8,3,4,1974.0,,Ne,Da,Uobičajeno,Struja,140.000 KM
+47165013,Sarajevo ,60.5,2,10. sprat,1990.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,249000
+81853658,Sarajevo,63.1,3,prizemlje,1982.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),202000 KM
+35995727,Sarajevo ,80.6,3,Suteren,1988.0,Ne,Da,Da,Za renoviranje,,182.000 KM
+56456885,Vitez,87.2,3,3,,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),105.000 KM
+52274112,sarajevo,68.0,2,11,1991.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),244000
+32081775,SARAJEVO,86.5,3,9,2026.0,Da,Ne,Da,Novogradnja,Struja,587000
+10230564,Sarajevo,42.6,1,2,2014.0,Da,Da,Ne,Uobičajeno,Struja,163.000 KM
+85479142,sarajevo,99.5,4,3,1958.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),333000 KM
+99440678,Bihać,,3,6,1957.0,Da,Ne,Da,Renoviran,Struja,173000
+55867389,Banja Luka,57.8,2,2,1983.0,Ne,,Ne,Uobičajeno,Struja,160000
+84725458,Sarajevo ,55.3,2,7,1969.0,Da,Ne,Ne,Renoviran,Struja,194000
+41571913,SARAJEVO,55.7,2,2,2023.0,Da,Da,Ne,Novogradnja,,277000
+94884552,Sarajevo,66.0,2,10,2012.0,Da,Da,Da,Renoviran,Struja,274.000 KM
+61115557,tuzla ,36.1,1,4,2026.0,Da,,Da,Novogradnja,Plin,139.000 KM
+82005539,Vitez,61.6,2,10,2008.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,104.000 KM
+70534785,Bihać,96.7,4,2,1976.0,Ne,Ne,Ne,Renoviran,Plin,226000
+93129497,Zenica,57.2,2,9,2019.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),153.000 KM
+60292332,mostar,565.0,2,7,1964.0,Da,Da,Ne,Renoviran,Struja,153.000 KM
+86254341,Bihać,72.9,3,1,1988.0,Ne,Ne,Da,Za renoviranje,Struja,88.000 KM
+93950674,Travnik,107.6,4,5,1991.0,Da,Da,Ne,Za renoviranje,Čvrsto gorivo,129000
+78404991,Banjaluka,79.3,3,3,2019.0,Da,,Da,Novogradnja,Centralno (gradsko),Po dogovoru
+41857635,Banjaluka,77.9,2,10. sprat,1953.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),223.000 KM
+55828272,Banjaluka,89.1,3,10,1959.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+46895446,sarajevo,54.5,2,9,,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,156.000 KM
+72326172,zenica,69.9,3,3,2022.0,Ne,Da,Da,Novogradnja,Struja,192.000 KM
+87296899,SARAJEVO,49.3,1,Suteren,1965.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),198.000 KM
+79205620,tuzla ,37.6,1,9,,Da,Da,Ne,Za renoviranje,Centralno (gradsko),81000
+67373878,Tuzla,53.8,2,2,1993.0,,Ne,Da,Uobičajeno,Čvrsto gorivo,Po dogovoru
+58272874,Vitez,97.5,4,5,1961.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),166.000 KM
+96964006,mostar,,2,8,1975.0,Da,Ne,Ne,Renoviran,Struja,141.000 KM
+31946445,vitez,33.7,1,3. sprat,1967.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),52000
+81294818,tuzla ,41.6,2,1,1975.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),64000
+59621346,zenica,44.7,2,Suteren,2020.0,Ne,Da,Ne,Novogradnja,Centralno (gradsko),93000
+89708504,Banjaluka,48.0,1,11,1953.0,Da,Da,Da,Uobičajeno,Struja,134000 KM
+45932476,sarajevo,113.8,5,3,2014.0,Da,Da,Da,Za renoviranje,Struja,323.000 KM
+67124647,zenica,78.3,2,4,2010.0,Da,Ne,Ne,Uobičajeno,Plin,170.000 KM
+99996463,banja luka,89.3,3,Suteren,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),Po dogovoru
+46547596,Sarajevo ,86.7,4,4. sprat,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),391000
+21488105,banja luka,84.0,3,10,2026.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),365000
+25924459,vitez,79.4,3,11. sprat,1963.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),118.000 KM
+46639948,Sarajevo ,77.7,4,7. sprat,1954.0,Da,Ne,Da,Uobičajeno,Plin,250.000 KM
+10371283,sarajevo,56.4,2,8,1972.0,Da,Ne,Da,Renoviran,Plin,226.000 KM
+35333719,Sarajevo,,3,1,2019.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),448000
+72558925,tuzla ,82.6,3,11. sprat,2016.0,Da,Ne,Da,Za renoviranje,Struja,141.000 KM
+71027186,Banjaluka,42.6,1,Suteren,1995.0,Ne,Da,Da,Uobičajeno,Plin,109.000 KM
+70207262,Travnik,96.2,3,8,1997.0,Da,Da,Da,Uobičajeno,Plin,135.000 KM
+70227749,Bihać,59.9,2,7,2025.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),195000 KM
+16832494,banja luka,64.4,3,1,2004.0,Ne,Ne,Ne,Renoviran,Plin,183000
+94363109,Bihać,30.1,1,0,1961.0,Ne,Da,Ne,Renoviran,Centralno (gradsko),55.000 KM
+36796569,mostar,104.0,4,8. sprat,,Da,Ne,Ne,Novogradnja,Centralno (gradsko),372000
+74282962,Sarajevo ,86.7,4,4. sprat,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),391000
+52081160,Bihac,80.4,3,4. sprat,2010.0,Da,Ne,Da,Renoviran,Plin,211000
+37630450,Banjaluka,98.3,4,3,2023.0,Da,Da,Da,Novogradnja,Plin,385000
+45877526,sarajevo,63.7,3,11,2020.0,Da,Da,,Novogradnja,Centralno (gradsko),345000
+62484956,Zenica,100.1,4,10,1963.0,Da,Ne,Ne,Za renoviranje,,137000
+57469453,tuzla ,81.7,3,Suteren,2006.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),163.000 KM
+11239096,Tuzla,125.5,5,8,2016.0,Da,Da,Ne,Uobičajeno,Plin,300.000 KM
+20760677,Tuzla,54.6,2,prizemlje,2020.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),137000
+95263914,Banja Luka,79.4,3,8,1953.0,Da,Da,Da,Uobičajeno,Plin,205.000 KM
+54228388,zenica,73.2,3,1. sprat,1950.0,Ne,Da,Ne,Uobičajeno,Centralno (gradsko),127.000 KM
+98962447,banja luka,102.0,4,Prizemlje,1971.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),227000
+69130989,mostar,64.6,2,8. sprat,2019.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),209000
+76367366,mostar,48.3,2,9. sprat,1986.0,Da,Ne,Ne,Uobičajeno,Struja,121000
+85405341,sarajevo,83.2,3,8. sprat,,Da,Da,Da,Uobičajeno,Centralno (gradsko),322.000 KM
+68539793,Bijeljina,58.8,2,2,2010.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),125000
+77661646,tuzla ,89.9,4,1. sprat,2026.0,,Da,Ne,Novogradnja,Centralno (gradsko),280.000 KM
+33910451,Tuzla,71.7,3,9,1970.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),128000
+62799742,Banjaluka,41.4,1,9,1981.0,Da,Da,,Za renoviranje,,94000 KM
+43237486,sarajevo,50.4,1,9,1959.0,Da,Ne,Da,Za renoviranje,Struja,154000
+91801518,bijeljina,71.7,2,Prizemlje,2013.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),146000
+91655946,vitez,64.2,2,7,1999.0,Da,Ne,Ne,Uobičajeno,Čvrsto gorivo,89.000 KM
+41768363,Vitez,71.9,3,5,2009.0,Da,Da,Da,Renoviran,Struja,142.000 KM
+12255255,Banjaluka,62.2,2,7,2009.0,Da,Ne,Da,Renoviran,Centralno (gradsko),235000
+32450396,SARAJEVO,,2,7,2006.0,Da,,Da,Uobičajeno,Centralno (gradsko),224000 KM
+34554108,Sarajevo ,,2,Suteren,2012.0,,Ne,,Uobičajeno,Čvrsto gorivo,238000
+11737797,Banjaluka,40.7,1,5. sprat,,Da,Ne,Ne,Za renoviranje,Plin,83.000 KM
+94215304,SARAJEVO,35.9,1,3. sprat,1966.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),140000
+51942200,banja luka,67.5,2,8. sprat,,Da,Ne,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+23233853,zenica,55.7,2,1. sprat,1965.0,Ne,Da,Da,Renoviran,Struja,98000
+64865325,SARAJEVO,60.7,2,5,2025.0,,Ne,Da,Novogradnja,Centralno (gradsko),309000
+45766702,tuzla ,86.2,3,Suteren,2017.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),999999999
+25721160,Bijeljina,75.9,3,4,2019.0,Da,Da,Da,Novogradnja,Centralno (gradsko),208.000 KM
+50868609,Sarajevo,44.8,1,3. sprat,1965.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),180000 KM
+63887764,Tuzla,56.3,2,3,1960.0,Ne,,Da,Renoviran,Centralno (gradsko),110.000 KM
+68738259,SARAJEVO,73.1,3,6,1992.0,,Ne,Ne,Uobičajeno,Plin,304000
+30258961,mostar,42.4,1,7,2025.0,Da,Da,Da,Novogradnja,Plin,182000 KM
+65059595,Zenica,76.1,3,2,2018.0,Ne,Ne,Da,Novogradnja,Centralno (gradsko),210.000 KM
+81335847,Sarajevo,42.8,2,0,1993.0,Ne,Ne,Ne,Uobičajeno,Struja,136.000 KM
+66408610,Banjaluka,56.2,2,7. sprat,1971.0,Da,,Ne,Renoviran,Čvrsto gorivo,129000 KM
+95641092,Tuzla,72.8,2,1,2025.0,Da,Da,Da,Novogradnja,Centralno (gradsko),232.000 KM
+94636966,SARAJEVO,94.5,4,4,1964.0,Da,Da,Ne,Renoviran,Čvrsto gorivo,369000
+54573472,banja luka,64.9,3,1,2026.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,225.000 KM
+45350644,Bihac,50.9,2,3. sprat,2022.0,Da,Da,Da,Novogradnja,Centralno (gradsko),120000
+51165251,bijeljina,113.2,4,7,2012.0,Da,Da,Da,Za renoviranje,Centralno (gradsko),200.000 KM
+54083154,Zenica,52.8,2,4,1983.0,Da,Ne,Ne,Za renoviranje,Struja,67.000 KM
+25605443,bijeljina,105.6,4,5,1994.0,Da,Ne,Ne,Renoviran,Struja,193.000 KM
+96757673,mostar,63.8,2,2,,Ne,Ne,Ne,Novogradnja,Centralno (gradsko),238.000 KM
+61144282,tuzla ,78.9,3,3,1967.0,Ne,Ne,Da,Uobičajeno,Struja,153000
+21533724,Sarajevo ,29.5,1,1,2026.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),153000
+91268064,Bihac,52.5,2,11,2007.0,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,Po dogovoru
+95339054,mostar,61.4,2,Suteren,2003.0,Ne,,Ne,Za renoviranje,Plin,116.000 KM
+60507383,Sarajevo,89.5,3,6. sprat,2024.0,Da,Da,Da,Novogradnja,Struja,355000
+95345236,Travnik,42.2,1,6,2003.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),82.000 KM
+97370272,banja luka,106.3,3,3,2019.0,Da,Da,Ne,Novogradnja,Čvrsto gorivo,410.000 KM
+95812745,SARAJEVO,70.5,3,8. sprat,2022.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,362.000 KM
+96757258,SARAJEVO,63.1,2,7,1963.0,Da,,Da,Za renoviranje,Centralno (gradsko),180000
+16032616,Travnik,61.7,2,1,1954.0,Ne,Ne,Da,Uobičajeno,Struja,98000
+12785485,Vitez,93.2,4,2,2025.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,217000 KM
+61980969,SARAJEVO,84.5,3,Suteren,1991.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),263000
+77328094,vitez,59.1,2,7,1970.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),71.000 KM
+85435465,SARAJEVO,57.0,2,5,2025.0,Da,Da,Da,Novogradnja,Centralno (gradsko),243000
+67758529,Bijeljina,106.6,4,6,1979.0,Da,Ne,Da,Uobičajeno,,219.000 KM
+38233136,Mostar,,2,5. sprat,1995.0,Da,Ne,Da,Uobičajeno,Struja,123000
+93961887,banja luka,99.0,4,4,1966.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),204.000 KM
+63150536,Bihac,59.3,2,0,2002.0,Ne,Ne,Da,Uobičajeno,Plin,93.000 KM
+71337546,Sarajevo ,87.7,3,3,2004.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),344000 KM
+33080067,Tuzla,56.2,2,10,2008.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+78291806,Tuzla,83.6,4,9,2011.0,Da,Ne,Da,Uobičajeno,Struja,271000
+21665210,Bihac,,4,11. sprat,1977.0,,Ne,Ne,Renoviran,Centralno (gradsko),236000
+88346749,banja luka,136.1,5,4,1999.0,Da,Da,Da,Za renoviranje,Centralno (gradsko),281000
+86703072,Banja Luka,49.2,1,9,2012.0,Da,,Ne,Uobičajeno,Centralno (gradsko),144000
+71447770,Vitez,39.5,1,9,2024.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,84.000 KM
+98309832,Banja Luka,85.2,4,5. sprat,1992.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),202000
+91910061,mostar,34.5,1,3,1997.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,84.000 KM
+16277176,SARAJEVO,55.3,1,5,1984.0,Da,Ne,Ne,Renoviran,Plin,194.000 KM
+29873753,SARAJEVO,80.7,3,9,2023.0,Da,Da,Da,Novogradnja,Struja,386000
+20918880,Vitez,57.6,2,1,2022.0,Ne,Da,Da,Novogradnja,Struja,141.000 KM
+38870344,Bihać,42.0,1,Suteren,2000.0,,Ne,Da,Renoviran,,75.000 KM
+62974620,Mostar,67.7,2,1. sprat,1959.0,Ne,Ne,Ne,Uobičajeno,Centralno (gradsko),160.000 KM
+22939692,Sarajevo,85.8,3,11,1953.0,Da,Ne,Da,Uobičajeno,Plin,283000
+17768014,Bihac,70.6,3,0,1993.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),135000
+67988248,Bijeljina,75.4,2,5,1999.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),189000
+66804881,Banjaluka,125.5,5,Prizemlje,2020.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),345.000 KM
+42959384,zenica,58.6,2,2,2026.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),144.000 KM
+74753716,Zenica,95.6,4,9,2007.0,,Da,Da,Renoviran,Struja,176000
+63262226,SARAJEVO,78.2,3,8. sprat,1994.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),298000 KM
+47316648,Bihac,37.4,1,8,1971.0,,Da,Ne,Uobičajeno,,Po dogovoru
+16142094,Tuzla,83.6,3,11,1990.0,Da,Ne,Da,Uobičajeno,Plin,181.000 KM
+78061884,zenica,,2,Suteren,1976.0,Ne,Da,Ne,Uobičajeno,Struja,74.000 KM
+66214522,Bijeljina,87.6,4,10,1956.0,Da,Da,Ne,Uobičajeno,Plin,176.000 KM
+20226611,Banja Luka,57.0,2,2,1959.0,Ne,Ne,Ne,Za renoviranje,Centralno (gradsko),82000
+26912691,bijeljina,48.6,1,1. sprat,2000.0,Ne,Ne,Ne,Uobičajeno,Struja,89000
+37111276,Bihac,107.8,4,7,1967.0,Da,Da,Ne,Renoviran,Struja,247.000 KM
+26117611,SARAJEVO,64.1,2,8. sprat,,Da,Ne,Da,Novogradnja,Centralno (gradsko),333000
+82687499,Banjaluka,76.1,3,4,1986.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),218.000 KM
+94018984,Vitez,55.3,1,2,1997.0,Ne,Ne,Ne,Renoviran,Plin,95000 KM
+49455532,Sarajevo ,,5,8. sprat,2019.0,Da,,Ne,Novogradnja,Struja,568000
+31541993,Banjaluka,46.7,1,0,1963.0,Ne,Ne,Ne,Renoviran,Plin,135.000 KM
+99256415,tuzla ,,3,4. sprat,2008.0,Da,Da,Ne,Renoviran,Struja,227000
+65904651,Travnik,71.7,3,8,1964.0,Da,Ne,Da,Uobičajeno,Struja,109000
+95862779,banja luka,86.8,3,Suteren,1992.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),190.000 KM
+32265277,Sarajevo ,,2,0,2004.0,Ne,Ne,Ne,Uobičajeno,Centralno (gradsko),178000
+16086064,Sarajevo,56.3,1,4,1963.0,Da,Da,Da,Renoviran,Centralno (gradsko),218000 KM
+53278846,Bihać,58.0,2,4,1956.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),95.000 KM
+83538687,Sarajevo ,108.6,4,9,1969.0,Da,,Ne,Renoviran,Centralno (gradsko),468.000 KM
+85347236,Banja Luka,58.1,2,6,1977.0,Da,Ne,,Za renoviranje,Čvrsto gorivo,104000
+52514207,bijeljina,59.0,2,6,2025.0,,Da,Da,Novogradnja,Plin,179000
+34269974,Zenica,64.4,2,Suteren,2002.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+14236854,Bihac,78.9,3,1. sprat,1989.0,Ne,Ne,Ne,Uobičajeno,Centralno (gradsko),169000
+49226575,Bihać,58.9,2,Suteren,2016.0,Da,Ne,Da,Uobičajeno,Struja,93000
+11642712,Banjaluka,42.8,2,7,1976.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),91000
+94130229,Bijeljina,63.2,2,7,1994.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),141.000 KM
+79249788,Banjaluka,60.6,2,2. sprat,1974.0,,Ne,,Za renoviranje,Centralno (gradsko),113.000 KM
+39418700,Banjaluka,84.9,4,9. sprat,2023.0,Da,Da,Da,Novogradnja,,337000
+41955328,sarajevo,72.7,3,Suteren,2018.0,Da,Ne,Da,Novogradnja,Čvrsto gorivo,287000 KM
+42139017,Zenica,69.8,2,Prizemlje,2024.0,Ne,Ne,Da,Novogradnja,Struja,126.000 KM
+87404823,Sarajevo ,77.7,3,1. sprat,1995.0,Ne,Ne,Da,Za renoviranje,Struja,165000
+75137976,tuzla ,79.1,3,10,1993.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,172000
+17970539,Bihać,50.5,2,6,1981.0,Da,Ne,Da,Renoviran,Centralno (gradsko),86000
+37565576,Bihać,108.0,5,6. sprat,1997.0,Da,Ne,Ne,Uobičajeno,Čvrsto gorivo,199000
+80400730,Banja Luka,54.4,2,8,,Da,Da,Da,Uobičajeno,Plin,144000 KM
+42082474,Zenica,58.3,2,4,1956.0,Da,Da,Da,Za renoviranje,Čvrsto gorivo,78.000 KM
+83241543,Banjaluka,,2,6,2017.0,Da,Da,Da,Renoviran,Centralno (gradsko),169.000 KM
+55663435,sarajevo,72.4,3,5,2000.0,,Ne,,Uobičajeno,Centralno (gradsko),249.000 KM
+79846198,Sarajevo,64.2,2,4. sprat,1978.0,Da,,Da,Uobičajeno,Plin,240.000 KM
+57499412,Sarajevo ,29.4,1,10,2019.0,,Da,Ne,Novogradnja,Centralno (gradsko),146000 KM
+76094151,Bijeljina,67.2,3,4. sprat,1955.0,Da,Ne,Da,Renoviran,Plin,165000
+48834015,Banja Luka,60.9,2,7. sprat,1982.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),120000
+31401036,SARAJEVO,110.9,5,6,1987.0,Da,Ne,Ne,Uobičajeno,Struja,375000
+89392469,Travnik,40.9,1,9. sprat,2023.0,Da,Da,Da,Novogradnja,Plin,97.000 KM
+47505923,Travnik,78.8,2,1. sprat,2003.0,Ne,Da,Ne,Uobičajeno,Plin,118000
+10835659,Bijeljina,106.5,5,0,2021.0,Da,Da,,Novogradnja,Struja,237000
+44735710,Sarajevo,76.4,3,4,2009.0,Da,Da,Da,Uobičajeno,Plin,366000
+46982019,Mostar,59.8,2,6,2008.0,Da,Ne,Da,Za renoviranje,Plin,130000
+31693427,mostar,58.0,2,5,2005.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),109000 KM
+96644288,tuzla ,81.7,3,Suteren,2006.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),163.000 KM
+54252139,Tuzla,89.0,3,2,1993.0,Ne,Ne,Ne,Za renoviranje,Centralno (gradsko),174000 KM
+43332289,tuzla ,79.2,3,3. sprat,2009.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,236000
+72777972,Sarajevo,73.9,3,8,1999.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),258000
+67595633,tuzla ,57.2,2,11. sprat,2025.0,Da,,Ne,Novogradnja,,128000
+53085409,Banjaluka,62.2,2,10. sprat,2012.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,175000
+97744356,Sarajevo,56.6,2,4,2022.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),275.000 KM
+97701794,Banjaluka,66.5,3,11,2022.0,Da,Ne,Ne,Novogradnja,Čvrsto gorivo,219.000 KM
+52845500,Banjaluka,72.3,3,8. sprat,2019.0,Da,Da,Da,Novogradnja,Centralno (gradsko),280000
+73788259,SARAJEVO,73.9,3,5,2022.0,Da,Ne,Da,Novogradnja,Struja,307.000 KM
+59624974,Travnik,56.7,2,10. sprat,1958.0,Da,,Da,Renoviran,Čvrsto gorivo,106.000 KM
+49842918,Vitez,42.2,1,8. sprat,2021.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),87000
+49746864,Sarajevo ,96.0,3,11,2026.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),593.000 KM
+46356178,SARAJEVO,66.7,2,Prizemlje,1964.0,Ne,Ne,Da,Uobičajeno,Struja,236000
+85688614,Banja Luka,78.4,3,9,1977.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,194.000 KM
+62524595,tuzla ,61.5,2,6. sprat,,Da,Da,Da,Novogradnja,Centralno (gradsko),168.000 KM
+52410952,Sarajevo ,80.8,3,2. sprat,1955.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),258.000 KM
+48858759,bijeljina,77.5,3,9. sprat,,Da,Ne,Da,Renoviran,Centralno (gradsko),189.000 KM
+65682056,Mostar,48.6,1,9. sprat,1996.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),149000 KM
+29974446,mostar,85.8,3,1,1962.0,Ne,Da,Da,Uobičajeno,Struja,Po dogovoru
+32131088,SARAJEVO,49.6,1,11. sprat,1980.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,173.000 KM
+56894136,Zenica,74.4,3,2,1961.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),122.000 KM
+38725228,Sarajevo ,36.1,1,7,1971.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),118000
+70544313,SARAJEVO,65.7,3,9,2025.0,Da,Da,Da,Novogradnja,Struja,298.000 KM
+91136811,Banja Luka,65.0,3,9,,Da,Da,Da,Renoviran,Centralno (gradsko),196000
+42260044,mostar,63.2,2,1,2023.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),240.000 KM
+61991682,SARAJEVO,74.2,3,7,1992.0,Da,Ne,,Uobičajeno,Struja,244.000 KM
+35499134,Zenica,52.6,2,5. sprat,2004.0,Da,Ne,Ne,Renoviran,Čvrsto gorivo,107.000 KM
+81407773,vitez,79.7,3,0,2016.0,,Da,Da,Uobičajeno,Plin,127.000 KM
+29565333,vitez,63.8,2,8,2019.0,Da,Da,,Novogradnja,Struja,146000
+56988387,tuzla ,62.2,2,3,1952.0,Ne,Ne,Da,Renoviran,Čvrsto gorivo,107000
+42653961,Banja Luka,111.3,4,3,2021.0,Da,,Da,Novogradnja,Plin,430.000 KM
+78835999,banja luka,82.6,3,9,1960.0,Da,Da,Da,Renoviran,Centralno (gradsko),253.000 KM
+31993079,Vitez,94.9,4,5,1959.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,103000
+28101716,Travnik,66.8,3,4,2001.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),101000
+78678884,Travnik,88.1,4,Suteren,1952.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),147.000 KM
+60124986,Vitez,81.6,3,11. sprat,2022.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,164000
+67484280,bijeljina,57.1,2,11,2019.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,168000
+81467418,Travnik,53.7,2,6,2023.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),131000
+35823900,Bijeljina,67.3,2,6. sprat,1953.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,131000
+31714018,sarajevo,58.1,2,10,1990.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),226000
+99264813,Zenica,66.0,2,2,2026.0,,Da,Da,Novogradnja,Centralno (gradsko),143.000 KM
+20028953,banja luka,34.6,1,Prizemlje,2018.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),116.000 KM
+68110491,Banja Luka,94.7,3,7. sprat,1951.0,Da,,Da,Uobičajeno,Plin,286000 KM
+44998682,Bihac,54.9,2,6,2011.0,Da,Ne,Ne,Uobičajeno,Čvrsto gorivo,90000
+22822563,Bihać,104.7,4,9,1953.0,Da,Ne,Da,Uobičajeno,,177000
+95796934,Travnik,63.1,2,8. sprat,2011.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,92000 KM
+84640355,banja luka,84.3,3,1. sprat,,Da,Ne,Ne,Novogradnja,Čvrsto gorivo,304.000 KM
+29982172,banja luka,88.1,4,6. sprat,1977.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),257000
+77833187,Banjaluka,102.0,4,7,1998.0,Da,Ne,Da,Uobičajeno,Plin,286.000 KM
+79098007,Tuzla,87.1,4,8. sprat,1972.0,Da,,Da,Renoviran,,156000 KM
+55002577,Sarajevo ,62.6,3,Suteren,1969.0,Ne,Da,Ne,Uobičajeno,Centralno (gradsko),236000
+31011716,Sarajevo ,34.4,1,5,2018.0,Da,Da,Da,Novogradnja,Centralno (gradsko),184.000 KM
+16544848,tuzla ,63.2,2,6,1964.0,Da,Ne,,Uobičajeno,Plin,140.000 KM
+42172948,Tuzla,32.3,1,2,,Ne,Da,Da,Novogradnja,Struja,101.000 KM
+21206639,Banja Luka,65.5,2,5,,Da,Da,Da,Novogradnja,Struja,264000
+97177956,Mostar,96.3,4,8. sprat,1966.0,Da,,Da,Renoviran,Struja,255000
+47623173,banja luka,81.4,3,7,2004.0,Da,Da,Da,Uobičajeno,Plin,263000
+87894528,Tuzla,68.2,2,0,1951.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),134000
+83559032,Sarajevo,84.7,3,5. sprat,1961.0,Da,Da,Da,Uobičajeno,Struja,343.000 KM
+37311479,sarajevo,,2,3,,Da,Ne,Da,Novogradnja,Čvrsto gorivo,259.000 KM
+82129670,Banja Luka,57.7,2,Suteren,2016.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),164000
+52260173,Sarajevo,79.0,3,11. sprat,1959.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),320.000 KM
+66690300,Travnik,,1,10,2024.0,Da,Da,,Novogradnja,Centralno (gradsko),104000 KM
+35787598,vitez,45.4,1,10. sprat,1988.0,Da,Da,Ne,Uobičajeno,Struja,54.000 KM
+10696802,Mostar,36.9,1,9,,Da,Da,Ne,Za renoviranje,Čvrsto gorivo,63000
+27141056,Travnik,65.4,3,9,2007.0,Da,Da,Ne,Za renoviranje,Plin,91000 KM
+39981007,Banja Luka,24.2,1,1,2008.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),79.000 KM
+59237225,bijeljina,98.9,4,3,1991.0,,Ne,Ne,Uobičajeno,Centralno (gradsko),Po dogovoru
+86787811,mostar,66.4,2,Prizemlje,2014.0,Da,Da,Da,Za renoviranje,,120.000 KM
+25920823,bijeljina,78.0,3,2,1969.0,Ne,Ne,,Za renoviranje,Struja,Po dogovoru
+74922925,banja luka,51.0,1,Prizemlje,2009.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),155000
+27950739,Sarajevo ,77.7,4,7. sprat,1954.0,Da,Ne,Da,Uobičajeno,Plin,250.000 KM
+82953577,Zenica,63.6,2,7,1969.0,Da,,Da,Uobičajeno,Centralno (gradsko),107000
+83327009,Banjaluka,101.8,3,6,1998.0,Da,Ne,Da,Uobičajeno,Plin,217.000 KM
+15668312,Mostar,54.5,2,6. sprat,1979.0,Da,Da,Da,Uobičajeno,Struja,139000
+29598091,Travnik,55.8,2,3. sprat,1980.0,Ne,Ne,Da,Uobičajeno,Struja,77000
+94669249,Mostar,85.6,3,6,1958.0,Da,Da,,Uobičajeno,,254000
+66909164,sarajevo,93.6,4,8. sprat,2000.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,378000
+30614489,vitez,73.4,3,prizemlje,1955.0,Ne,Ne,Ne,Renoviran,Čvrsto gorivo,103.000 KM
+99653509,Sarajevo,79.1,3,4,2011.0,,Ne,Ne,Uobičajeno,Centralno (gradsko),Po dogovoru
+39906370,tuzla ,69.0,2,10. sprat,1965.0,Da,Da,Ne,Za renoviranje,Centralno (gradsko),118.000 KM
+35973246,Bihać,42.1,2,5,2009.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),84.000 KM
+85652471,Bihac,100.1,4,7. sprat,2011.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,206000
+96451589,Sarajevo,60.0,2,5. sprat,1959.0,Da,,Da,Za renoviranje,Centralno (gradsko),183000
+46559724,Bihac,48.8,1,Suteren,1968.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),76.000 KM
+68093087,Sarajevo,85.5,3,8. sprat,2023.0,,Da,Ne,Novogradnja,Čvrsto gorivo,427.000 KM
+67876902,mostar,80.2,3,1,2011.0,Ne,Da,Ne,Uobičajeno,Čvrsto gorivo,194000
+30328999,sarajevo,64.2,1,2,1972.0,Ne,Da,Ne,Za renoviranje,,177000
+59712721,Bijeljina,57.0,1,9. sprat,2025.0,Da,Da,Da,Novogradnja,Centralno (gradsko),168.000 KM
+15009205,Sarajevo,74.2,3,10,1969.0,Da,Ne,Ne,Za renoviranje,Plin,187000
+87946866,Mostar,46.0,1,1,2021.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),148.000 KM
+84537105,Travnik,85.7,4,1,1965.0,,Da,Da,Uobičajeno,Centralno (gradsko),128.000 KM
+24051118,Travnik,93.4,4,10,2019.0,Da,Ne,Da,Novogradnja,Plin,217.000 KM
+88070544,Bihać,42.0,1,Suteren,2000.0,,Ne,Da,Renoviran,,75.000 KM
+18801205,Zenica,70.3,3,5. sprat,2026.0,Da,Ne,Ne,Novogradnja,,136000
+17884697,Banja Luka,70.5,2,2. sprat,2018.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),Po dogovoru
+66911836,Sarajevo,82.4,3,8. sprat,1996.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),340.000 KM
+81727523,Banja Luka,97.8,4,4,1998.0,Da,Ne,Ne,Uobičajeno,Plin,Po dogovoru
+86017752,Sarajevo ,42.0,2,7,1955.0,Da,Ne,Ne,Za renoviranje,Struja,118000
+39849283,sarajevo,70.3,3,5,1992.0,Da,Ne,Da,Renoviran,Plin,306.000 KM
+93079145,sarajevo,50.1,2,Prizemlje,,Ne,Ne,Da,Uobičajeno,Struja,135.000 KM
+58573977,mostar,62.9,2,2. sprat,1999.0,Ne,Da,Da,Uobičajeno,,142.000 KM
+45993307,zenica,77.8,3,10,2020.0,Da,Ne,Da,Novogradnja,Struja,153000
+41033771,Travnik,42.0,1,2,1975.0,Ne,Ne,Da,Renoviran,Plin,63000
+76137093,Bihac,73.0,3,5,1975.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),Po dogovoru
+43350172,vitez,105.8,4,2. sprat,2001.0,Ne,Ne,Da,Renoviran,Struja,198.000 KM
+45170784,bijeljina,75.4,2,2,1966.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),126000
+44902956,Sarajevo ,62.5,2,3,2023.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),279.000 KM
+45776746,Bijeljina,79.1,3,11. sprat,1986.0,Da,Da,Ne,Renoviran,Centralno (gradsko),223.000 KM
+12179102,vitez,82.5,3,5. sprat,2020.0,Da,Da,Da,Novogradnja,Centralno (gradsko),196000
+88701248,Sarajevo,72.7,3,1,2012.0,Da,Da,Da,Za renoviranje,Struja,180000
+32509947,Bihać,97.2,4,8,1997.0,Da,Da,Ne,Uobičajeno,Čvrsto gorivo,196.000 KM
+50258596,SARAJEVO,57.2,2,2. sprat,1987.0,Ne,,Da,Uobičajeno,Plin,193000
+25315503,tuzla ,41.7,1,2. sprat,1989.0,Ne,Ne,Da,Renoviran,Čvrsto gorivo,97.000 KM
+58283019,banja luka,,1,9. sprat,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),222000 KM
+34175135,vitez,,1,8. sprat,2005.0,Da,Ne,,Uobičajeno,Centralno (gradsko),45000
+25276434,Sarajevo ,78.6,3,8,,Da,Ne,Da,Za renoviranje,Centralno (gradsko),208.000 KM
+35985441,SARAJEVO,86.8,3,11,2017.0,Da,Da,Da,Za renoviranje,Struja,217000
+91427399,vitez,70.3,2,10,1958.0,Da,Ne,,Uobičajeno,Struja,110000
+87301851,Tuzla,75.5,3,2,1996.0,,Ne,Da,Za renoviranje,Centralno (gradsko),137000
+81094884,Tuzla,59.1,2,5,2011.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),162000
+28303849,Banja Luka,115.6,5,5,1981.0,Da,Da,Da,Uobičajeno,Struja,Po dogovoru
+68486674,Tuzla,80.5,3,6. sprat,1973.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),177.000 KM
+83736886,SARAJEVO,52.4,1,7,1989.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),199000 KM
+68482168,Zenica,19.8,1,3,1982.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,40.000 KM
+87340813,SARAJEVO,40.0,1,10,2015.0,,Ne,Ne,Za renoviranje,Centralno (gradsko),115.000 KM
+28095036,Sarajevo,67.1,3,6. sprat,1998.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),250000
+56265578,banja luka,102.0,4,Prizemlje,1971.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),227000
+39740804,vitez,,2,Suteren,2023.0,Da,Da,Da,Novogradnja,Centralno (gradsko),114.000 KM
+75206400,Sarajevo ,58.6,2,8,2000.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),186000
+21503997,Tuzla,53.1,2,Prizemlje,1987.0,Ne,Da,,Renoviran,Centralno (gradsko),124000
+38674686,Sarajevo ,75.3,2,3. sprat,1966.0,Ne,Da,Da,Renoviran,Centralno (gradsko),344000
+73220320,Sarajevo ,65.2,3,Suteren,2020.0,Ne,Da,Da,Novogradnja,,269000
+11599383,zenica,78.8,3,10. sprat,1964.0,Da,,Da,Renoviran,Čvrsto gorivo,127000
+33014971,vitez,,2,0,,Ne,Ne,Da,Renoviran,Plin,83000
+73868636,zenica,,3,9,2016.0,Da,Da,Da,Renoviran,Centralno (gradsko),176000
+31549746,Sarajevo,42.8,1,3,1950.0,Ne,Ne,Da,Uobičajeno,Struja,132.000 KM
+64577152,bijeljina,40.7,2,7. sprat,1968.0,Da,Ne,Da,Uobičajeno,,106.000 KM
+46041203,Banja Luka,92.9,4,4. sprat,2018.0,Da,,Ne,Novogradnja,Struja,296000
+51522726,Sarajevo,98.1,4,2,1997.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),335.000 KM
+42232448,Tuzla,,4,Suteren,2010.0,Ne,Ne,Da,Za renoviranje,Struja,128.000 KM
+90882101,Sarajevo ,101.9,4,6,1973.0,Da,Da,Da,Renoviran,Centralno (gradsko),435000
+74877235,Bihac,74.4,3,11,1982.0,,Ne,Da,Renoviran,Centralno (gradsko),140000
+75453204,sarajevo,45.1,1,prizemlje,2025.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),235000
+81241651,tuzla ,84.6,3,6,1969.0,Da,Ne,Da,Uobičajeno,,215000
+48302308,Banja Luka,55.9,2,Suteren,1973.0,Ne,Ne,Ne,Za renoviranje,Centralno (gradsko),99.000 KM
+19295976,SARAJEVO,41.1,1,11. sprat,2021.0,Da,Da,Da,Novogradnja,Centralno (gradsko),198.000 KM
+14804095,Banja Luka,103.0,4,4,1978.0,,Ne,Ne,Uobičajeno,Centralno (gradsko),239000
+53391051,tuzla ,86.1,3,10. sprat,1985.0,Da,Ne,Da,Za renoviranje,Struja,145000
+88847715,tuzla ,72.3,3,8,2019.0,Da,Ne,Da,Novogradnja,Čvrsto gorivo,215.000 KM
+53460019,Travnik,53.6,2,3,2022.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,107.000 KM
+98617851,bijeljina,38.4,1,1. sprat,2001.0,,Ne,Da,Uobičajeno,Centralno (gradsko),89.000 KM
+57111522,Travnik,85.7,3,3,1999.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),149000
+67106892,banja luka,69.8,3,3. sprat,,Ne,Ne,Da,Renoviran,Centralno (gradsko),205.000 KM
+16986613,Banja Luka,81.1,3,8,2024.0,,Da,Da,Novogradnja,Centralno (gradsko),387.000 KM
+79138053,Sarajevo,65.8,2,11,1987.0,Da,Da,Da,Renoviran,Centralno (gradsko),320000
+90012652,Banja Luka,78.7,2,2,2026.0,Da,Da,Da,Novogradnja,Struja,310000
+55542235,Travnik,50.6,2,10. sprat,1995.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,77.000 KM
+91409592,Travnik,48.7,2,1,1976.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),81000
+31297854,Sarajevo,85.1,3,8,,Da,Ne,Da,Uobičajeno,Struja,352000
+54030470,bijeljina,55.3,2,Suteren,2020.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),169000
+92086073,bijeljina,88.7,3,2. sprat,2024.0,Da,Da,Da,Novogradnja,Struja,248000
+64328581,Tuzla,86.2,4,10,1981.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),213.000 KM
+71951555,Mostar,71.6,3,3,2021.0,Da,Ne,Ne,Novogradnja,Čvrsto gorivo,211000
+46292300,zenica,48.9,1,Suteren,1994.0,Ne,Ne,Da,Uobičajeno,Struja,81000 KM
+59370674,Sarajevo,67.5,2,11,1969.0,Da,Ne,Da,Renoviran,Plin,286.000 KM
+43440877,Zenica,61.4,2,11. sprat,1973.0,Da,Da,Da,Renoviran,Plin,144.000 KM
+71387591,Banja Luka,52.5,2,prizemlje,,Da,Da,Da,Novogradnja,Struja,168.000 KM
+15020794,SARAJEVO,71.3,3,11. sprat,1968.0,Da,Ne,Da,Uobičajeno,Struja,235000
+56067525,Travnik,49.9,2,7,2009.0,,Ne,Da,Za renoviranje,Centralno (gradsko),60000
+93685134,SARAJEVO,81.0,3,1,,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),318000
+15254604,Banja Luka,90.5,3,9. sprat,2005.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),277000
+50600462,mostar,49.2,2,1,1978.0,Ne,Da,Da,Renoviran,Centralno (gradsko),123.000 KM
+69439702,sarajevo,52.2,2,9,1984.0,Da,,Da,Za renoviranje,Plin,Po dogovoru
+17610294,Sarajevo,56.4,2,11. sprat,2021.0,Da,Ne,Da,Novogradnja,Struja,262.000 KM
+10469519,Sarajevo ,,5,5. sprat,2024.0,Da,,Ne,Novogradnja,Centralno (gradsko),704.000 KM
+24863689,Mostar,38.9,1,Suteren,1968.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),86000
+29831120,Bijeljina,64.0,3,Prizemlje,2010.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),107.000 KM
+89078967,banja luka,91.8,3,6,1996.0,Da,Ne,Da,Uobičajeno,Struja,302.000 KM
+24038133,Sarajevo,89.7,3,prizemlje,2020.0,Da,Ne,Da,Novogradnja,Struja,444.000 KM
+67642543,zenica,83.8,3,8,1992.0,Da,Da,Da,Renoviran,Struja,182000
+40611002,Sarajevo ,60.8,3,prizemlje,1999.0,Ne,Ne,Da,Za renoviranje,Struja,152.000 KM
+58200393,sarajevo,59.6,2,7,2022.0,Da,Ne,Da,Novogradnja,,278000 KM
+91748406,Bihać,,2,1,2021.0,Ne,Da,Da,Novogradnja,Struja,124.000 KM
+87244582,tuzla ,,4,7. sprat,2012.0,,Da,Da,Za renoviranje,Čvrsto gorivo,156.000 KM
+17173145,Banjaluka,45.7,1,9. sprat,1999.0,,Ne,Da,Renoviran,Centralno (gradsko),165.000 KM
+18016622,tuzla ,92.7,4,1. sprat,1951.0,Ne,Ne,Ne,Uobičajeno,Struja,188000
+42166562,banja luka,58.1,2,11,2006.0,Da,Ne,Ne,Renoviran,Struja,200000
+82788327,Zenica,49.6,1,4,1993.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),Po dogovoru
+78360574,mostar,77.4,3,6. sprat,1991.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),195000
+65657681,SARAJEVO,57.2,2,9,1981.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),198.000 KM
+87678244,Bijeljina,71.0,3,9,1976.0,Da,Da,Ne,Za renoviranje,Centralno (gradsko),140.000 KM
+26403218,Mostar,87.3,3,10,1973.0,Da,Ne,Da,Za renoviranje,Plin,151.000 KM
+76251621,Bihać,65.6,2,7,2006.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),114000
+97240244,Tuzla,82.3,3,7. sprat,1967.0,Da,Da,,Za renoviranje,,132000
+96869045,Travnik,49.3,1,11. sprat,2006.0,Da,Ne,Da,Za renoviranje,Plin,70000
+74011721,Bijeljina,87.8,4,7,1972.0,Da,,Da,Uobičajeno,,142.000 KM
+72632567,SARAJEVO,54.2,2,Suteren,1986.0,Ne,Ne,Da,Uobičajeno,Struja,172000
+30132813,vitez,128.0,5,2,1968.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),181000
+77032077,Banjaluka,37.6,1,3,2016.0,Da,,Da,Uobičajeno,Plin,96.000 KM
+32257452,tuzla ,63.4,2,6. sprat,2011.0,Da,Ne,Da,Uobičajeno,Plin,Po dogovoru
+47986095,sarajevo,72.4,3,8,1992.0,Da,,Da,Uobičajeno,Centralno (gradsko),264000 KM
+20526653,Bihać,80.0,3,4,1960.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),164.000 KM
+37184794,banja luka,72.5,2,8,1990.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),178000 KM
+16828036,Zenica,50.1,1,11,1975.0,Da,Da,Da,Renoviran,Centralno (gradsko),91.000 KM
+51568778,Travnik,69.0,3,4. sprat,2026.0,Da,,Da,Novogradnja,Plin,161.000 KM
+16508592,Tuzla,111.7,5,9,,Da,Ne,Da,Uobičajeno,Struja,184.000 KM
+79112527,bijeljina,43.0,1,2,1993.0,Ne,Ne,Ne,Za renoviranje,Čvrsto gorivo,64000
+69016166,Tuzla,92.7,3,5,,Da,Da,Da,Uobičajeno,Čvrsto gorivo,192000 KM
+68523674,Sarajevo,30.8,1,7,2008.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),104000 KM
+73288880,Sarajevo ,108.9,5,3,2026.0,Da,Da,Ne,Novogradnja,,528000
+79470907,zenica,60.1,2,Suteren,2009.0,Da,Ne,Ne,Za renoviranje,Čvrsto gorivo,69000 KM
+70810171,Vitez,62.7,2,Suteren,1999.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),93.000 KM
+66482792,Sarajevo ,81.0,3,3,2008.0,Da,Ne,Da,Za renoviranje,Plin,261000 KM
+26434513,mostar,101.0,4,3,2018.0,Da,Da,Da,Novogradnja,Centralno (gradsko),285.000 KM
+75979120,sarajevo,60.1,2,9. sprat,,Da,Da,Da,Novogradnja,Centralno (gradsko),396000
+53830140,Tuzla,66.9,2,5,1968.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),151.000 KM
+24010216,Bijeljina,54.2,1,10. sprat,1987.0,Da,Ne,Da,Za renoviranje,Struja,71000
+53265876,Sarajevo,76.8,3,2,1982.0,Ne,Da,Ne,Renoviran,Centralno (gradsko),Po dogovoru
+39129267,Zenica,101.7,4,8. sprat,2005.0,Da,Ne,,Uobičajeno,Struja,195000 KM
+27908319,vitez,58.8,2,11,2019.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),138000
+60507258,sarajevo,88.0,3,6,1997.0,Da,Da,Ne,Uobičajeno,Struja,340.000 KM
+90527104,Bihać,124.4,5,9,2020.0,Da,Da,Da,Novogradnja,Centralno (gradsko),302000
+11489267,Vitez,63.8,3,Suteren,2025.0,,Ne,Da,Novogradnja,Struja,119000
+22142319,Travnik,53.2,1,2,2015.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,78000
+92106749,Tuzla,55.6,2,2. sprat,,Ne,Ne,Da,Renoviran,Plin,141000
+72181350,zenica,33.4,1,prizemlje,,Da,Da,Da,Novogradnja,Centralno (gradsko),87000
+31554084,SARAJEVO,56.6,1,Suteren,2020.0,Da,Da,Ne,Novogradnja,Plin,252.000 KM
+43226719,Sarajevo ,77.7,3,8,2002.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),352000
+17965197,vitez,65.7,2,Prizemlje,1977.0,Ne,Da,Da,Uobičajeno,Struja,79.000 KM
+85923002,mostar,79.5,3,1. sprat,1968.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),198000
+69782518,SARAJEVO,45.6,2,8,2023.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),229000
+30896405,Vitez,83.5,3,7. sprat,2013.0,Da,,Ne,Uobičajeno,Plin,126000
+27436514,Banja Luka,60.0,2,9. sprat,1953.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),116000
+72203214,mostar,71.2,3,3. sprat,2023.0,Da,Ne,Da,Novogradnja,,248000
+60574123,zenica,90.4,3,Suteren,,Da,Da,Da,Novogradnja,Centralno (gradsko),180000
+77411083,Sarajevo,70.5,2,2,2026.0,Ne,Da,Da,Novogradnja,Struja,329000
+32407900,Banjaluka,64.6,3,4,1951.0,Da,Ne,Da,Uobičajeno,Plin,157000 KM
+99499268,Sarajevo ,44.7,1,5,2011.0,Da,Da,Da,Renoviran,Čvrsto gorivo,160000
+24934736,Zenica,65.9,2,5,1956.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),121.000 KM
+26050989,Tuzla,91.9,3,7. sprat,1995.0,Da,Ne,Da,Uobičajeno,,180.000 KM
+76149646,Sarajevo,57.6,1,11,1965.0,Da,Ne,Da,Renoviran,Struja,220.000 KM
+60832761,banja luka,33.5,1,Suteren,2025.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),121.000 KM
+44953551,Banja Luka,65.8,2,2,2019.0,Ne,Da,Da,Novogradnja,Plin,206000
+76269967,Vitez,64.4,2,4,1972.0,Da,Da,Ne,Uobičajeno,Struja,60.000 KM
+61699438,SARAJEVO,39.0,1,10,1966.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),139000
+46260898,Bijeljina,49.1,2,5,2026.0,Da,Da,Da,Novogradnja,Plin,113000
+29451201,sarajevo,99.8,4,6,2020.0,Da,Ne,Da,Novogradnja,Čvrsto gorivo,560000
+74555099,bijeljina,70.7,2,5,1995.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,182000
+59717309,Banja Luka,58.5,2,2. sprat,1972.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,Po dogovoru
+90482901,zenica,78.6,3,7,1992.0,Da,Da,Da,Za renoviranje,Struja,110000
+47910738,tuzla ,67.7,2,1,2018.0,Da,Da,Da,Novogradnja,Struja,204000
+14610199,Bihac,103.4,4,prizemlje,2024.0,Da,Ne,Ne,Novogradnja,Čvrsto gorivo,253.000 KM
+34384350,bijeljina,76.2,3,3,1996.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),108.000 KM
+75402262,banja luka,47.2,2,7. sprat,2017.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),163.000 KM
+35824706,mostar,89.3,3,2,2024.0,Da,Ne,Da,Novogradnja,Plin,297.000 KM
+59712789,sarajevo,37.6,1,9. sprat,2018.0,Da,Ne,Ne,Novogradnja,,198000
+29335486,Zenica,91.2,3,9. sprat,1956.0,,Ne,Da,Za renoviranje,Plin,104.000 KM
+93460585,Banjaluka,78.2,3,6,1999.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,Po dogovoru
+91166521,Vitez,53.0,2,7,1994.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),88000
+82715496,Sarajevo ,49.5,2,7,2010.0,Da,Ne,Ne,Uobičajeno,Struja,190.000 KM
+75994806,sarajevo,43.2,1,Suteren,2024.0,Ne,Da,Da,Novogradnja,Čvrsto gorivo,195000
+61400728,Mostar,95.3,3,3. sprat,,Da,,Ne,Za renoviranje,Centralno (gradsko),191.000 KM
+10743215,Vitez,93.0,3,10,,,Ne,Da,Novogradnja,Centralno (gradsko),172000
+13875364,Travnik,67.4,2,5,2025.0,Da,Da,Da,Novogradnja,Centralno (gradsko),145.000 KM
+49910539,Sarajevo,26.8,1,9. sprat,2018.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),164.000 KM
+77672673,mostar,83.3,4,2,2018.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,282000
+21708663,Travnik,69.7,2,Suteren,1996.0,Ne,Da,Da,Renoviran,Centralno (gradsko),120000
+59413977,Bihac,59.8,2,Suteren,2007.0,Da,,Da,Renoviran,Struja,110.000 KM
+95905874,banja luka,89.8,3,4,1959.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,204.000 KM
+85152836,zenica,61.6,2,2,1982.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,94000 KM
+59655260,Bihac,66.5,3,6,1973.0,Da,Ne,,Uobičajeno,Centralno (gradsko),133000
+61997051,sarajevo,75.9,3,3. sprat,1967.0,Ne,,Da,Uobičajeno,Čvrsto gorivo,203000
+15632657,Sarajevo,97.3,4,2,,Ne,Ne,Da,Uobičajeno,Plin,293000
+10182473,Banjaluka,71.5,2,Suteren,1979.0,,Ne,Da,Renoviran,,190.000 KM
+38425650,sarajevo,43.5,1,7,,Da,Ne,Ne,Renoviran,Centralno (gradsko),159.000 KM
+83342089,Tuzla,86.1,3,9,1958.0,Da,Da,Ne,Renoviran,Centralno (gradsko),230000
+10533550,Travnik,68.8,2,9. sprat,,Da,Ne,Ne,Uobičajeno,Struja,109000
+81934645,vitez,101.0,3,4,1997.0,Da,Da,Ne,Uobičajeno,Plin,185000
+33174953,zenica,51.4,1,10. sprat,1976.0,,Ne,Da,Uobičajeno,,99000
+18946239,Bihac,46.9,2,0,2001.0,Ne,Ne,Ne,Za renoviranje,,53000
+18623848,Bihac,64.5,2,7,2008.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),110.000 KM
+71544111,tuzla ,64.7,2,9,1963.0,Da,Ne,Da,Za renoviranje,Plin,98.000 KM
+57349058,Sarajevo,41.4,1,Prizemlje,2013.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),125.000 KM
+94140074,Sarajevo ,73.4,3,8,2025.0,Da,Ne,Da,Novogradnja,,288000
+63092537,SARAJEVO,117.7,5,4. sprat,1962.0,Da,Ne,Ne,Uobičajeno,,Po dogovoru
+40091323,mostar,73.3,3,prizemlje,2017.0,Da,Da,Da,Uobičajeno,,216000
+90041792,Mostar,81.6,3,8,1950.0,Da,Da,Ne,Uobičajeno,Čvrsto gorivo,177000
+16564529,SARAJEVO,56.8,2,4,1972.0,Da,Da,Ne,Za renoviranje,Struja,184.000 KM
+32461167,banja luka,63.0,2,7,2007.0,Da,Da,,Renoviran,Centralno (gradsko),217000
+25426389,Travnik,95.1,3,7,2012.0,Da,Da,Da,Uobičajeno,Struja,164000
+11184390,zenica,52.5,2,2,1963.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,80000
+95910844,Zenica,62.9,3,4,1976.0,Da,Ne,Da,Renoviran,Struja,124000
+28770590,Bijeljina,83.3,2,7,2025.0,,Da,Da,Novogradnja,Centralno (gradsko),245.000 KM
+16597253,SARAJEVO,28.6,1,9,1981.0,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,82.000 KM
+92361342,Bihać,47.2,2,8,2003.0,Da,Ne,Ne,Renoviran,,105000
+96589842,Travnik,47.1,1,4,2023.0,Da,Da,Da,Novogradnja,Plin,119.000 KM
+29028083,SARAJEVO,47.3,2,Prizemlje,1987.0,Ne,Ne,Ne,Uobičajeno,Čvrsto gorivo,140.000 KM
+46162354,SARAJEVO,54.0,2,9,1962.0,Da,Ne,Ne,Uobičajeno,Struja,220000 KM
+70705953,Banja Luka,75.9,3,10,1987.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),154000
+48459784,Banja Luka,59.3,2,3,1989.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),197.000 KM
+81071710,Tuzla,88.5,4,1,2019.0,Da,Da,,Novogradnja,Centralno (gradsko),284.000 KM
+32380933,Vitez,52.6,2,5,1984.0,Da,Da,Da,Za renoviranje,Struja,66.000 KM
+83188923,zenica,88.3,3,9,2024.0,Da,Ne,Ne,Novogradnja,Struja,214000
+60272118,vitez,82.4,3,5,1964.0,Da,,Da,Renoviran,Struja,126.000 KM
+10939335,sarajevo,67.6,2,Suteren,2018.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),295.000 KM
+65855180,Sarajevo,57.8,2,6,2020.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,272.000 KM
+10846216,Bijeljina,59.3,2,2. sprat,2018.0,Ne,Ne,Da,Novogradnja,Centralno (gradsko),167.000 KM
+86149231,sarajevo,48.7,1,prizemlje,2026.0,Ne,Ne,Da,Novogradnja,,197000
+99010908,sarajevo,39.3,1,10,,Da,Da,Ne,Uobičajeno,Centralno (gradsko),Po dogovoru
+23883025,Travnik,103.4,4,1,1979.0,Ne,Da,Ne,Uobičajeno,Centralno (gradsko),160000
+57468411,Sarajevo ,29.5,1,Suteren,1965.0,Ne,Ne,Ne,Uobičajeno,Centralno (gradsko),86000 KM
+40300800,Zenica,40.6,1,1,1987.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),63.000 KM
+15733301,sarajevo,38.2,1,3,2022.0,Da,Ne,Ne,Novogradnja,Struja,210.000 KM
+70990353,Bihać,66.1,3,1,1975.0,,Ne,Ne,Uobičajeno,Centralno (gradsko),118000
+12412799,mostar,92.7,4,9,2023.0,Da,Da,Ne,Novogradnja,,327000 KM
+12164126,Sarajevo,40.5,1,0,1971.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),125000
+82969409,Travnik,39.1,1,3,1976.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),41000
+35397806,Bijeljina,,5,10,2002.0,,Ne,Da,Uobičajeno,Centralno (gradsko),241000
+91445960,banja luka,60.1,2,1,2003.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),203000
+63482491,sarajevo,76.7,3,4,1992.0,,Da,Da,Uobičajeno,Plin,244.000 KM
+57204324,vitez,96.8,3,Suteren,2025.0,Da,Da,Da,Novogradnja,Centralno (gradsko),166.000 KM
+46828587,Banjaluka,31.2,1,6. sprat,1964.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,63000 KM
+43454265,mostar,,5,1,2021.0,Da,Da,Da,Novogradnja,Struja,274000
+30246338,Bihac,74.7,2,7,2001.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,105.000 KM
+73212092,banja luka,74.2,3,2,1969.0,Ne,,Da,Uobičajeno,Centralno (gradsko),197000
+64552844,SARAJEVO,103.9,4,7,2017.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),457000
+12014951,zenica,,3,9,1978.0,Da,Da,Da,Renoviran,Centralno (gradsko),138.000 KM
+39115932,Bijeljina,30.8,1,1,2022.0,Da,Ne,Da,Novogradnja,Struja,84000
+90902418,banja luka,27.1,1,8. sprat,1977.0,Da,Da,Da,Renoviran,Čvrsto gorivo,81000
+54328913,Bijeljina,103.0,5,Prizemlje,2005.0,Ne,Da,Da,Za renoviranje,Centralno (gradsko),178000
+33048144,Travnik,51.7,2,0,1998.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),86000 KM
+30660704,Tuzla,65.7,2,Suteren,,Da,Ne,Ne,Uobičajeno,Struja,143000
+27181787,Sarajevo,67.4,2,3. sprat,1974.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),245.000 KM
+87498233,Mostar,72.2,3,8. sprat,2001.0,Da,Da,Da,Renoviran,,193000
+37971311,zenica,54.9,2,1,1986.0,Ne,,Ne,Uobičajeno,,86000
+36784391,SARAJEVO,78.5,3,1,1974.0,Ne,Ne,Da,Za renoviranje,Čvrsto gorivo,190000
+15735487,banja luka,96.2,4,Suteren,1953.0,Ne,Da,Ne,Za renoviranje,Centralno (gradsko),180.000 KM
+90055022,Bijeljina,26.5,1,5,1969.0,Da,Ne,Ne,Uobičajeno,Čvrsto gorivo,45.000 KM
+45060436,Mostar,47.3,1,11,1955.0,Da,,Da,Uobičajeno,Čvrsto gorivo,99.000 KM
+73442514,Sarajevo,69.8,2,6. sprat,1950.0,Da,Ne,Da,Renoviran,Plin,314.000 KM
+74327305,Sarajevo ,34.3,1,3,1992.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),105000
+41510756,Mostar,77.2,3,6,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),271000
+19121074,Vitez,,2,2,2020.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),146000
+70118112,Banja Luka,96.9,4,1,1989.0,Ne,Da,Da,Renoviran,Struja,291.000 KM
+70644110,Banjaluka,76.5,3,10,1998.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,190.000 KM
+29239475,Bihac,62.0,2,9. sprat,2010.0,Da,Ne,Da,Renoviran,Struja,131.000 KM
+27589187,mostar,72.9,3,3. sprat,2003.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),190000 KM
+45810139,Sarajevo ,89.6,4,6. sprat,2023.0,Da,Da,Da,Novogradnja,Centralno (gradsko),340000 KM
+72307729,zenica,61.1,2,Prizemlje,2021.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),151.000 KM
+56753323,tuzla ,49.7,1,Suteren,1963.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),79.000 KM
+15552529,Bijeljina,53.8,2,6,2021.0,Da,Da,Ne,Novogradnja,Struja,153.000 KM
+61530261,tuzla ,91.5,3,8,2013.0,Da,Da,Da,Za renoviranje,Struja,186000
+73633537,Sarajevo ,48.6,2,1,1985.0,Ne,Ne,Ne,Uobičajeno,Struja,164000
+26775683,Banja Luka,,3,4,1993.0,Da,,Da,Uobičajeno,Centralno (gradsko),178000
+50015949,Sarajevo,69.5,3,8,2024.0,Da,Da,Ne,Novogradnja,Struja,357.000 KM
+12671642,SARAJEVO,47.3,2,Prizemlje,1987.0,Ne,Ne,Ne,Uobičajeno,Čvrsto gorivo,140.000 KM
+39221732,Travnik,68.7,2,3,2021.0,Da,,Da,Novogradnja,Struja,165000
+32786535,Mostar,54.5,2,6. sprat,1979.0,Da,Da,Da,Uobičajeno,Struja,139000
+93277705,Bihac,60.1,2,Prizemlje,2001.0,Ne,Da,Da,Za renoviranje,Čvrsto gorivo,84000
+18845852,Banja Luka,61.9,2,9,1992.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,193.000 KM
+57938964,zenica,77.8,3,10,2020.0,Da,Ne,Da,Novogradnja,Struja,153000
+32473064,tuzla ,75.7,3,3,1997.0,Ne,Ne,Ne,Uobičajeno,Centralno (gradsko),167000
+77631069,Travnik,86.0,3,5. sprat,2000.0,Da,Da,Da,Za renoviranje,Centralno (gradsko),115.000 KM
+68884656,Sarajevo ,83.6,3,Suteren,1990.0,Ne,Da,Ne,Uobičajeno,Centralno (gradsko),248.000 KM
+31170348,Mostar,42.6,1,9,1965.0,Da,Da,Da,Renoviran,Struja,98.000 KM
+16937844,sarajevo,49.1,2,4,1967.0,,Ne,Da,Uobičajeno,Centralno (gradsko),193000 KM
+95885231,sarajevo,110.6,5,9,2021.0,Da,Da,Ne,Novogradnja,Struja,499.000 KM
+10695303,Bihać,67.2,3,5,1962.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),137.000 KM
+93210903,bijeljina,57.5,1,8. sprat,,Da,Ne,Da,Za renoviranje,Struja,108000
+52496341,tuzla ,47.9,1,0,2005.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),103000
+27487175,Sarajevo,39.9,1,4,2002.0,Da,Da,Da,Uobičajeno,Struja,158000
+41199135,Travnik,79.7,3,7,2010.0,Da,Ne,Ne,Za renoviranje,Čvrsto gorivo,84000
+37937719,Vitez,71.8,3,Suteren,1966.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),92000
+24107168,Zenica,78.0,3,Prizemlje,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),157000
+48871924,banja luka,55.6,1,8,1987.0,Da,Ne,Ne,Uobičajeno,Struja,115.000 KM
+69033147,tuzla ,55.6,2,11,1976.0,,Da,Da,Uobičajeno,,126.000 KM
+52534580,SARAJEVO,89.2,3,9. sprat,1983.0,Da,Ne,Da,Renoviran,Struja,319000 KM
+67728826,tuzla ,79.3,3,7. sprat,2019.0,Da,Da,Da,Novogradnja,Struja,218000
+97318932,Sarajevo,77.7,3,Suteren,1970.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),285.000 KM
+20970357,Vitez,47.9,2,Suteren,1988.0,Ne,Da,Da,Renoviran,Plin,62.000 KM
+76497890,Sarajevo,54.5,2,1. sprat,1969.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),228000
+30682120,zenica,32.2,1,5. sprat,2024.0,Da,Ne,Da,Novogradnja,,69000
+11712312,tuzla ,72.3,3,prizemlje,2024.0,Ne,Ne,Da,Novogradnja,Plin,189.000 KM
+42848138,Bihac,71.9,2,9. sprat,1983.0,Da,,Ne,Za renoviranje,Centralno (gradsko),Po dogovoru
+45416371,sarajevo,56.3,2,6,2022.0,Da,Da,Da,Novogradnja,Centralno (gradsko),268.000 KM
+99103590,Bihac,66.8,2,8. sprat,1993.0,Da,,Da,Uobičajeno,Plin,145.000 KM
+40995795,Bijeljina,47.3,2,8,2019.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),120.000 KM
+79173149,Bihac,117.4,5,9,2015.0,Da,Ne,Ne,Za renoviranje,Plin,Po dogovoru
+94155534,SARAJEVO,89.7,3,Prizemlje,1950.0,Ne,Ne,Da,Za renoviranje,Struja,203000
+40344879,zenica,76.9,3,11,1967.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),162.000 KM
+82600110,Travnik,53.2,1,2,2015.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,78000
+96889403,Banja Luka,66.4,2,1,1978.0,Ne,Ne,Ne,Uobičajeno,Plin,153.000 KM
+51229225,zenica,29.1,1,3,,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+50943889,tuzla ,43.4,1,7. sprat,2005.0,Da,Ne,Da,Uobičajeno,Struja,98.000 KM
+75579941,Zenica,78.7,2,prizemlje,2026.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,174.000 KM
+44229874,Sarajevo ,53.6,2,9. sprat,2012.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),228000
+58732360,SARAJEVO,30.7,1,8,1999.0,Da,Da,Da,Renoviran,Centralno (gradsko),109.000 KM
+94985719,banja luka,61.7,3,3,1985.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),119.000 KM
+14374131,banja luka,58.3,2,8,1982.0,Da,Ne,Da,Uobičajeno,Struja,135000 KM
+76255792,SARAJEVO,68.2,2,11,2020.0,Da,Da,Da,Novogradnja,Plin,Po dogovoru
+45714416,tuzla ,67.0,2,prizemlje,1963.0,Ne,Ne,,Renoviran,Centralno (gradsko),130000
+59305983,Sarajevo,52.9,2,10,2004.0,Da,Da,Ne,Renoviran,Čvrsto gorivo,195.000 KM
+91912843,Sarajevo,97.2,3,11,2026.0,Da,Da,Da,Novogradnja,Struja,512.000 KM
+64062689,Vitez,,4,1,2004.0,Ne,Da,Da,Za renoviranje,Centralno (gradsko),113.000 KM
+47706780,Sarajevo ,114.2,4,4. sprat,2006.0,Da,Ne,,Uobičajeno,Centralno (gradsko),437000
+97552945,Banjaluka,77.7,3,11. sprat,2023.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),306.000 KM
+64476467,Mostar,92.4,4,4. sprat,1986.0,Da,Da,Da,Renoviran,Čvrsto gorivo,195.000 KM
+23761139,Bijeljina,104.7,4,3,1958.0,Ne,Ne,Da,Renoviran,Struja,Po dogovoru
+18000299,zenica,63.2,2,2. sprat,2005.0,Ne,Ne,Da,Uobičajeno,Struja,100.000 KM
+41241292,zenica,63.3,2,8,2018.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),154.000 KM
+74626322,Sarajevo,112.3,5,3,1968.0,Ne,Ne,Da,Za renoviranje,,261000
+47891472,sarajevo,69.8,3,4,1999.0,Da,Ne,Ne,Uobičajeno,Čvrsto gorivo,214000
+25178659,Bihac,96.4,4,2,2025.0,Ne,Da,Da,Novogradnja,Čvrsto gorivo,258.000 KM
+98622943,sarajevo,75.2,3,11,1988.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),256000
+27820238,Mostar,79.3,2,10,1986.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),Po dogovoru
+17577468,sarajevo,65.6,3,1,2006.0,Da,Ne,Da,Uobičajeno,Plin,263000
+44311804,mostar,34.1,1,11,1975.0,Da,Da,Ne,Renoviran,Struja,87.000 KM
+20048601,Sarajevo,83.9,3,6,1957.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,300.000 KM
+63307719,Banja Luka,77.0,3,4,2021.0,Da,Ne,Da,Novogradnja,Čvrsto gorivo,282.000 KM
+86686541,mostar,107.5,4,6,2019.0,Da,Ne,Da,Novogradnja,Čvrsto gorivo,320.000 KM
+93385899,tuzla ,,3,8. sprat,2022.0,Da,,Da,Novogradnja,Struja,211.000 KM
+25231928,mostar,98.0,4,2. sprat,2026.0,Da,Ne,Da,Novogradnja,Plin,310000
+34192418,Bihac,96.3,3,6. sprat,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),265000 KM
+71634713,mostar,81.1,3,5,2016.0,Da,Ne,Da,Uobičajeno,,226000
+72813317,Bihać,44.4,2,2,1998.0,Ne,Da,Ne,Renoviran,Centralno (gradsko),121.000 KM
+42460977,bijeljina,,3,9,2007.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),131.000 KM
+92961766,banja luka,59.5,2,1. sprat,2024.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),264000
+86158670,SARAJEVO,46.1,2,11,2024.0,Da,Da,Da,Novogradnja,,207000
+65056934,Travnik,42.8,1,5,2025.0,Da,Ne,,Novogradnja,Centralno (gradsko),87000
+77374948,Zenica,64.9,3,9,2016.0,Da,Ne,Da,Uobičajeno,Struja,Po dogovoru
+58220584,Vitez,112.8,5,7,2007.0,Da,,Da,Uobičajeno,Plin,214.000 KM
+52372611,bijeljina,50.3,2,4,1975.0,Da,,Da,Renoviran,Centralno (gradsko),113.000 KM
+59106953,Bihać,44.0,2,Suteren,2005.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),81000
+86048144,tuzla ,59.4,2,10,2006.0,Da,Da,Ne,Uobičajeno,Plin,139000
+11464939,Sarajevo ,45.6,2,9. sprat,2019.0,Da,Ne,Da,Novogradnja,Struja,247000
+19073695,mostar,56.4,2,2,2012.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,139000
+52719290,Bihac,25.6,1,5,1960.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),35.000 KM
+62298909,Mostar,55.9,2,9,1996.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),126000
+26164073,banja luka,100.2,4,11,1959.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,246000 KM
+64461966,Sarajevo,49.7,2,4,2024.0,,Da,Da,Novogradnja,Centralno (gradsko),306.000 KM
+12202567,sarajevo,74.6,3,4,2020.0,Da,Ne,,Novogradnja,Plin,434000
+32141899,Bijeljina,45.1,2,8,1985.0,Da,Da,Da,Uobičajeno,Struja,99000
+51389724,tuzla ,35.1,1,6,1979.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+14465919,Sarajevo,61.1,2,Suteren,2000.0,,,Ne,Uobičajeno,Struja,191.000 KM
+67027321,Bihac,84.1,3,5,1958.0,Da,Ne,Da,Uobičajeno,Plin,162000
+58167906,tuzla ,45.8,1,6,1984.0,Da,Ne,Da,Renoviran,Centralno (gradsko),112000
+60879756,mostar,59.6,2,10,2018.0,Da,Da,Da,Novogradnja,Plin,238.000 KM
+56230933,bijeljina,30.9,1,3,1957.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),68.000 KM
+72224913,Bijeljina,64.5,3,6. sprat,1962.0,,Da,Ne,Renoviran,Centralno (gradsko),168000
+68825057,Sarajevo ,95.9,4,2,,Ne,Ne,Ne,Renoviran,Čvrsto gorivo,351.000 KM
+69406318,SARAJEVO,,3,4. sprat,1967.0,Da,,Da,Uobičajeno,Centralno (gradsko),501.000 KM
+29163586,Bihać,105.6,4,3,2023.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),329000
+71851872,Sarajevo ,52.9,2,3. sprat,2023.0,Ne,Ne,Da,Novogradnja,,302.000 KM
+26167902,Sarajevo ,56.5,2,10,2024.0,Da,Da,Da,Novogradnja,Struja,350.000 KM
+11928130,Bihać,79.5,3,prizemlje,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),243000
+98012429,bijeljina,66.3,1,11. sprat,1954.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),92000
+26083035,Bihac,43.5,1,Suteren,1954.0,Ne,Ne,Ne,Za renoviranje,Struja,40000
+20231964,SARAJEVO,47.7,1,1,1993.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),198000
+37282556,mostar,78.3,3,3,2024.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),261.000 KM
+99946771,Sarajevo ,723.0,3,8,2026.0,Da,Ne,Ne,Novogradnja,Plin,278000
+87780180,Bihać,56.7,2,6,1964.0,Da,Ne,Da,Uobičajeno,Plin,133.000 KM
+74797908,sarajevo,50.7,2,9,2017.0,Da,Da,Da,Uobičajeno,Struja,197.000 KM
+26929088,Sarajevo,44.9,1,10,2003.0,Da,Da,Ne,Renoviran,Centralno (gradsko),185.000 KM
+66639000,zenica,79.8,2,10,1975.0,Da,Ne,Da,Uobičajeno,,Po dogovoru
+84955289,sarajevo,59.3,2,5,1955.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),149.000 KM
+40580514,zenica,53.1,2,4,1997.0,Da,,Da,Uobičajeno,Struja,84.000 KM
+33328437,Sarajevo,62.8,2,3. sprat,1956.0,Ne,,Da,Renoviran,Centralno (gradsko),237000
+88102278,Banjaluka,136.0,5,5. sprat,1979.0,Da,Ne,Da,Uobičajeno,Plin,260000
+21833068,Banja Luka,,3,5,2019.0,Da,Da,Da,Novogradnja,Centralno (gradsko),212000 KM
+91905544,Banja Luka,98.6,3,2,2025.0,Da,Da,Da,Novogradnja,,457000
+53114265,Sarajevo ,40.6,1,7,1976.0,Da,Da,Da,Za renoviranje,Čvrsto gorivo,119000 KM
+74969559,Travnik,90.3,3,prizemlje,1953.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),137.000 KM
+43480328,zenica,,1,8,2020.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),42000
+73889971,Banjaluka,97.8,4,6,1958.0,Da,Ne,Da,Renoviran,,336.000 KM
+93243526,Bihac,98.1,4,10. sprat,2003.0,Da,,,Za renoviranje,Centralno (gradsko),163.000 KM
+54383916,Banja Luka,100.7,4,6. sprat,1987.0,Da,Ne,Ne,Uobičajeno,Struja,270000
+29095445,vitez,62.8,2,4,1974.0,Da,Da,Da,Uobičajeno,Struja,79000
+17005137,bijeljina,61.9,2,8,1972.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,126.000 KM
+93312167,Banjaluka,62.6,2,5,1955.0,Da,Da,Da,Za renoviranje,Struja,168.000 KM
+99912612,zenica,31.0,1,3. sprat,1964.0,Ne,Da,Ne,Renoviran,Centralno (gradsko),56000
+68600136,Bijeljina,53.1,2,prizemlje,,Da,Ne,Da,Novogradnja,Centralno (gradsko),139000
+11399984,Banja Luka,71.8,3,6,1998.0,Da,Ne,Da,Renoviran,Centralno (gradsko),253000
+89642535,sarajevo,66.2,3,4. sprat,2014.0,Da,Da,Da,Uobičajeno,Struja,248000
+54585765,tuzla ,84.6,3,1,1952.0,Ne,Da,Da,Za renoviranje,Centralno (gradsko),139000 KM
+31041616,Sarajevo ,41.1,1,3,1996.0,Ne,Da,Da,Renoviran,Centralno (gradsko),182000
+43042087,Bihac,84.3,3,10,1981.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+94766456,SARAJEVO,54.9,2,0,2023.0,Da,Da,Da,Novogradnja,Centralno (gradsko),224000
+79851911,bijeljina,58.9,2,6,1995.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+63727771,vitez,80.8,3,4,,Da,Da,Da,Za renoviranje,Centralno (gradsko),100.000 KM
+76220231,zenica,100.5,4,7,1975.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),147000
+86291828,Sarajevo ,46.7,1,6,2012.0,Da,Da,Da,Za renoviranje,,131000
+66524473,vitez,57.9,2,8,2024.0,Da,Da,Da,Novogradnja,,143000
+38241455,tuzla ,85.2,2,1,2013.0,Ne,Da,Ne,Za renoviranje,Centralno (gradsko),174000
+16726468,mostar,,4,11,2026.0,,Da,Ne,Novogradnja,Centralno (gradsko),347000
+21084298,Sarajevo,48.3,1,10,1961.0,Da,Ne,Ne,Renoviran,Čvrsto gorivo,143000
+31316450,Travnik,67.2,2,10,1956.0,Da,Ne,Da,Renoviran,Centralno (gradsko),111000
+79173218,SARAJEVO,75.9,2,11,1970.0,,Ne,Ne,Uobičajeno,Struja,235000
+18474258,mostar,74.7,3,6,1997.0,Da,Ne,Da,Renoviran,Struja,216.000 KM
+21437359,Tuzla,38.8,1,Prizemlje,2021.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),94.000 KM
+98107871,SARAJEVO,37.1,1,11. sprat,2019.0,,,,Novogradnja,Centralno (gradsko),181000
+46035721,Mostar,96.9,3,11. sprat,1968.0,Da,Ne,Da,Renoviran,Centralno (gradsko),240.000 KM
+21500460,sarajevo,90.1,4,Suteren,2026.0,Ne,Da,Da,Novogradnja,Struja,434.000 KM
+88523061,tuzla ,53.1,2,5,2003.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),115.000 KM
+97047344,Banjaluka,55.1,2,3,1989.0,Ne,Da,Ne,Uobičajeno,Centralno (gradsko),166.000 KM
+55372082,SARAJEVO,71.4,3,4,1958.0,Da,Ne,,Renoviran,Plin,300000
+20144095,mostar,88.8,4,5,,Da,Da,Da,Renoviran,Čvrsto gorivo,216.000 KM
+66482492,banja luka,58.2,2,4,1984.0,Da,Da,Da,Renoviran,Plin,140000
+87600730,Sarajevo,31.5,1,2,1968.0,Ne,Ne,Da,Renoviran,Struja,116000
+96891008,Zenica,49.3,2,10,2025.0,Da,Da,Da,Novogradnja,Plin,104000
+61716715,Mostar,60.3,2,10,2018.0,Da,Da,,Novogradnja,Centralno (gradsko),177.000 KM
+94981071,sarajevo,78.5,3,8,1989.0,Da,Ne,Ne,Uobičajeno,Struja,270.000 KM
+84855308,bijeljina,130.1,5,7. sprat,1979.0,,Ne,Da,Renoviran,Centralno (gradsko),307000 KM
+26898261,SARAJEVO,19.8,1,1,1974.0,Ne,Ne,Da,Uobičajeno,Struja,71000
+67063055,mostar,82.7,3,1,1968.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,212000
+69915555,tuzla ,26.7,1,9,2022.0,Da,Ne,Da,Novogradnja,,70.000 KM
+79195344,Sarajevo,98.6,4,Prizemlje,2002.0,Ne,Ne,,Uobičajeno,Centralno (gradsko),335.000 KM
+57821042,Sarajevo ,49.9,2,5,1962.0,Da,Ne,Da,Renoviran,Struja,201.000 KM
+75773043,Vitez,62.4,3,7. sprat,1979.0,Da,Ne,Da,Renoviran,Struja,87000
+62589561,Bijeljina,58.8,2,5,1982.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),115.000 KM
+33416827,Sarajevo ,72.6,2,9,2022.0,Da,Da,Da,Novogradnja,Plin,330.000 KM
+53566730,Banjaluka,40.7,1,8,2025.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),128000
+94154345,Zenica,51.3,2,9,1981.0,Da,Ne,Da,Uobičajeno,Struja,94000
+85844094,tuzla ,100.0,3,4. sprat,1954.0,Da,Ne,Ne,Renoviran,Struja,201.000 KM
+67928148,SARAJEVO,68.2,2,10. sprat,2002.0,Da,Ne,Da,Renoviran,Centralno (gradsko),255.000 KM
+38971671,Mostar,57.2,2,1,1998.0,,Ne,Da,Uobičajeno,Centralno (gradsko),142.000 KM
+28187570,Travnik,115.2,5,4. sprat,1990.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,209000
+35700585,Bihać,99.7,4,11. sprat,2001.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),199000 KM
+37543782,mostar,,4,prizemlje,1977.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),247000
+96548593,Bihać,95.5,4,0,2024.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),234000
+57974590,Banja Luka,93.7,4,Suteren,,Da,Ne,Da,Novogradnja,Centralno (gradsko),272000
+45178078,bijeljina,83.1,3,9,,Da,Ne,,Uobičajeno,Struja,167000
+89364405,tuzla ,135.5,5,Suteren,1984.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),250000
+43207680,banja luka,62.5,3,8,1991.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),179.000 KM
+81707779,Zenica,87.6,4,9,1989.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),159.000 KM
+67729823,tuzla ,59.2,2,10,1963.0,Da,Ne,Ne,Renoviran,Struja,95000
+37184320,Bijeljina,,3,6,1958.0,Da,Da,Ne,Uobičajeno,Struja,137000 KM
+75053316,Bihać,68.5,2,6. sprat,1985.0,Da,Ne,Ne,Renoviran,Plin,Po dogovoru
+71963767,Banjaluka,76.9,3,0,2025.0,Ne,Ne,Ne,Novogradnja,Centralno (gradsko),279000 KM
+99065888,Banjaluka,133.9,5,9. sprat,1951.0,Da,Ne,Da,Za renoviranje,,236000 KM
+10149114,tuzla ,50.8,2,9. sprat,2000.0,Da,Ne,,Renoviran,,118.000 KM
+35272753,banja luka,81.6,3,Suteren,2020.0,Da,Da,Da,Novogradnja,Plin,272.000 KM
+39937693,Bihac,83.7,3,2,2010.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),123000
+70686578,Sarajevo,61.4,2,6. sprat,2014.0,Da,Da,Da,Renoviran,Plin,257.000 KM
+85563569,Sarajevo ,73.5,3,6. sprat,1962.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),280000
+20934967,sarajevo,60.1,2,3,,Ne,Ne,Da,Renoviran,Plin,261000
+23608107,Travnik,62.1,2,Prizemlje,1966.0,Ne,Ne,Da,Uobičajeno,,105000
+70741102,tuzla ,55.8,2,7. sprat,1972.0,Da,Ne,Da,Uobičajeno,Plin,Po dogovoru
+41805573,Sarajevo,82.8,3,4. sprat,2018.0,Da,Da,Da,Novogradnja,Plin,378000
+72883092,Banjaluka,90.3,4,Suteren,,Ne,Ne,Ne,Novogradnja,Struja,246000
+10093898,Sarajevo ,45.0,1,3,1984.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),185000
+57103112,sarajevo,53.7,2,7,1974.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),152.000 KM
+12081945,Mostar,97.7,4,11. sprat,1981.0,Da,Ne,Ne,Renoviran,Plin,217.000 KM
+95622904,Mostar,66.1,2,6,1958.0,Da,Da,,Za renoviranje,Plin,125000
+23141709,Travnik,93.0,4,6. sprat,2026.0,,Da,Da,Novogradnja,Struja,230.000 KM
+26013935,Banja Luka,92.4,4,5,1990.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),205000
+19167674,Banja Luka,65.4,2,2. sprat,1997.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),179000
+29841319,Vitez,105.6,4,7. sprat,1998.0,Da,Ne,Da,Renoviran,,181.000 KM
+54075640,Bijeljina,57.2,2,Suteren,2023.0,Da,Da,Da,Novogradnja,Centralno (gradsko),177000
+65579169,Travnik,92.8,4,Suteren,2023.0,Da,Da,Da,Novogradnja,Centralno (gradsko),213000
+96544096,Vitez,,2,3,2022.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),129.000 KM
+89004537,bijeljina,68.1,2,6,,Da,Ne,Ne,Uobičajeno,,142.000 KM
+17617753,SARAJEVO,57.6,2,Suteren,1993.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),149000
+48493773,Sarajevo,121.7,5,8,2022.0,Da,Da,Da,Novogradnja,Struja,693.000 KM
+88285317,Sarajevo,87.5,4,0,2025.0,Da,Da,Da,Novogradnja,Centralno (gradsko),464000
+24892696,zenica,,2,5,2012.0,Da,Da,Ne,Uobičajeno,Struja,95.000 KM
+70134204,Zenica,79.9,3,Suteren,1964.0,Ne,,Ne,Za renoviranje,Čvrsto gorivo,80000 KM
+48411061,Bihać,72.9,3,3. sprat,2018.0,Ne,Da,Da,Novogradnja,Plin,232000
+25200538,SARAJEVO,65.0,2,6,1994.0,Da,Ne,Da,Renoviran,Struja,220.000 KM
+15556197,Banja Luka,50.7,1,5,1955.0,Da,Ne,Ne,Za renoviranje,Čvrsto gorivo,95000
+36076284,Sarajevo ,90.8,4,Suteren,2006.0,Da,Ne,Da,Uobičajeno,Plin,405000
+10083054,Travnik,88.0,4,Suteren,2000.0,Ne,Ne,Ne,Uobičajeno,Centralno (gradsko),125000
+27476513,mostar,92.8,3,5,2018.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),352.000 KM
+59369331,Sarajevo,66.7,2,9,2021.0,Da,Da,Da,Novogradnja,Centralno (gradsko),341.000 KM
+81036860,SARAJEVO,70.1,3,5,2013.0,Da,Da,Da,Uobičajeno,,286.000 KM
+55484574,Bihać,83.4,3,3. sprat,2001.0,Ne,Ne,Ne,Renoviran,Struja,146.000 KM
+75259031,sarajevo,63.6,3,2,2022.0,Da,Da,Da,Novogradnja,Centralno (gradsko),343000
+16666086,Bihać,64.6,3,9. sprat,1997.0,Da,Ne,Da,Uobičajeno,Struja,105.000 KM
+37396840,sarajevo,67.9,3,1. sprat,1986.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),249.000 KM
+69283558,Sarajevo ,,1,3,2023.0,Da,Da,Da,Novogradnja,Centralno (gradsko),264000
+14890089,Tuzla,18.9,1,7,1999.0,Da,Ne,Da,Uobičajeno,Struja,38000
+62554167,sarajevo,74.3,3,8,2017.0,Da,Da,Da,Renoviran,Centralno (gradsko),322000
+25186668,Sarajevo,62.5,2,11. sprat,2007.0,Da,Ne,Da,Uobičajeno,Plin,250.000 KM
+47749701,bijeljina,59.0,2,6,1992.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),97.000 KM
+66688871,Bihać,31.9,1,10,2024.0,Da,Ne,Da,Novogradnja,,76.000 KM
+98779123,Tuzla,85.4,3,10. sprat,1983.0,Da,Da,Ne,Renoviran,Plin,184000
+18133552,Mostar,60.3,2,3. sprat,1987.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),154.000 KM
+59537320,banja luka,79.8,3,2,1977.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),298.000 KM
+58281894,Banja Luka,41.3,2,5. sprat,1987.0,Da,Da,Da,Renoviran,Plin,118000
+15718739,tuzla ,93.6,4,2,,Ne,Ne,Da,Uobičajeno,Struja,183000
+65163610,Zenica,70.3,3,Suteren,2020.0,Da,,Ne,Novogradnja,Struja,167000
+16798081,Bihać,77.4,3,3. sprat,2021.0,Ne,Da,Ne,Novogradnja,Plin,181000
+71897824,Zenica,59.7,2,3,2023.0,Da,Da,Da,Novogradnja,Struja,139000
+81894249,Tuzla,65.7,2,Prizemlje,1990.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),115.000 KM
+21282016,Travnik,83.9,3,9. sprat,1955.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),154.000 KM
+16448378,bijeljina,50.8,2,11,1972.0,Da,Ne,Da,Uobičajeno,Struja,94000
+51373528,Banja Luka,96.9,4,5,2001.0,Da,Da,Ne,Uobičajeno,Struja,Po dogovoru
+31244412,Sarajevo,77.4,3,3,1960.0,Ne,Da,Ne,Uobičajeno,Struja,269.000 KM
+51705695,Sarajevo ,79.8,3,2,2025.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),407000 KM
+90612627,Vitez,77.0,3,Suteren,2003.0,,Ne,Ne,Uobičajeno,Čvrsto gorivo,99.000 KM
+85175432,Travnik,63.4,2,Suteren,1951.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,79.000 KM
+77542427,SARAJEVO,48.5,2,8,2001.0,Da,,Da,Za renoviranje,Čvrsto gorivo,199000
+52184530,SARAJEVO,68.8,3,1. sprat,1996.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),195000 KM
+20101684,Zenica,95.3,4,7. sprat,2023.0,Da,Da,Da,Novogradnja,Centralno (gradsko),230000
+46611618,Sarajevo,65.5,2,6,2006.0,,Ne,Ne,Uobičajeno,Čvrsto gorivo,255.000 KM
+11963679,Travnik,38.4,1,2. sprat,1986.0,Ne,Ne,Da,Renoviran,Struja,63.000 KM
+21111440,banja luka,51.1,2,prizemlje,2020.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),168.000 KM
+37153920,Mostar,,2,Suteren,,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),169.000 KM
+72501790,Travnik,54.9,2,3. sprat,2024.0,Da,Da,,Novogradnja,Centralno (gradsko),131.000 KM
+80954882,Bijeljina,80.0,3,7. sprat,2014.0,Da,,Da,Za renoviranje,Struja,141.000 KM
+65781052,tuzla ,71.4,3,9. sprat,2024.0,Da,Da,Ne,Novogradnja,Plin,206.000 KM
+33203839,Banja Luka,53.5,2,5,2020.0,Da,Ne,Ne,Novogradnja,Struja,175.000 KM
+74525485,Tuzla,83.1,3,4,1998.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),192000
+99682728,Sarajevo,64.9,2,11. sprat,1961.0,,Ne,Da,Uobičajeno,,250000
+69065492,Tuzla,68.3,2,5,1966.0,Da,Ne,Da,Renoviran,Centralno (gradsko),190.000 KM
+78545579,Banja Luka,20.6,1,4,1980.0,Da,Ne,Da,Uobičajeno,Struja,53000 KM
+88775543,Banja Luka,69.0,3,3,1967.0,Ne,,Da,Uobičajeno,Plin,155000
+74403629,vitez,62.2,2,4. sprat,1983.0,Da,Da,Da,Renoviran,Centralno (gradsko),102000
+88961148,Sarajevo,54.2,2,11,,Da,Ne,Da,Novogradnja,Struja,288000
+36651070,Banjaluka,78.7,3,8. sprat,2007.0,Da,Ne,Da,Uobičajeno,,224.000 KM
+37691492,Banja Luka,76.1,3,8,1953.0,Da,Ne,,Uobičajeno,Centralno (gradsko),180000
+25702761,Bihac,85.7,4,4,1983.0,Da,Ne,Da,Renoviran,Centralno (gradsko),176000 KM
+26417085,bijeljina,84.5,3,1. sprat,2022.0,Da,Da,Ne,Novogradnja,Čvrsto gorivo,243.000 KM
+59752303,Banja Luka,75.4,3,prizemlje,1984.0,Ne,Da,Da,Uobičajeno,Struja,136.000 KM
+93382974,Sarajevo ,74.8,2,1,2022.0,Da,Da,Ne,Novogradnja,Čvrsto gorivo,349.000 KM
+29948177,Banja Luka,86.3,3,7,,Da,Da,Da,Renoviran,Centralno (gradsko),302.000 KM
+74173590,Banjaluka,37.5,1,10,1993.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),121000
+16999489,Sarajevo ,83.3,3,3,1997.0,Ne,Ne,Da,Uobičajeno,Struja,312000
+97387965,tuzla ,59.7,2,11,1954.0,Da,Da,Ne,Renoviran,Čvrsto gorivo,131.000 KM
+57327451,tuzla ,101.9,4,7. sprat,1994.0,Da,Da,Da,Uobičajeno,Struja,160.000 KM
+54726012,Bijeljina,68.8,3,7,1980.0,Da,Ne,Ne,Renoviran,,171000 KM
+42383181,Sarajevo,66.2,3,4. sprat,2019.0,Da,Ne,Da,Novogradnja,Čvrsto gorivo,327000
+96601901,Banjaluka,,2,prizemlje,1986.0,Ne,Ne,Ne,Uobičajeno,Centralno (gradsko),179.000 KM
+47763773,bijeljina,111.5,5,11,1960.0,Da,,Ne,Uobičajeno,,245.000 KM
+21044691,Tuzla,85.9,3,Suteren,2019.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),230000
+60752684,Banja Luka,65.9,2,11,1957.0,Da,Ne,Da,Uobičajeno,Struja,170000
+63132809,Mostar,66.8,2,9,1953.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),108000
+77141837,Tuzla,60.9,2,6. sprat,2018.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),202.000 KM
+54706176,Sarajevo,35.8,1,9. sprat,1992.0,Da,Da,Da,Renoviran,Struja,138000
+35199307,Zenica,82.8,3,6,1984.0,Da,Ne,Da,Renoviran,Centralno (gradsko),141000
+10238042,Sarajevo,98.3,4,2. sprat,1994.0,Ne,Ne,Da,Uobičajeno,Struja,326000
+98786824,mostar,,3,Suteren,2026.0,Da,,Da,Novogradnja,Centralno (gradsko),247000
+27360884,Zenica,61.3,2,3,1990.0,Ne,Ne,Da,Za renoviranje,Čvrsto gorivo,80.000 KM
+41588965,banja luka,69.1,2,10. sprat,1993.0,Da,Da,Da,Uobičajeno,Struja,252000
+23812493,Mostar,59.1,2,7,2020.0,Da,Da,,Novogradnja,Struja,242.000 KM
+31186373,bijeljina,112.2,4,10. sprat,1960.0,,Ne,Ne,Za renoviranje,,Po dogovoru
+15472835,sarajevo,55.6,1,Suteren,1993.0,Ne,Ne,Da,Uobičajeno,Plin,180000
+74494583,Banjaluka,49.2,1,6,2016.0,Da,Ne,Da,Renoviran,Centralno (gradsko),171000
+95333415,sarajevo,30.9,1,7. sprat,2005.0,Da,Da,Da,Uobičajeno,Struja,114.000 KM
+30134243,Bihac,90.9,4,1. sprat,1953.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),154000 KM
+81635972,Bijeljina,87.8,4,7,1972.0,Da,,Da,Uobičajeno,,142.000 KM
+67057148,SARAJEVO,61.7,3,11,1979.0,,Ne,Da,Uobičajeno,Centralno (gradsko),185.000 KM
+90257498,vitez,63.6,2,8. sprat,2007.0,Da,Da,Da,Renoviran,Plin,104000
+65841185,Zenica,74.2,3,Suteren,2021.0,,Da,Ne,Novogradnja,Centralno (gradsko),162.000 KM
+60117856,banja luka,,1,9. sprat,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),222000 KM
+59644477,SARAJEVO,64.3,2,10,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),306000
+84759778,Mostar,59.5,1,4,1967.0,Da,Ne,Da,Renoviran,Struja,132000
+13335266,bijeljina,121.4,5,3. sprat,2014.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),309000 KM
+93896295,zenica,63.2,2,Suteren,2026.0,Da,Da,Ne,Novogradnja,,Po dogovoru
+11641083,Travnik,63.8,2,3,2004.0,Ne,,Ne,Renoviran,Čvrsto gorivo,95000
+27786801,Bijeljina,68.6,2,6,1985.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),144000 KM
+76463779,bijeljina,58.1,2,5. sprat,2006.0,Da,Ne,Da,Renoviran,Centralno (gradsko),155000
+33119547,banja luka,65.1,3,10,1957.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),150000
+13779363,Sarajevo,103.1,4,10,1993.0,Da,Da,Da,Renoviran,Centralno (gradsko),396.000 KM
+87585948,Banja Luka,44.2,1,9,2016.0,Da,,Ne,Renoviran,Centralno (gradsko),157.000 KM
+56134517,Sarajevo ,84.0,4,2,1963.0,Ne,Da,Da,Uobičajeno,Plin,305.000 KM
+53151735,mostar,72.7,3,2. sprat,1963.0,Ne,Da,Da,Renoviran,Plin,165000
+38451951,sarajevo,50.5,2,1. sprat,2008.0,Da,Ne,Da,Renoviran,Plin,291000
+74527517,Travnik,70.9,3,10. sprat,1976.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),77000
+38296274,Sarajevo,,1,4,1975.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),155000
+64585775,zenica,76.3,3,Suteren,1964.0,Ne,Ne,Da,Uobičajeno,,129000
+21734015,zenica,32.1,1,10. sprat,2008.0,Da,Ne,Ne,Renoviran,Struja,55000
+37507486,Vitez,76.9,3,9,1982.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),120.000 KM
+12522149,Banjaluka,68.3,2,2,2001.0,Ne,Ne,Da,Uobičajeno,,171000
+35635136,banja luka,34.3,1,3. sprat,2011.0,Da,Da,Ne,Uobičajeno,Plin,94000
+44286657,sarajevo,84.7,4,7. sprat,1988.0,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,223000
+77336163,sarajevo,77.0,4,1. sprat,1992.0,Ne,Ne,Da,Uobičajeno,Čvrsto gorivo,238000 KM
+84000235,Banja Luka,57.8,1,7,1997.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),182000
+57888559,zenica,27.8,1,6,1985.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),58.000 KM
+93306004,Banjaluka,61.3,2,4,,Da,Ne,Da,Za renoviranje,Centralno (gradsko),127.000 KM
+42344710,bijeljina,77.0,2,1. sprat,1967.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),161000
+54472220,zenica,63.2,2,10,2010.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),158000
+65533572,SARAJEVO,50.9,2,9,1950.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),179000
+25927248,Banjaluka,64.8,3,11. sprat,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),Po dogovoru
+47794382,zenica,,2,4,1964.0,Da,Ne,Da,Renoviran,Centralno (gradsko),127000 KM
+90999656,zenica,103.0,4,5. sprat,1985.0,Da,Ne,Da,Za renoviranje,Plin,Po dogovoru
+52756735,banja luka,82.9,3,Suteren,2001.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),194000
+93800025,Bihać,82.3,3,8. sprat,1957.0,Da,Ne,,Renoviran,Plin,192000 KM
+71011872,Vitez,71.1,3,7. sprat,1974.0,,Da,Da,Uobičajeno,Centralno (gradsko),100.000 KM
+25297730,Sarajevo,,4,1. sprat,1987.0,Ne,Da,Ne,Za renoviranje,Čvrsto gorivo,247.000 KM
+57911325,Sarajevo,76.8,3,2,1982.0,Ne,Da,Ne,Renoviran,Centralno (gradsko),Po dogovoru
+42960767,sarajevo,40.7,1,3,2010.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),150000 KM
+95494654,zenica,63.8,2,8,2006.0,Da,Ne,,Uobičajeno,Čvrsto gorivo,110000
+40237717,tuzla ,105.5,4,3. sprat,2008.0,Da,Ne,Ne,Uobičajeno,,204.000 KM
+53667336,Banjaluka,42.8,1,Suteren,2020.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),178.000 KM
+72134286,Bijeljina,61.9,2,3,,Da,Ne,Ne,Renoviran,Struja,170000 KM
+96564052,SARAJEVO,,3,5,1979.0,Da,Ne,Da,Renoviran,Centralno (gradsko),298000
+96005694,Bijeljina,103.0,5,Prizemlje,2005.0,Ne,Da,Da,Za renoviranje,Centralno (gradsko),178000
+86291933,sarajevo,44.5,2,8. sprat,2008.0,Da,Ne,Ne,Renoviran,Struja,159000
+20531922,Bijeljina,85.8,3,Suteren,2015.0,Ne,Da,Ne,Renoviran,Centralno (gradsko),195000
+90183461,sarajevo,102.8,4,4. sprat,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),551000
+78694778,sarajevo,54.5,3,Prizemlje,2022.0,Da,Ne,Da,Novogradnja,Plin,252.000 KM
+58064832,Sarajevo ,118.5,5,1. sprat,1957.0,Ne,Ne,Ne,Uobičajeno,Plin,372000
+64407307,SARAJEVO,52.8,1,Suteren,1972.0,Ne,Ne,Da,Za renoviranje,Struja,129.000 KM
+18338785,tuzla ,45.5,1,prizemlje,1951.0,Ne,Ne,Da,Uobičajeno,Struja,92.000 KM
+57940088,Vitez,63.0,3,Prizemlje,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),105000
+17777736,Zenica,66.5,3,5,1997.0,,Ne,Da,Renoviran,Struja,116000 KM
+59648960,mostar,62.8,2,9,1982.0,Da,Da,Ne,Uobičajeno,Struja,134000
+46576757,Tuzla,82.6,3,4,2025.0,Da,,Da,Novogradnja,,243.000 KM
+28130926,Banja Luka,79.1,3,Prizemlje,2021.0,Da,Da,Da,Novogradnja,Centralno (gradsko),304.000 KM
+54199555,Mostar,45.6,1,0,1983.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),117000
+29295538,Sarajevo ,77.0,3,5,1997.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,297000
+17449236,Vitez,53.4,2,2,1950.0,Ne,Ne,Da,Uobičajeno,Plin,77.000 KM
+13074564,Bijeljina,55.5,2,4,,Da,Ne,Da,Novogradnja,Centralno (gradsko),177.000 KM
+40725095,Travnik,,3,10. sprat,1950.0,Da,Ne,Ne,Za renoviranje,Čvrsto gorivo,106.000 KM
+77100426,Tuzla,106.9,3,10,,Da,Ne,Da,Uobičajeno,Struja,194000
+61876660,Sarajevo ,71.0,3,11. sprat,1996.0,Da,Ne,Da,Uobičajeno,Struja,287.000 KM
+21237715,SARAJEVO,,2,7,2021.0,Da,Da,Da,Novogradnja,Plin,224000
+49943751,tuzla ,86.6,4,5,2015.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),166.000 KM
+62393421,Banja Luka,65.3,2,4,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),267.000 KM
+31049703,Sarajevo ,74.9,2,7,,Da,Da,Ne,Novogradnja,Plin,463000
+22413078,Bihac,86.8,3,0,2004.0,Ne,Ne,Da,Za renoviranje,Struja,126.000 KM
+32395511,Banjaluka,110.9,4,2,2018.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),391000
+15989205,tuzla ,74.2,4,10,1996.0,,Da,Da,Renoviran,Centralno (gradsko),195000
+31803034,Travnik,116.7,5,1,,Ne,,Ne,Novogradnja,Centralno (gradsko),254000
+58023492,Sarajevo,37.6,1,5,1972.0,Da,,Da,Uobičajeno,Struja,1
+82139040,SARAJEVO,74.8,2,9,1975.0,Da,,Ne,Za renoviranje,Plin,216000
+88578629,bijeljina,78.5,3,Suteren,2021.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),167.000 KM
+70573863,Banjaluka,55.8,2,9,2015.0,Da,Da,Ne,Uobičajeno,Struja,158000
+42041298,SARAJEVO,71.2,2,prizemlje,1962.0,Ne,Da,Da,Za renoviranje,Čvrsto gorivo,210000
+94051556,Travnik,63.5,2,5,1975.0,Da,Ne,Ne,Renoviran,Čvrsto gorivo,100.000 KM
+92730474,banja luka,50.4,2,10,1977.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),168000
+42207177,mostar,75.4,2,Suteren,2019.0,Ne,Da,Da,Novogradnja,Čvrsto gorivo,204.000 KM
+10927642,tuzla ,68.4,3,3,2018.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),239.000 KM
+49041720,Mostar,74.7,2,5. sprat,1985.0,Da,Da,Da,Renoviran,Centralno (gradsko),229.000 KM
+51916510,sarajevo,90.0,3,11,1956.0,Da,Ne,Da,Uobičajeno,,321000
+70920335,Mostar,79.2,3,1. sprat,2014.0,Ne,Ne,Da,Za renoviranje,Struja,159.000 KM
+23208799,tuzla ,74.0,3,10,1992.0,Da,Ne,Ne,Za renoviranje,Plin,119000
+59023218,Sarajevo ,100.5,3,2,2025.0,Da,Ne,Da,Novogradnja,Plin,476.000 KM
+38420243,Banjaluka,60.6,2,2. sprat,1964.0,,Da,Ne,Renoviran,Čvrsto gorivo,Po dogovoru
+54586134,Mostar,96.3,4,6,1985.0,Da,Da,Da,Uobičajeno,Struja,246000
+12135855,Travnik,91.2,3,3. sprat,2021.0,Da,Da,Ne,Novogradnja,Čvrsto gorivo,198.000 KM
+42622320,zenica,,3,4,,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,85.000 KM
+13181273,SARAJEVO,71.0,3,4. sprat,1969.0,Da,Da,Da,Uobičajeno,Struja,317000
+86788974,Banja Luka,,3,1,2016.0,Ne,Da,Ne,Renoviran,Centralno (gradsko),230.000 KM
+74153231,tuzla ,63.7,2,Suteren,2024.0,Da,Ne,Da,Novogradnja,Struja,174000
+92858699,tuzla ,98.0,3,5,1967.0,Da,Da,Ne,Renoviran,Centralno (gradsko),240.000 KM
+68908606,Sarajevo,49.9,2,7,1995.0,Da,Ne,,Renoviran,Centralno (gradsko),164000
+98097968,Vitez,88.3,4,10. sprat,2014.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),165.000 KM
+28750190,zenica,47.2,2,3. sprat,1964.0,Ne,Ne,Ne,Uobičajeno,Centralno (gradsko),100.000 KM
+10542156,mostar,41.5,1,0,,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),86.000 KM
+91103407,Sarajevo,87.9,3,Suteren,1987.0,Ne,Ne,Ne,Uobičajeno,Čvrsto gorivo,295.000 KM
+69370103,Tuzla,49.3,2,7,1976.0,Da,Da,Ne,Za renoviranje,Centralno (gradsko),97000 KM
+71917923,Mostar,115.7,5,1,1984.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),351.000 KM
+36115316,Tuzla,63.8,2,4. sprat,1987.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),123.000 KM
+40255578,banja luka,66.5,2,3,1969.0,Ne,Ne,Da,Renoviran,Struja,147000
+71108032,sarajevo,56.3,2,1,2026.0,Da,Da,,Novogradnja,,270.000 KM
+46688785,SARAJEVO,71.7,2,8,2008.0,Da,Ne,Da,Renoviran,Struja,293000
+16848302,Sarajevo,90.4,4,3,1997.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),358.000 KM
+36330021,mostar,54.0,2,8,2022.0,Da,Da,Da,Novogradnja,,Po dogovoru
+44589877,Banja Luka,39.2,1,10. sprat,1995.0,Da,Ne,Da,Uobičajeno,Struja,99.000 KM
+84753838,banja luka,100.1,4,11. sprat,1988.0,Da,Ne,Da,Renoviran,Centralno (gradsko),253.000 KM
+40953417,bijeljina,49.7,1,2. sprat,2015.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),102000
+54456393,tuzla ,111.8,5,6. sprat,2003.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),285000
+63815767,Mostar,67.6,2,4. sprat,2020.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),232000 KM
+22177682,tuzla ,61.0,2,10. sprat,2013.0,Da,,Ne,Renoviran,Centralno (gradsko),Po dogovoru
+62386055,SARAJEVO,63.3,3,2. sprat,2023.0,Da,Da,Da,Novogradnja,,370.000 KM
+28154236,Bijeljina,77.5,3,Suteren,1967.0,Ne,Ne,Ne,Renoviran,Čvrsto gorivo,175000
+89029890,Banja Luka,54.8,2,9. sprat,1980.0,Da,Ne,Da,Uobičajeno,Plin,112.000 KM
+36692116,Banja Luka,54.7,2,11,1967.0,Da,Da,Da,Uobičajeno,Struja,143.000 KM
+37401569,mostar,51.1,2,4,1996.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),191000
+46283785,Tuzla,64.4,2,3,1981.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),129000
+42438489,mostar,72.4,2,prizemlje,2026.0,Da,,Da,Novogradnja,Centralno (gradsko),212000
+79904620,zenica,48.1,2,9,,,Da,Ne,Uobičajeno,Struja,84.000 KM
+75066269,Banjaluka,80.4,3,4,2018.0,Da,Da,Da,Novogradnja,Centralno (gradsko),410000
+96774847,mostar,56.1,2,3,2021.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),227.000 KM
+89930090,sarajevo,65.1,2,0,2024.0,Da,,Da,Novogradnja,Plin,300000 KM
+33573577,Sarajevo,42.7,2,3,2006.0,Da,Da,Ne,Uobičajeno,Čvrsto gorivo,146.000 KM
+64344754,Travnik,53.6,2,6. sprat,1965.0,Da,Da,,Uobičajeno,Centralno (gradsko),89000
+39556320,tuzla ,41.1,1,6,2010.0,Da,Ne,,Uobičajeno,Struja,78000
+82493487,sarajevo,87.7,3,11. sprat,,Da,Da,Da,Uobičajeno,Centralno (gradsko),344000
+99544712,bijeljina,89.1,3,1,1981.0,Ne,Da,Ne,Renoviran,Struja,180000
+43529675,SARAJEVO,34.3,1,8. sprat,1991.0,Da,Da,Da,Uobičajeno,,108000
+77009426,sarajevo,109.0,5,2,1972.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),Po dogovoru
+70756971,banja luka,,3,4,2020.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,269.000 KM
+43033983,zenica,69.6,3,Suteren,1970.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),83.000 KM
+96675508,Zenica,50.1,2,10,1982.0,Da,Ne,Ne,Uobičajeno,Struja,82000
+34046733,Banjaluka,85.4,3,10,2018.0,Da,Ne,Ne,Novogradnja,Struja,255.000 KM
+76617056,Bihac,80.6,2,10,1962.0,Da,Ne,Da,Uobičajeno,Plin,171000
+93582399,Bijeljina,51.3,2,11,1985.0,Da,Ne,Da,Renoviran,Centralno (gradsko),120.000 KM
+92533227,banja luka,104.4,4,5,1969.0,Da,,Da,Renoviran,Plin,353.000 KM
+90103473,Sarajevo ,80.5,3,10,2004.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),319000
+44180760,Mostar,60.9,2,prizemlje,2019.0,Ne,Ne,Ne,Novogradnja,Plin,189000
+85481120,vitez,86.3,3,9,2016.0,Da,Ne,,Za renoviranje,Čvrsto gorivo,111000 KM
+10571113,Banja Luka,,3,10. sprat,2023.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),357.000 KM
+27012019,Zenica,40.7,1,2,1992.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),74000 KM
+77717949,tuzla ,88.2,3,4,1972.0,Da,Ne,Da,Uobičajeno,Struja,190.000 KM
+94090857,Sarajevo ,97.6,4,Suteren,1982.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),315000
+21340338,tuzla ,70.5,2,9,1955.0,,Ne,Ne,Renoviran,Struja,128000
+74268913,Tuzla,58.5,2,8. sprat,1995.0,Da,Ne,Da,Uobičajeno,Struja,92.000 KM
+19264378,sarajevo,43.6,2,Suteren,2023.0,Ne,Da,Ne,Novogradnja,Struja,164.000 KM
+80453559,Travnik,68.6,3,2. sprat,2020.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),143.000 KM
+90668201,sarajevo,43.9,2,6,1997.0,Da,Ne,Da,Renoviran,Čvrsto gorivo,159000
+51322569,sarajevo,73.5,3,7,2022.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),420.000 KM
+28061531,banja luka,86.9,3,4,1979.0,Da,Ne,Ne,Uobičajeno,Čvrsto gorivo,271000
+11892345,Sarajevo ,72.2,3,4,1968.0,Da,Da,Da,Uobičajeno,Struja,247000
+81919468,Bihac,56.3,2,2. sprat,2007.0,Da,,Da,Renoviran,Centralno (gradsko),121000
+56762039,Mostar,115.4,4,8,1965.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),283.000 KM
+52969846,Vitez,59.5,2,10,2020.0,Da,Ne,Da,Novogradnja,,129000
+64031799,Travnik,100.8,4,prizemlje,1976.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+97068730,Banjaluka,121.9,4,9,2002.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,304000
+81050015,Sarajevo ,86.9,4,11,1968.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),283000 KM
+23800106,Bihać,49.2,2,7,2025.0,Da,Da,Da,Novogradnja,Centralno (gradsko),150.000 KM
+27684753,bijeljina,88.2,3,5,,Da,,Da,Novogradnja,Centralno (gradsko),263.000 KM
+41986315,Bihac,,4,9,1950.0,Da,Da,,Uobičajeno,Plin,161000
+34390040,Sarajevo,83.8,3,8,1995.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,255.000 KM
+76199233,Mostar,65.7,3,8,,Da,,Da,Novogradnja,Centralno (gradsko),220000
+99299257,bijeljina,68.7,3,8. sprat,1991.0,Da,Da,Da,Renoviran,Struja,156.000 KM
+61505344,tuzla ,81.8,2,4. sprat,1995.0,Da,Ne,Ne,Renoviran,Plin,177.000 KM
+90125521,bijeljina,,3,7,1950.0,Da,Ne,Da,Za renoviranje,Struja,127.000 KM
+48994756,zenica,86.4,4,7,2007.0,Da,Da,Da,Renoviran,Struja,211.000 KM
+71920411,Zenica,57.7,2,3. sprat,2020.0,Da,,Ne,Novogradnja,Centralno (gradsko),127000
+73144947,mostar,41.2,2,4,1957.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),110000
+36436214,Sarajevo,72.3,3,prizemlje,,Ne,Da,Da,Uobičajeno,Plin,236000
+76001594,Zenica,40.0,1,9,1999.0,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,40.000 KM
+58177743,SARAJEVO,,2,1,2005.0,Ne,Da,Da,Uobičajeno,Čvrsto gorivo,192.000 KM
+61956910,mostar,64.3,2,Suteren,1972.0,Ne,Ne,Ne,Renoviran,Struja,169.000 KM
+32693041,Sarajevo,56.1,2,8,2023.0,Da,Ne,Da,Novogradnja,Čvrsto gorivo,244.000 KM
+38719305,bijeljina,46.4,2,8,2018.0,Da,Ne,Ne,Novogradnja,Struja,134000
+87211829,Bijeljina,77.5,2,4,2016.0,Da,Da,Ne,Uobičajeno,Centralno (gradsko),172000
+65688350,Zenica,109.2,4,Suteren,2024.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),223000 KM
+21732451,SARAJEVO,91.6,3,2,1951.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+59071824,banja luka,116.4,5,3,2011.0,Da,Da,Da,Za renoviranje,Plin,266000
+65672616,Sarajevo,68.6,2,9,2013.0,Da,Da,,Za renoviranje,Centralno (gradsko),230000
+81789039,Bihac,124.0,5,Suteren,1982.0,Ne,,Ne,Uobičajeno,Čvrsto gorivo,194000
+86767903,Banja Luka,97.5,4,8. sprat,2002.0,Da,Ne,,Uobičajeno,Centralno (gradsko),259.000 KM
+68811205,mostar,42.9,1,2. sprat,1959.0,Ne,Da,Ne,Uobičajeno,Plin,100000
+11121193,tuzla ,55.7,2,8,1999.0,Da,Ne,Da,Uobičajeno,Struja,108000 KM
+54709456,sarajevo,38.8,1,1,,Ne,Ne,Da,Uobičajeno,Struja,155.000 KM
+28598095,SARAJEVO,54.5,2,2,2026.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),282.000 KM
+11683423,Travnik,59.3,2,8. sprat,1982.0,Da,Ne,Da,Renoviran,Plin,128000
+93122161,SARAJEVO,94.4,3,10. sprat,1996.0,,Da,Ne,Za renoviranje,Struja,282000
+25024628,Bihać,80.3,3,4,,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,109.000 KM
+32115009,Sarajevo,44.1,1,8. sprat,2025.0,Da,Da,Ne,Novogradnja,Centralno (gradsko),254000
+40293485,tuzla ,69.5,3,10,2015.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),196000
+51901250,Travnik,72.0,3,10,1973.0,Da,Da,Ne,Uobičajeno,Plin,167.000 KM
+64124075,Bijeljina,69.8,3,0,2013.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,156.000 KM
+37932158,Bijeljina,128.5,5,Prizemlje,1989.0,Ne,Ne,Da,Uobičajeno,Struja,191000
+81312286,banja luka,66.6,2,2. sprat,1973.0,Ne,,Ne,Uobičajeno,Plin,160000 KM
+24190935,Tuzla,59.4,2,7,,Da,Da,Ne,Novogradnja,,299000
+96395869,zenica,56.0,2,Prizemlje,1990.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),71.000 KM
+87033860,tuzla ,59.9,3,0,1962.0,Ne,Ne,Da,Uobičajeno,Struja,112000
+63982484,tuzla ,83.3,4,10. sprat,1951.0,Da,Ne,Ne,Renoviran,Centralno (gradsko),Po dogovoru
+14383947,vitez,57.9,2,8,1955.0,Da,Da,Ne,Uobičajeno,Plin,91.000 KM
+75595958,tuzla ,35.9,1,6,2023.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),129.000 KM
+73392711,Banja Luka,85.1,3,11. sprat,1977.0,Da,Da,Da,Renoviran,Centralno (gradsko),276.000 KM
+65929707,Sarajevo,67.0,3,10,,Da,Ne,Ne,Renoviran,Centralno (gradsko),292.000 KM
+35216285,Banja Luka,95.7,4,2,1981.0,Ne,Ne,Da,Za renoviranje,Plin,181000
+48724994,zenica,73.8,2,8. sprat,1971.0,Da,Ne,Ne,Renoviran,Struja,103000 KM
+47363747,Sarajevo,102.7,4,Suteren,2018.0,Da,Da,,Novogradnja,Centralno (gradsko),355000
+64870901,Vitez,121.8,5,10,1984.0,Da,Da,Da,Uobičajeno,Čvrsto gorivo,165.000 KM
+39798695,vitez,80.5,3,10,1963.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),128.000 KM
+46060567,Banja Luka,44.6,1,8,2022.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),162000
+91718526,Travnik,,3,10,2007.0,Da,Da,Da,Uobičajeno,Struja,158000
+50827544,Bijeljina,57.7,2,6. sprat,2021.0,Da,Da,Ne,Novogradnja,Struja,166000
+63501520,bijeljina,80.9,3,10,,Da,Ne,Da,Uobičajeno,Plin,149.000 KM
+91990349,Banja Luka,30.9,1,1,2018.0,Da,Da,Da,Novogradnja,Struja,82000
+95043812,SARAJEVO,54.0,2,5. sprat,1983.0,Da,Ne,Da,Uobičajeno,Struja,175000
+60747368,Tuzla,36.4,1,0,2020.0,Ne,Da,Da,Novogradnja,Centralno (gradsko),85000 KM
+33865127,Zenica,78.4,3,6. sprat,1994.0,Da,Ne,Da,Renoviran,Centralno (gradsko),148000
+19036984,tuzla ,69.3,3,10,1973.0,Da,Ne,Da,Uobičajeno,Struja,143000
+87393146,bijeljina,107.2,4,0,1971.0,Ne,,Da,Uobičajeno,Plin,143.000 KM
+57138910,Zenica,63.5,2,7,2005.0,Da,Ne,Ne,Uobičajeno,Plin,106000
+60971640,Zenica,97.5,3,prizemlje,1981.0,Ne,Ne,Ne,Renoviran,Plin,155.000 KM
+95793418,SARAJEVO,56.3,2,Suteren,1991.0,Ne,Da,Da,Renoviran,Centralno (gradsko),193000
+43416021,Banjaluka,57.6,2,prizemlje,,Ne,Ne,Da,Renoviran,,144.000 KM
+19003858,Mostar,107.1,4,9,2005.0,Da,Ne,Da,Renoviran,Centralno (gradsko),324000
+70606796,Banja Luka,34.2,1,4. sprat,1990.0,Da,Ne,Da,Uobičajeno,,84.000 KM
+97406856,Travnik,99.7,4,5,,Da,Ne,Da,Uobičajeno,Centralno (gradsko),153.000 KM
+25299826,zenica,34.0,1,2,1968.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),56.000 KM
+98887630,Travnik,88.7,3,9. sprat,1970.0,Da,Da,Ne,Renoviran,Struja,169.000 KM
+58698001,Bihać,96.9,4,5,1988.0,Da,Da,Da,Renoviran,Centralno (gradsko),213.000 KM
+60464184,banja luka,93.8,3,10. sprat,1996.0,Da,Ne,Da,Renoviran,Plin,269.000 KM
+96375829,Tuzla,57.9,2,2,1992.0,Ne,Ne,Da,Renoviran,,158.000 KM
+39919485,Sarajevo ,46.5,2,Suteren,1969.0,Ne,Ne,Ne,Renoviran,Čvrsto gorivo,142000 KM
+77083924,Banjaluka,74.6,3,3,1962.0,Ne,Ne,Da,Za renoviranje,Struja,176000
+10777120,SARAJEVO,32.4,1,4. sprat,2014.0,Da,Da,Ne,Uobičajeno,Struja,136.000 KM
+11395450,Bihac,109.9,5,10. sprat,1976.0,Da,Ne,Da,Uobičajeno,Struja,200.000 KM
+10375077,Sarajevo,45.3,2,9,1960.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),157000
+44928585,vitez,76.4,3,10,1960.0,Da,Da,Da,Renoviran,Struja,116000
+43534879,Zenica,104.9,5,4. sprat,1998.0,Da,Ne,Da,Renoviran,Centralno (gradsko),185.000 KM
+47677154,Vitez,71.9,3,5,2009.0,Da,Da,Da,Renoviran,Struja,142.000 KM
+90236994,Sarajevo ,73.3,3,4,2017.0,Da,Da,Da,Uobičajeno,Struja,265.000 KM
+94813616,sarajevo,42.6,1,1,1999.0,Ne,,Da,Renoviran,Čvrsto gorivo,152000
+66103402,Banja Luka,,4,10,2012.0,Da,Ne,Da,Renoviran,Centralno (gradsko),290000
+23930047,sarajevo,66.6,2,1,2003.0,Ne,Da,Da,Uobičajeno,Centralno (gradsko),328000 KM
+70363394,Bihac,61.7,2,10. sprat,1984.0,Da,Da,Ne,Za renoviranje,Centralno (gradsko),87.000 KM
+53897733,Bihać,60.2,2,6,1969.0,Da,Da,Da,Uobičajeno,Plin,89.000 KM
+57630834,tuzla ,58.4,2,Suteren,1971.0,Ne,Ne,Ne,Uobičajeno,Struja,100.000 KM
+55155306,Sarajevo,40.6,2,1,2023.0,Da,Ne,Da,Novogradnja,Centralno (gradsko),238000
+89464267,Banjaluka,73.4,3,6,2021.0,Da,Da,Da,Novogradnja,Struja,Po dogovoru
+44227303,banja luka,69.0,2,3. sprat,1980.0,Ne,Ne,Ne,Uobičajeno,Centralno (gradsko),178000
+96791073,mostar,56.5,2,prizemlje,2023.0,Da,Ne,Da,Novogradnja,Plin,169000
+58596045,Bihac,50.4,1,4,1999.0,Da,Ne,Da,Za renoviranje,Plin,92.000 KM
+71907037,Travnik,60.7,2,2,1996.0,Ne,Da,Ne,Uobičajeno,Centralno (gradsko),87000
+93251999,tuzla ,82.1,3,Prizemlje,1950.0,Ne,Ne,Ne,Uobičajeno,Čvrsto gorivo,148.000 KM
+83308900,Sarajevo,57.2,2,8,1982.0,Da,Da,Da,Renoviran,Centralno (gradsko),194000
+49467623,sarajevo,48.4,2,4,1960.0,Da,Ne,Da,Renoviran,Centralno (gradsko),167.000 KM
+28379982,Mostar,82.7,3,6. sprat,1997.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),230000
+22400175,Bihac,88.0,4,10,1951.0,Da,Ne,Ne,Za renoviranje,Čvrsto gorivo,99000
+42738240,SARAJEVO,69.4,2,Suteren,2018.0,Da,Da,Ne,Novogradnja,Čvrsto gorivo,320.000 KM
+69890460,bijeljina,88.0,3,3. sprat,1995.0,Ne,Ne,Ne,Uobičajeno,Struja,178000
+31897709,mostar,89.0,3,10. sprat,2026.0,Da,Da,Da,Novogradnja,Struja,278000
+12823707,Banja Luka,62.2,2,3. sprat,1987.0,Ne,Ne,Ne,Renoviran,Centralno (gradsko),173000
+51584363,Travnik,,2,0,1997.0,Ne,Ne,Da,Renoviran,Plin,117000 KM
+94610372,Sarajevo ,60.3,2,4,1966.0,Da,Ne,Ne,Renoviran,Struja,190000 KM
+83983273,mostar,75.9,2,2,1970.0,Ne,Ne,Ne,Uobičajeno,,Po dogovoru
+94589888,Travnik,77.4,3,9. sprat,2026.0,Da,Da,Da,Novogradnja,Čvrsto gorivo,176.000 KM
+96128139,mostar,82.5,3,6,1992.0,Da,Da,Ne,Renoviran,Čvrsto gorivo,251000
+18292834,Bihac,70.5,2,1,2008.0,Ne,Da,Ne,Za renoviranje,Centralno (gradsko),128.000 KM
+71292944,Sarajevo ,70.2,3,11,1992.0,Da,Ne,Da,Renoviran,Centralno (gradsko),310.000 KM
+59579815,sarajevo,88.9,4,prizemlje,1974.0,Ne,Ne,Ne,Uobičajeno,Plin,215000
+52955619,bijeljina,80.6,3,0,1992.0,Ne,Ne,Da,Uobičajeno,Centralno (gradsko),Po dogovoru
+81765132,Tuzla,69.6,2,7,2013.0,Da,Da,Da,Za renoviranje,,107.000 KM
+94109425,SARAJEVO,47.7,2,11,1968.0,Da,Da,Da,Za renoviranje,Centralno (gradsko),138.000 KM
+51812062,Sarajevo ,76.8,3,7. sprat,1957.0,Da,Da,Da,Za renoviranje,Centralno (gradsko),267000
+68380942,Bihac,68.9,2,4. sprat,,Da,Ne,Da,Uobičajeno,Plin,123.000 KM
+53089446,Tuzla,66.9,2,0,1963.0,Ne,Da,Da,Za renoviranje,Plin,90000
+67219325,mostar,68.0,3,9,2025.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),223000
+97317999,SARAJEVO,59.6,2,Suteren,2024.0,Da,Ne,Da,Novogradnja,Struja,325.000 KM
+83031487,Mostar,58.0,2,7,1996.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,155.000 KM
+30745728,Sarajevo,113.4,4,10,2026.0,Da,Da,Da,Novogradnja,Centralno (gradsko),571.000 KM
+88016139,Tuzla,62.5,2,5,1991.0,Da,Ne,Ne,Za renoviranje,Centralno (gradsko),113.000 KM
+57367916,Vitez,64.0,2,Suteren,2021.0,Ne,,Ne,Novogradnja,Centralno (gradsko),150000
+62593616,Banja Luka,66.8,3,6,1965.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),117000
+20347134,banja luka,60.0,2,10,1963.0,Da,Ne,Da,Renoviran,Centralno (gradsko),179.000 KM
+50044749,Sarajevo ,72.0,3,6. sprat,1979.0,Da,Ne,Da,Za renoviranje,Čvrsto gorivo,176000
+37219613,Bijeljina,84.0,3,6,1992.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),146.000 KM
+17910293,zenica,48.1,2,7. sprat,2021.0,Da,Da,Ne,Novogradnja,Čvrsto gorivo,107.000 KM
+86581397,Sarajevo,54.5,2,7,1964.0,Da,Ne,Ne,Uobičajeno,Čvrsto gorivo,181000 KM
+21622432,Bihać,40.2,2,7,1977.0,Da,Ne,Da,Uobičajeno,Struja,67.000 KM
+74480378,Sarajevo ,57.0,2,8,1967.0,Da,Ne,Da,Uobičajeno,Centralno (gradsko),187000
+77054005,Sarajevo,38.7,1,1. sprat,1954.0,Ne,Da,Ne,Za renoviranje,,120000
+65080340,tuzla ,82.3,3,0,1955.0,Ne,Ne,Ne,Za renoviranje,Centralno (gradsko),114.000 KM
+85626275,Bijeljina,89.4,4,8. sprat,2012.0,,Da,Da,Za renoviranje,Struja,100000
+20249970,Travnik,36.4,1,4,1963.0,Da,Da,Da,Uobičajeno,Centralno (gradsko),56.000 KM
+11451697,Banja Luka,86.1,3,5,1970.0,Da,Da,,Uobičajeno,Centralno (gradsko),239.000 KM
+86562868,Banjaluka,64.8,2,5,1998.0,Da,Ne,Da,Za renoviranje,Centralno (gradsko),143000
+26491920,SARAJEVO,40.7,1,10,1979.0,Da,Ne,Da,Renoviran,Struja,144000
+36829836,Banja Luka,79.9,3,4,1981.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,274000 KM
+72085097,banja luka,44.2,2,8,1952.0,Da,Ne,Ne,Uobičajeno,Centralno (gradsko),147.000 KM
+58148455,banja luka,92.3,3,11,1998.0,Da,,Ne,Uobičajeno,Plin,266000
+28082497,Sarajevo,62.1,2,6. sprat,2023.0,Da,Ne,Da,Novogradnja,,342.000 KM
+31012722,Banjaluka,57.9,2,2,1979.0,Ne,Ne,Da,Za renoviranje,Centralno (gradsko),107.000 KM
+85247665,banja luka,29.3,1,11. sprat,2024.0,Da,Da,Da,Novogradnja,Centralno (gradsko),107000
+56866290,mostar,29.3,1,7,1956.0,Da,Da,Da,Renoviran,Struja,76000
+93019889,banja luka,113.5,4,3. sprat,1983.0,Ne,Ne,Da,Uobičajeno,Plin,314000
+81544359,Sarajevo,85.1,3,8,,Da,Ne,Da,Uobičajeno,Struja,352000
+69706931,Sarajevo ,58.0,2,10,1969.0,Da,Ne,Da,Uobičajeno,Plin,271.000 KM
+40642159,vitez,112.6,4,3. sprat,,Ne,,Da,Za renoviranje,Struja,104.000 KM
+55532947,Travnik,76.7,3,11,2000.0,Da,Ne,Da,Renoviran,Struja,176.000 KM
+75724610,bijeljina,90.1,3,10,1955.0,Da,Ne,Da,Renoviran,Centralno (gradsko),249000 KM
+46544713,Sarajevo ,44.9,1,8. sprat,,Da,Ne,Da,Za renoviranje,Struja,110.000 KM
+87405414,tuzla ,61.6,2,1. sprat,2001.0,Ne,Ne,Da,Renoviran,Centralno (gradsko),126.000 KM
+72774586,zenica,97.0,4,7,1957.0,Da,,Da,Renoviran,Centralno (gradsko),Po dogovoru
+55569122,mostar,98.6,4,Prizemlje,1957.0,Ne,Da,Ne,Uobičajeno,Čvrsto gorivo,201000
+58950219,Bihać,42.9,1,5,1964.0,,Da,Ne,Uobičajeno,Centralno (gradsko),73000 KM
+30461525,Mostar,59.7,2,9. sprat,2025.0,Da,Da,Da,Novogradnja,Centralno (gradsko),233.000 KM
+89026848,zenica,45.0,1,10,2020.0,Da,Da,,Novogradnja,Struja,119.000 KM
+15356262,Bihac,54.4,2,5. sprat,2020.0,Da,Ne,Ne,Novogradnja,Centralno (gradsko),135.000 KM
+14467776,Sarajevo,24.7,1,11,1994.0,Da,Ne,Da,Uobičajeno,Čvrsto gorivo,76.000 KM
+80573372,Vitez,52.7,2,9,,Da,Da,Da,Novogradnja,Centralno (gradsko),135.000 KM
+12397479,Travnik,65.2,2,11,2004.0,Da,,Ne,Uobičajeno,Struja,103.000 KM
+55842917,Mostar,70.5,3,6,2019.0,Da,Da,Da,Novogradnja,Centralno (gradsko),216.000 KM
+26969441,Travnik,100.6,3,8. sprat,2010.0,Da,Ne,Ne,Uobičajeno,Plin,155000
+71294890,Sarajevo ,111.2,4,9,1963.0,Da,,Da,Renoviran,Centralno (gradsko),459000 KM
+20671891,Zenica,129.7,5,Suteren,1988.0,Ne,Ne,Ne,Uobičajeno,Struja,Po dogovoru
+33823610,Mostar,62.9,2,0,1976.0,Ne,Da,Da,Za renoviranje,Centralno (gradsko),99000
