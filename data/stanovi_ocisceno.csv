@@ -1,219 +1,654 @@
-grad,kvadratura,broj_soba,novogradnja,renoviran,namjesten,centar,garaza_parking,apartman_vlasic,cijena_km
-Banja Luka,38.0,1.0,0,0,0,0,0,0,165000
-Banja Luka,80.25,3.0,1,0,0,0,0,0,280875
-Banja Luka,49.0,2.0,0,0,0,0,0,0,255000
-Banja Luka,41.0,2.0,0,0,0,0,0,0,185985
-Banja Luka,46.0,1.0,0,0,0,0,0,0,214000
-Banja Luka,49.0,2.0,0,0,0,0,0,0,166000
-Banja Luka,57.0,3.0,0,0,0,0,0,0,263948
-Banja Luka,42.0,1.0,0,0,0,0,0,0,192372
-Banja Luka,53.0,3.0,0,0,0,0,0,0,244352
-Banja Luka,77.0,3.0,0,0,0,1,0,0,300000
-Banja Luka,39.7,1.0,0,0,0,0,0,0,194530
-Banja Luka,86.0,4.0,0,0,0,0,0,0,235000
-Banja Luka,41.36,2.0,1,0,0,0,0,0,165440
-Banja Luka,68.54,3.0,0,0,0,0,0,0,260452
-Banja Luka,63.46,3.0,0,0,0,0,0,0,250667
-Banja Luka,48.0,2.0,0,0,0,0,0,0,215000
-Banja Luka,57.0,2.0,0,0,1,0,0,0,276500
-Banja Luka,39.99,1.0,0,0,0,0,0,0,152000
-Banja Luka,95.0,3.0,0,0,0,0,0,0,399000
-Banja Luka,41.29,2.0,0,0,0,0,0,0,187155
-Banja Luka,68.54,3.0,0,0,0,0,0,0,281000
-Banja Luka,80.0,3.0,0,0,0,1,1,0,310000
-Banja Luka,43.58,2.0,0,0,0,0,0,0,285391
-Bihać,61.0,3.0,0,0,0,0,0,0,140000
-Bihać,35.0,1.0,0,0,0,1,0,0,130000
-Bihać,55.0,2.0,0,0,0,1,0,0,210000
-Bihać,38.0,1.5,0,0,0,0,0,0,107000
-Bihać,71.0,3.0,0,0,0,0,0,0,225000
-Bihać,100.0,4.0,0,0,0,0,0,0,170000
-Bihać,62.14,3.0,0,0,0,0,0,0,217000
-Bihać,30.0,1.5,0,0,0,0,0,0,60000
-Bihać,45.0,2.0,1,0,0,0,0,0,130000
-Bihać,65.0,2.0,0,0,0,0,0,0,195000
-Bihać,45.0,1.0,0,0,0,0,0,0,45000
-Bijeljina,63.54,2.0,0,0,0,0,0,0,203328
-Bijeljina,50.85,1.0,0,0,0,0,0,0,162720
-Bijeljina,38.95,1.5,1,0,0,0,0,0,114900
-Bijeljina,42.06,1.5,0,0,0,0,0,0,98000
-Bijeljina,37.0,1.0,0,0,0,0,0,0,110000
-Bijeljina,43.41,2.0,0,0,0,0,0,0,139000
-Bijeljina,58.0,2.0,0,0,0,0,0,0,98000
-Bijeljina,31.0,1.0,0,0,0,0,0,0,125000
-Bijeljina,24.0,1.0,0,0,0,0,0,0,64800
-Bijeljina,75.0,3.0,0,0,0,0,0,0,165000
-Bijeljina,38.91,1.0,0,0,0,0,0,0,112850
-Bijeljina,53.0,3.0,0,0,0,0,0,0,120000
-Bijeljina,69.0,3.0,0,0,0,0,0,0,189750
-Bijeljina,64.19,2.0,0,0,0,0,0,0,189400
-Bijeljina,42.0,2.0,0,0,0,0,0,0,147000
-Bijeljina,87.0,4.0,0,0,0,0,0,0,213150
-Bijeljina,35.5,1.0,0,0,0,0,0,0,102950
-Bijeljina,46.05,1.0,0,0,0,0,0,0,133550
-Bijeljina,39.56,2.0,0,0,0,0,0,0,102856
-Bijeljina,76.05,3.0,0,0,0,0,0,0,212950
-Bijeljina,42.06,1.0,0,0,0,0,0,0,124100
-Bijeljina,64.52,2.0,0,0,0,0,0,0,183900
-Bijeljina,75.0,3.0,1,0,0,0,0,0,232500
-Bijeljina,42.0,2.0,0,0,0,0,0,0,105000
-Bijeljina,54.0,2.0,0,0,0,1,0,0,130000
-Bijeljina,58.0,2.0,0,0,0,1,0,0,115000
-Ostali gradovi,70.0,2.0,1,0,0,0,0,0,210000
-Doboj,60.05,2.0,1,0,0,0,0,0,185000
-Doboj,48.21,1.0,1,0,0,0,0,0,150000
-Doboj,42.85,1.0,1,0,0,0,0,0,138000
-Doboj,64.56,2.0,1,0,0,0,0,0,200000
-Doboj,43.0,2.0,1,0,0,0,0,0,137000
-Doboj,33.2,2.0,0,0,0,0,0,0,85000
-Doboj,52.14,2.0,0,0,0,0,0,0,161634
-Doboj,38.59,1.0,0,0,0,0,0,0,123488
-Doboj,71.0,2.0,0,0,0,0,0,0,234300
-Doboj,25.0,1.5,0,0,0,0,0,0,60000
-Doboj,37.83,1.0,0,0,0,0,0,0,121560
-Ostali gradovi,56.0,2.0,0,0,0,0,0,0,149000
-Ostali gradovi,48.0,2.0,1,0,0,0,0,0,145000
-Ostali gradovi,64.0,3.0,0,0,0,0,0,0,192000
-Ostali gradovi,68.0,3.0,0,0,0,0,0,0,250000
-Ostali gradovi,45.0,2.0,0,0,0,0,0,0,115000
-Ostali gradovi,91.0,3.0,0,0,0,0,0,0,245000
-Mostar,58.0,1.0,0,0,0,0,0,0,230000
-Mostar,65.0,2.0,1,0,0,0,0,0,219000
-Mostar,77.0,2.0,0,0,0,0,0,0,277000
-Mostar,107.0,3.0,0,0,0,0,0,0,470000
-Mostar,100.0,4.0,0,1,0,0,0,0,500000
-Mostar,71.0,2.0,0,0,0,0,0,0,165000
-Mostar,83.0,2.0,0,0,0,0,0,0,399000
-Mostar,71.0,2.0,0,0,0,0,0,0,248500
-Mostar,88.0,2.0,0,0,0,0,0,0,355000
-Mostar,85.0,2.0,0,0,1,0,0,0,380000
-Mostar,73.0,2.0,0,0,0,0,0,0,312000
-Mostar,90.0,2.0,0,0,0,0,0,0,370000
-Mostar,71.0,1.0,0,0,0,0,0,0,368000
-Mostar,103.0,3.0,0,0,0,0,0,0,325000
-Mostar,68.0,1.0,0,0,0,0,0,0,240000
-Mostar,86.0,2.0,0,0,0,0,0,0,350000
-Mostar,93.0,2.0,0,0,0,0,0,0,375000
-Mostar,62.0,2.0,0,0,0,0,0,0,167000
-Mostar,53.0,2.0,0,0,0,0,0,0,299000
-Mostar,50.0,3.0,0,0,0,0,0,0,325000
-Mostar,83.0,3.0,0,0,0,0,0,0,350000
-Mostar,40.0,1.0,0,0,0,0,0,0,199999
-Mostar,109.0,3.0,0,0,0,0,0,0,450000
-Mostar,45.0,1.0,0,0,0,0,0,0,200000
-Mostar,60.0,2.0,0,0,0,1,0,0,255000
-Mostar,109.89,3.0,0,0,0,0,0,0,585000
-Mostar,56.1,3.0,1,0,0,0,0,0,308500
-Sarajevo,58.0,3.0,1,0,0,0,0,0,311000
-Sarajevo,63.0,3.0,1,0,0,0,0,0,375240
-Sarajevo,56.0,2.0,1,0,0,0,0,0,330046
-Sarajevo,79.0,3.0,0,1,0,1,0,0,480000
-Sarajevo,73.0,3.0,0,0,0,0,0,0,317000
-Sarajevo,71.0,4.0,0,0,1,0,0,0,500000
-Sarajevo,40.0,2.0,0,0,1,0,0,0,199000
-Sarajevo,53.0,2.0,0,0,0,0,0,0,260000
-Sarajevo,47.0,1.5,0,1,0,0,0,0,239000
-Sarajevo,88.0,4.0,0,0,0,0,0,0,530000
-Sarajevo,78.0,3.0,0,1,0,0,0,0,535000
-Sarajevo,47.0,2.0,0,0,1,0,0,0,289000
-Sarajevo,83.0,3.0,0,0,0,0,0,0,375000
-Sarajevo,70.0,2.0,0,0,0,0,0,0,350000
-Sarajevo,47.0,2.0,0,1,0,0,0,0,329600
-Sarajevo,63.0,3.0,0,1,0,0,0,0,206500
-Sarajevo,80.0,3.0,0,1,1,0,0,0,585000
-Sarajevo,83.0,4.0,0,1,0,1,0,0,550000
-Sarajevo,51.0,2.0,0,1,0,0,0,0,335000
-Sarajevo,60.0,3.0,0,1,0,0,0,0,499000
-Sarajevo,61.0,3.0,0,1,0,0,0,0,299000
-Sarajevo,53.0,2.0,0,1,1,0,0,0,392000
-Sarajevo,66.0,2.0,0,0,1,0,1,0,375000
-Sarajevo,77.0,3.0,0,0,1,0,1,0,340000
-Sarajevo,57.0,2.0,0,0,0,0,0,0,235000
-Sarajevo,54.0,2.0,0,1,0,0,0,0,278000
-Sarajevo,72.0,4.0,1,0,0,0,0,0,325000
-Sarajevo,62.0,2.0,0,0,0,0,0,0,334750
-Sarajevo,79.0,3.0,0,1,0,0,0,0,580000
-Sarajevo,48.0,3.0,1,0,0,0,0,0,276900
-Sarajevo,30.0,2.0,1,0,0,0,0,0,194900
-Sarajevo,51.03,2.0,1,0,0,0,0,0,198622
-Travnik,52.0,2.0,0,0,0,0,0,1,205000
-Travnik,35.0,1.5,0,0,0,0,0,0,110000
-Travnik,49.5,2.0,0,0,0,0,0,1,210000
-Travnik,58.0,2.0,0,0,0,1,0,0,250000
-Travnik,57.0,2.0,0,0,0,0,0,0,150000
-Travnik,133.0,4.0,0,0,0,0,0,0,290000
-Travnik,86.39,3.0,0,0,0,0,0,1,225000
-Travnik,50.0,2.0,0,0,0,0,0,1,100000
-Travnik,110.0,3.0,0,0,0,0,0,0,235000
-Travnik,39.0,1.0,0,0,0,0,0,0,138000
-Travnik,65.0,2.0,0,0,0,0,0,0,220000
-Travnik,60.7,2.0,0,0,0,0,0,0,285000
-Travnik,99.0,3.0,0,0,0,0,0,0,220000
-Tuzla,86.0,3.0,0,0,0,0,0,0,280000
-Tuzla,86.0,3.0,0,0,0,0,0,0,229900
-Tuzla,54.29,2.0,0,0,1,0,0,0,364000
-Tuzla,140.0,2.0,1,0,0,0,0,0,320000
-Tuzla,64.0,2.0,0,0,0,0,0,0,250000
-Tuzla,70.0,3.0,0,0,0,0,0,0,299000
-Tuzla,54.0,2.0,0,0,0,0,0,0,189000
-Tuzla,56.0,2.0,0,0,0,0,0,0,239000
-Tuzla,76.0,4.0,0,0,0,0,0,0,365500
-Tuzla,59.0,2.0,0,0,0,0,0,0,206500
-Tuzla,79.0,3.0,1,0,0,0,0,0,366181
-Tuzla,99.2,3.0,0,0,0,0,0,0,396700
-Tuzla,66.81,3.0,0,0,0,0,0,0,316011
-Tuzla,43.55,2.0,0,0,0,0,0,0,197145
-Tuzla,34.0,1.5,0,0,0,0,0,0,170950
-Tuzla,69.0,3.0,0,0,0,0,0,0,345000
-Tuzla,80.0,3.0,1,0,0,0,0,0,274074
-Tuzla,57.0,2.0,0,0,0,0,0,0,165000
-Tuzla,53.0,2.0,0,0,0,1,0,0,210000
-Tuzla,56.0,2.0,0,0,0,1,0,0,255000
-Tuzla,86.0,3.0,0,0,0,0,0,0,230000
-Tuzla,88.0,3.0,0,0,0,0,0,0,295000
-Tuzla,44.0,1.5,0,1,0,0,0,0,132000
-Tuzla,97.0,3.0,0,0,0,1,0,0,300000
-Tuzla,80.65,4.0,0,0,0,0,0,0,362925
-Tuzla,50.0,2.0,0,0,0,0,0,0,189000
-Tuzla,69.5,3.0,0,0,0,0,0,0,345000
-Tuzla,63.0,2.0,0,0,0,0,0,0,250000
-Tuzla,101.0,3.0,0,0,0,0,0,0,363600
-Ostali gradovi,44.9,1.0,0,0,0,0,0,0,115000
-Ostali gradovi,50.0,1.0,1,0,1,0,0,0,199000
-Ostali gradovi,49.0,1.0,0,0,0,1,0,0,115000
-Zenica,48.0,2.0,0,0,0,0,0,0,185000
-Zenica,51.35,2.0,0,0,0,1,0,0,190000
-Zenica,77.25,3.0,0,0,0,0,0,0,245000
-Zenica,81.0,3.0,0,0,0,1,0,0,336000
-Zenica,165.0,4.0,0,0,0,1,0,0,460000
-Zenica,45.0,2.0,0,0,0,0,0,0,185000
-Zenica,87.0,3.0,0,0,0,1,0,0,350000
-Zenica,53.6,2.0,0,0,0,0,0,0,200000
-Zenica,42.0,2.0,0,0,0,1,0,0,168000
-Zenica,53.0,2.0,0,0,0,0,0,0,185000
-Zenica,35.5,1.0,0,0,0,0,0,0,145000
-Zenica,125.0,4.0,0,0,0,1,0,0,330000
-Zenica,79.0,3.0,0,0,0,0,0,0,305000
-Zenica,47.7,2.0,0,0,0,0,0,0,185000
-Zenica,62.47,2.0,0,0,0,0,0,0,196000
-Zenica,80.26,3.0,0,0,0,1,0,0,260000
-Zenica,92.0,4.0,0,0,0,1,0,0,287000
-Zenica,68.0,2.0,0,0,0,0,0,0,257000
-Zenica,59.0,2.0,0,0,0,0,0,0,236000
-Zenica,42.0,2.0,0,0,0,0,0,0,190000
-Zenica,56.0,2.0,0,0,0,0,0,0,217000
-Zenica,103.0,4.0,0,0,0,1,0,0,390000
-Zenica,85.0,3.0,0,0,0,0,0,0,265000
-Zenica,37.0,1.0,0,0,0,0,0,0,128000
-Zenica,90.0,3.0,0,0,0,0,0,0,320000
-Zenica,52.0,2.0,0,0,0,0,0,0,219000
-Zenica,75.0,3.0,0,0,1,0,0,0,316000
-Zenica,86.0,3.0,0,0,0,0,0,0,320000
-Zenica,59.15,2.0,0,0,0,0,0,0,217000
-Zenica,60.0,2.0,0,0,0,0,0,0,70000
-Zenica,59.76,2.0,0,0,0,0,0,0,185000
-Zenica,43.0,2.0,0,0,1,0,0,0,250000
-Zenica,43.5,2.0,0,0,0,0,0,0,210000
-Zenica,80.0,3.0,1,0,0,0,0,0,291060
-Zenica,120.0,4.0,0,0,0,0,0,0,252000
-Zenica,63.5,3.0,0,0,1,0,0,0,185000
+grad,regija,entitet,kvadratura,broj_soba,novogradnja,renoviran,namjesten,centar,garaza_parking,planina,luksuz,cijena_km
+Goražde,BPK,FBiH,49.0,1.0,0,0,0,0,0,0,0,155000
+Goražde,BPK,FBiH,45.0,1.0,0,0,0,0,0,0,0,67000
+Brčko,Brčko distrikt,BD,75.0,3.0,0,0,0,0,0,0,0,250000
+Brčko,Brčko distrikt,BD,42.0,1.0,0,0,0,0,0,0,0,86900
+Brčko,Brčko distrikt,BD,36.0,1.0,0,1,0,1,0,0,0,105000
+Brčko,Brčko distrikt,BD,60.0,3.0,0,0,0,0,0,0,0,200000
+Brčko,Brčko distrikt,BD,33.0,1.5,0,0,0,0,0,0,0,100000
+Brčko,Brčko distrikt,BD,30.0,1.0,1,0,0,0,0,0,0,77762
+Brčko,Brčko distrikt,BD,64.0,2.0,0,0,0,0,0,0,0,130900
+Brčko,Brčko distrikt,BD,44.0,1.0,0,0,0,0,0,0,0,89900
+Brčko,Brčko distrikt,BD,55.0,3.0,0,0,1,1,0,0,0,145000
+Brčko,Brčko distrikt,BD,38.0,1.0,0,1,1,0,0,0,0,100000
+Brčko,Brčko distrikt,BD,34.02,1.5,0,0,0,0,0,0,0,88500
+Brčko,Brčko distrikt,BD,43.0,2.0,1,0,0,1,0,0,0,125000
+Brčko,Brčko distrikt,BD,36.0,1.0,0,0,0,0,0,0,0,95000
+Brčko,Brčko distrikt,BD,33.1,1.0,0,0,0,0,0,0,0,89370
+Brčko,Brčko distrikt,BD,53.0,2.0,0,1,1,1,0,0,0,155000
+Brčko,Brčko distrikt,BD,50.0,1.5,0,0,0,1,0,0,0,180000
+Brčko,Brčko distrikt,BD,43.0,1.5,0,0,0,0,0,0,0,133300
+Brčko,Brčko distrikt,BD,57.0,2.0,0,0,1,0,0,0,0,175000
+Brčko,Brčko distrikt,BD,93.0,3.0,0,0,0,0,0,0,0,180000
+Brčko,Brčko distrikt,BD,73.0,3.0,0,0,1,1,0,0,0,120000
+Brčko,Brčko distrikt,BD,67.0,3.0,1,0,1,0,1,0,0,250000
+Brčko,Brčko distrikt,BD,36.0,1.5,1,0,0,0,0,0,0,97200
+Brčko,Brčko distrikt,BD,82.0,3.0,0,1,1,0,0,0,0,237000
+Brčko,Brčko distrikt,BD,56.0,2.0,1,0,0,0,0,0,0,196000
+Brčko,Brčko distrikt,BD,52.0,3.0,1,0,0,0,0,0,0,171600
+Brčko,Brčko distrikt,BD,71.0,3.0,1,0,0,0,0,0,0,284000
+Brčko,Brčko distrikt,BD,60.0,3.0,0,0,0,0,0,0,0,165000
+Brčko,Brčko distrikt,BD,70.0,3.0,0,0,0,0,0,0,0,175000
+Brčko,Brčko distrikt,BD,55.0,3.0,0,0,0,0,0,0,0,192500
+Brčko,Brčko distrikt,BD,49.0,1.5,0,0,0,0,0,0,0,120000
+Brčko,Brčko distrikt,BD,85.0,3.0,0,0,0,0,0,0,0,297500
+Brčko,Brčko distrikt,BD,108.0,4.0,0,0,0,0,0,0,0,343000
+Brčko,Brčko distrikt,BD,99.0,3.0,0,0,0,0,0,0,0,185000
+Brčko,Brčko distrikt,BD,50.0,1.5,0,0,0,0,0,0,0,180000
+Brčko,Brčko distrikt,BD,56.0,2.0,1,0,0,0,0,0,0,196000
+Brčko,Brčko distrikt,BD,71.0,3.0,0,0,0,0,0,0,0,284000
+Brčko,Brčko distrikt,BD,38.0,2.0,0,0,0,0,0,1,0,210000
+Brčko,Brčko distrikt,BD,33.0,1.0,0,0,1,0,0,0,0,100000
+Brčko,Brčko distrikt,BD,63.0,3.0,0,0,0,0,0,0,0,120000
+Brčko,Brčko distrikt,BD,64.0,3.0,0,0,0,0,0,0,0,105000
+Brčko,Brčko distrikt,BD,81.0,3.0,0,0,0,1,0,0,0,215000
+Jablanica,HNK,FBiH,54.0,2.0,0,0,0,0,0,0,0,160000
+Konjic,HNK,FBiH,64.0,3.0,0,0,0,0,0,0,0,192000
+Konjic,HNK,FBiH,68.0,3.0,0,0,0,0,0,0,0,250000
+Konjic,HNK,FBiH,45.0,2.0,0,0,0,0,0,0,0,115000
+Konjic,HNK,FBiH,91.0,3.0,0,0,0,0,0,0,0,245000
+Mostar,HNK,FBiH,58.0,1.0,0,0,0,0,0,0,0,230000
+Mostar,HNK,FBiH,65.0,2.0,1,0,0,0,0,0,0,219000
+Mostar,HNK,FBiH,77.0,2.0,0,0,0,0,0,0,0,277000
+Mostar,HNK,FBiH,107.0,3.0,0,0,0,0,0,0,0,470000
+Mostar,HNK,FBiH,100.0,4.0,0,1,0,0,0,0,0,500000
+Mostar,HNK,FBiH,71.0,2.0,0,0,0,0,0,0,0,165000
+Mostar,HNK,FBiH,83.0,2.0,0,0,0,0,0,0,0,399000
+Mostar,HNK,FBiH,71.0,2.0,0,0,0,0,0,0,0,248500
+Mostar,HNK,FBiH,88.0,2.0,0,0,0,0,0,0,0,355000
+Mostar,HNK,FBiH,85.0,2.0,0,0,1,0,0,0,0,380000
+Mostar,HNK,FBiH,73.0,2.0,0,0,0,0,0,0,0,312000
+Mostar,HNK,FBiH,90.0,2.0,0,0,0,0,0,0,0,370000
+Mostar,HNK,FBiH,71.0,1.0,0,0,0,0,0,0,0,368000
+Mostar,HNK,FBiH,103.0,3.0,0,0,0,0,0,0,0,325000
+Mostar,HNK,FBiH,68.0,1.0,0,0,0,0,0,0,0,240000
+Mostar,HNK,FBiH,86.0,2.0,0,0,0,0,0,0,0,350000
+Mostar,HNK,FBiH,93.0,2.0,0,0,0,0,0,0,0,375000
+Mostar,HNK,FBiH,62.0,2.0,0,0,0,0,0,0,0,167000
+Mostar,HNK,FBiH,53.0,2.0,0,0,0,0,0,0,0,299000
+Mostar,HNK,FBiH,50.0,3.0,0,0,0,0,0,0,0,325000
+Mostar,HNK,FBiH,83.0,3.0,0,0,0,0,0,0,0,350000
+Mostar,HNK,FBiH,40.0,1.0,0,0,0,0,0,0,0,199999
+Mostar,HNK,FBiH,109.0,3.0,0,0,0,0,0,0,0,450000
+Mostar,HNK,FBiH,45.0,1.0,0,0,0,0,0,0,0,200000
+Mostar,HNK,FBiH,60.0,2.0,0,0,0,1,0,0,0,255000
+Mostar,HNK,FBiH,109.89,3.0,0,0,0,0,0,0,0,585000
+Mostar,HNK,FBiH,56.1,3.0,1,0,0,0,0,0,0,308500
+Neum,HNK,FBiH,75.0,3.0,0,0,0,0,0,0,0,515000
+Neum,HNK,FBiH,60.0,3.0,0,0,0,0,0,0,0,340000
+Neum,HNK,FBiH,75.0,3.0,0,0,0,0,0,0,0,529000
+Neum,HNK,FBiH,69.0,3.0,0,0,0,0,0,0,0,535000
+Neum,HNK,FBiH,43.5,1.5,0,0,0,0,0,0,0,235000
+Neum,HNK,FBiH,82.0,3.0,0,0,0,0,0,0,0,330000
+Neum,HNK,FBiH,46.0,1.0,0,0,0,0,0,0,0,320000
+Ravno,HNK,FBiH,65.0,3.0,1,0,0,0,1,0,0,349700
+Stolac,HNK,FBiH,84.0,2.0,0,0,0,0,0,0,0,170000
+Čapljina,HNK,FBiH,85.0,4.0,0,0,0,0,0,0,0,355000
+Čitluk,HNK,FBiH,112.0,4.0,0,0,0,0,0,0,0,450000
+Bosansko Grahovo,K10,FBiH,43.0,1.0,0,0,0,0,0,0,0,30000
+Bosansko Grahovo,K10,FBiH,53.0,2.0,0,0,0,0,0,0,0,48000
+Hadžići,KS,FBiH,113.0,3.0,1,0,0,0,1,0,0,430000
+Hadžići,KS,FBiH,37.0,1.0,0,0,0,0,0,0,0,150000
+Hadžići,KS,FBiH,71.0,3.0,1,0,0,0,1,0,0,315000
+Hadžići,KS,FBiH,74.0,2.0,0,0,0,0,0,0,0,610000
+Hadžići,KS,FBiH,113.0,4.0,1,0,0,0,1,0,0,480000
+Hadžići,KS,FBiH,25.0,1.0,0,0,0,0,0,1,0,129500
+Hadžići,KS,FBiH,114.0,3.0,0,0,0,0,0,0,0,480000
+Ilidža,KS,FBiH,48.0,3.0,1,0,0,0,0,0,0,276900
+Ilidža,KS,FBiH,30.0,2.0,1,0,0,0,0,0,0,194900
+Ilidža,KS,FBiH,53.0,2.0,0,0,0,0,0,0,0,299000
+Ilidža,KS,FBiH,49.0,2.0,0,0,0,0,0,0,0,205000
+Ilidža,KS,FBiH,56.0,3.0,1,0,0,0,0,0,0,268560
+Ilidža,KS,FBiH,125.0,4.0,0,0,0,0,0,0,1,456500
+Ilidža,KS,FBiH,59.0,2.0,0,0,0,0,0,0,0,265000
+Ilidža,KS,FBiH,53.52,2.0,1,0,0,0,0,0,0,321120
+Ilidža,KS,FBiH,76.0,3.0,0,0,0,0,0,0,0,475000
+Ilidža,KS,FBiH,58.0,3.0,1,0,1,0,0,0,1,349000
+Ilidža,KS,FBiH,37.6,1.5,0,0,0,0,0,0,0,215000
+Ilidža,KS,FBiH,64.0,3.0,0,0,0,0,0,0,0,279000
+Ilidža,KS,FBiH,61.0,3.0,0,0,0,0,0,0,0,340000
+Ilidža,KS,FBiH,62.0,3.0,0,0,0,0,0,0,0,309999
+Ilidža,KS,FBiH,49.0,2.0,0,0,0,0,0,0,0,259000
+Ilidža,KS,FBiH,86.0,3.0,0,1,0,0,0,0,0,370000
+Ilidža,KS,FBiH,54.59,3.0,1,0,0,0,0,0,0,327540
+Ilidža,KS,FBiH,99.0,4.0,0,0,0,0,0,0,0,500000
+Ilidža,KS,FBiH,30.0,1.0,0,1,1,0,0,0,0,150000
+Ilidža,KS,FBiH,80.69,3.0,1,0,0,0,0,0,0,524485
+Ilidža,KS,FBiH,52.61,2.0,1,0,0,0,0,0,0,326182
+Ilidža,KS,FBiH,53.52,2.0,1,0,0,0,0,0,0,331824
+Ilidža,KS,FBiH,53.63,2.0,1,0,0,0,0,0,0,332506
+Ilidža,KS,FBiH,50.44,2.0,1,0,0,0,0,0,0,322816
+Ilidža,KS,FBiH,94.27,4.0,1,0,0,0,0,0,0,565620
+Ilidža,KS,FBiH,53.63,2.0,1,0,0,0,0,0,0,321780
+Ilidža,KS,FBiH,73.53,3.0,1,0,0,0,0,0,0,441180
+Ilidža,KS,FBiH,71.65,3.0,1,0,0,0,0,0,0,415570
+Ilidža,KS,FBiH,48.24,2.0,1,0,0,0,0,0,0,308736
+Ilidža,KS,FBiH,50.44,2.0,1,0,0,0,0,0,0,312728
+Ilidža,KS,FBiH,73.53,3.0,1,0,0,0,0,0,0,433827
+Ilidža,KS,FBiH,71.65,3.0,1,0,0,0,0,0,0,408405
+Ilijaš,KS,FBiH,72.63,2.0,1,0,0,0,0,0,0,290520
+Ilijaš,KS,FBiH,89.0,4.0,0,0,0,0,0,0,0,329000
+Sarajevo,KS,FBiH,82.0,4.0,0,0,0,1,0,0,0,680000
+Sarajevo,KS,FBiH,66.0,3.0,0,0,1,0,0,0,1,345000
+Sarajevo,KS,FBiH,120.0,4.0,0,0,0,1,0,0,0,600000
+Sarajevo,KS,FBiH,63.0,3.0,1,0,0,0,0,0,0,375240
+Sarajevo,KS,FBiH,56.0,2.0,1,0,0,0,0,0,0,330046
+Sarajevo,KS,FBiH,52.0,3.0,0,0,0,0,0,0,0,296000
+Sarajevo,KS,FBiH,75.0,3.0,0,0,0,0,0,0,0,409000
+Sarajevo,KS,FBiH,54.0,2.0,0,0,0,0,0,0,0,255000
+Sarajevo,KS,FBiH,79.0,3.0,0,1,0,1,0,0,0,480000
+Sarajevo,KS,FBiH,56.0,2.0,1,0,0,0,0,0,0,268428
+Sarajevo,KS,FBiH,73.0,3.0,0,0,0,0,0,0,0,317000
+Sarajevo,KS,FBiH,78.0,4.0,0,0,0,0,0,0,0,295000
+Sarajevo,KS,FBiH,58.75,2.0,1,0,0,0,0,0,0,354000
+Sarajevo,KS,FBiH,76.0,3.0,0,0,0,1,0,0,0,398000
+Sarajevo,KS,FBiH,81.0,2.0,0,0,1,1,0,0,0,550800
+Sarajevo,KS,FBiH,61.0,2.0,1,0,0,0,0,0,0,427000
+Sarajevo,KS,FBiH,44.0,2.0,0,0,0,0,0,0,0,300000
+Sarajevo,KS,FBiH,32.0,1.0,0,0,0,0,0,0,0,139000
+Sarajevo,KS,FBiH,71.0,3.0,1,0,0,0,0,0,0,515000
+Sarajevo,KS,FBiH,68.41,3.0,1,0,0,0,0,0,0,410460
+Sarajevo,KS,FBiH,49.0,3.0,0,1,1,0,0,0,0,296000
+Trnovo,KS,FBiH,46.88,2.0,1,0,0,0,1,1,0,320000
+Trnovo,KS,FBiH,63.0,2.0,0,0,0,0,0,1,0,288300
+Trnovo,KS,FBiH,68.0,2.0,0,0,0,0,0,1,0,370000
+Trnovo,KS,FBiH,76.9,3.0,1,0,0,0,0,1,0,399880
+Trnovo,KS,FBiH,79.59,3.0,1,0,0,0,0,1,0,413868
+Trnovo,KS,FBiH,87.85,3.0,0,0,0,0,1,1,0,595000
+Trnovo,KS,FBiH,44.78,2.0,0,0,0,0,0,1,0,305000
+Trnovo,KS,FBiH,52.73,2.0,0,0,0,0,0,1,0,312000
+Trnovo,KS,FBiH,42.0,2.0,0,0,1,0,0,1,0,309900
+Trnovo,KS,FBiH,25.0,1.0,0,0,0,0,1,1,0,235000
+Trnovo,KS,FBiH,44.0,2.0,1,0,1,0,0,1,0,267000
+Trnovo,KS,FBiH,62.27,3.0,0,0,0,0,1,1,0,400000
+Trnovo,KS,FBiH,74.08,3.0,0,0,0,0,0,1,0,444480
+Trnovo,KS,FBiH,59.0,3.0,0,0,0,0,1,1,0,380000
+Trnovo,KS,FBiH,76.0,3.0,0,0,0,0,1,1,0,570000
+Trnovo,KS,FBiH,45.6,2.0,0,0,0,0,1,1,0,300000
+Trnovo,KS,FBiH,47.0,2.0,0,0,0,0,0,1,0,272600
+Trnovo,KS,FBiH,71.0,3.0,0,0,0,0,1,1,0,450000
+Trnovo,KS,FBiH,49.0,2.0,1,0,0,0,0,1,0,273680
+Trnovo,KS,FBiH,111.0,3.0,1,0,0,0,0,1,0,612480
+Trnovo,KS,FBiH,73.0,2.0,1,0,0,0,0,1,0,343617
+Trnovo,KS,FBiH,44.0,2.0,0,0,1,0,0,1,0,239000
+Trnovo,KS,FBiH,60.0,3.0,0,0,0,0,0,1,1,379000
+Trnovo,KS,FBiH,73.0,3.0,0,0,0,0,1,1,0,522000
+Trnovo,KS,FBiH,41.0,2.0,0,0,0,0,0,1,0,228000
+Trnovo,KS,FBiH,82.0,3.0,0,0,0,0,0,0,0,410000
+Trnovo,KS,FBiH,48.0,2.0,0,0,1,0,1,1,0,365000
+Trnovo,KS,FBiH,47.0,2.0,0,0,1,0,0,1,0,260000
+Trnovo,KS,FBiH,44.0,2.0,1,0,1,0,0,1,0,319900
+Trnovo,KS,FBiH,64.0,3.0,0,0,0,0,0,1,0,300800
+Trnovo,KS,FBiH,78.0,4.0,0,0,0,0,0,1,0,399000
+Trnovo,KS,FBiH,46.66,3.0,0,0,0,0,0,1,0,249000
+Trnovo,KS,FBiH,81.71,3.0,0,0,0,0,0,1,0,408550
+Trnovo,KS,FBiH,55.0,2.0,0,0,0,0,0,1,1,273000
+Trnovo,KS,FBiH,77.0,3.0,0,0,0,0,0,1,0,399932
+Trnovo,KS,FBiH,42.56,2.0,0,0,0,0,0,1,0,255000
+Trnovo,KS,FBiH,37.0,2.0,0,0,0,0,0,1,0,240000
+Trnovo,KS,FBiH,78.0,4.0,0,0,0,0,0,1,0,399000
+Vogošća,KS,FBiH,66.08,3.0,0,0,0,0,0,0,0,305000
+Vogošća,KS,FBiH,54.0,3.0,0,0,0,0,0,0,0,251000
+Vogošća,KS,FBiH,33.5,2.0,0,0,0,0,0,0,0,160000
+Vogošća,KS,FBiH,21.0,1.0,1,0,0,0,0,0,0,102000
+Vogošća,KS,FBiH,30.6,2.0,0,0,0,0,0,0,0,141000
+Vogošća,KS,FBiH,60.0,3.0,1,0,0,0,0,0,0,180000
+Vogošća,KS,FBiH,65.0,3.0,0,0,0,0,1,0,0,325000
+Vogošća,KS,FBiH,67.0,3.0,0,0,0,0,0,0,0,250000
+Vogošća,KS,FBiH,25.0,1.0,1,0,0,0,0,0,0,117000
+Vogošća,KS,FBiH,79.26,3.0,0,0,0,0,0,0,0,317040
+Vogošća,KS,FBiH,99.0,3.0,0,0,0,0,0,0,0,320000
+Vogošća,KS,FBiH,59.0,2.0,0,0,0,0,0,0,0,235000
+Vogošća,KS,FBiH,65.0,3.0,0,0,0,0,0,0,0,229999
+Vogošća,KS,FBiH,72.0,3.0,0,0,0,0,0,0,0,280000
+Vogošća,KS,FBiH,49.0,2.0,0,0,0,1,0,0,0,220000
+Vogošća,KS,FBiH,112.68,4.0,1,0,0,0,0,0,0,412000
+Vogošća,KS,FBiH,122.1,4.0,1,0,0,0,0,0,0,440000
+Vogošća,KS,FBiH,90.15,3.0,1,0,0,0,0,0,0,325000
+Vogošća,KS,FBiH,69.4,2.0,1,0,0,0,0,0,0,270000
+Vogošća,KS,FBiH,97.0,3.0,0,0,0,0,1,0,0,298000
+Vogošća,KS,FBiH,58.0,2.0,1,0,0,0,0,0,0,230000
+Vogošća,KS,FBiH,68.0,3.0,0,0,0,0,1,0,0,315638
+Vogošća,KS,FBiH,92.0,3.0,0,0,0,0,1,0,1,457281
+Vogošća,KS,FBiH,59.58,3.0,0,0,1,0,0,0,0,223500
+Vogošća,KS,FBiH,40.35,2.0,0,0,1,0,0,0,0,209000
+Vogošća,KS,FBiH,120.0,4.0,0,0,0,0,0,0,0,440000
+Vogošća,KS,FBiH,90.0,3.0,1,0,0,0,0,0,0,325000
+Vogošća,KS,FBiH,57.0,2.0,0,0,0,0,1,0,0,268427
+Vogošća,KS,FBiH,65.0,3.0,0,0,0,0,0,0,0,240000
+Vogošća,KS,FBiH,87.0,4.0,0,0,0,0,0,0,0,287000
+Vogošća,KS,FBiH,84.0,3.0,1,0,0,0,0,0,0,343826
+Vogošća,KS,FBiH,43.5,2.0,0,0,0,0,0,0,0,187000
+Vogošća,KS,FBiH,22.5,2.0,0,0,0,0,0,0,0,108000
+Vogošća,KS,FBiH,56.7,2.0,0,0,0,0,1,0,0,267000
+Vogošća,KS,FBiH,43.0,2.0,0,0,0,0,0,0,0,210000
+Domaljevac Šamac,PK,FBiH,59.0,2.0,0,0,0,0,0,0,0,65000
+Banja Luka,Regija Banja Luka,RS,38.0,1.0,0,0,0,0,0,0,0,165000
+Banja Luka,Regija Banja Luka,RS,80.25,3.0,1,0,0,0,0,0,0,280875
+Banja Luka,Regija Banja Luka,RS,49.0,2.0,0,0,0,0,0,0,0,255000
+Banja Luka,Regija Banja Luka,RS,41.0,2.0,0,0,0,0,0,0,0,185985
+Banja Luka,Regija Banja Luka,RS,46.0,1.0,0,0,0,0,0,0,0,214000
+Banja Luka,Regija Banja Luka,RS,49.0,2.0,0,0,0,0,0,0,0,166000
+Banja Luka,Regija Banja Luka,RS,57.0,3.0,0,0,0,0,0,0,0,263948
+Banja Luka,Regija Banja Luka,RS,42.0,1.0,0,0,0,0,0,0,0,192372
+Banja Luka,Regija Banja Luka,RS,53.0,3.0,0,0,0,0,0,0,0,244352
+Banja Luka,Regija Banja Luka,RS,77.0,3.0,0,0,0,1,0,0,0,300000
+Banja Luka,Regija Banja Luka,RS,39.7,1.0,0,0,0,0,0,0,0,194530
+Banja Luka,Regija Banja Luka,RS,86.0,4.0,0,0,0,0,0,0,0,235000
+Banja Luka,Regija Banja Luka,RS,41.36,2.0,1,0,0,0,0,0,0,165440
+Banja Luka,Regija Banja Luka,RS,68.54,3.0,0,0,0,0,0,0,0,260452
+Banja Luka,Regija Banja Luka,RS,63.46,3.0,0,0,0,0,0,0,0,250667
+Banja Luka,Regija Banja Luka,RS,48.0,2.0,0,0,0,0,0,0,0,215000
+Banja Luka,Regija Banja Luka,RS,57.0,2.0,0,0,1,0,0,0,0,276500
+Banja Luka,Regija Banja Luka,RS,39.99,1.0,0,0,0,0,0,0,0,152000
+Banja Luka,Regija Banja Luka,RS,57.0,3.0,0,0,0,0,0,0,0,263948
+Banja Luka,Regija Banja Luka,RS,95.0,3.0,0,0,0,0,0,0,0,399000
+Banja Luka,Regija Banja Luka,RS,41.29,2.0,0,0,0,0,0,0,0,187155
+Banja Luka,Regija Banja Luka,RS,68.54,3.0,0,0,0,0,0,0,0,281000
+Banja Luka,Regija Banja Luka,RS,80.0,3.0,0,0,0,1,1,0,0,310000
+Banja Luka,Regija Banja Luka,RS,95.0,3.0,0,0,0,0,0,0,0,399000
+Banja Luka,Regija Banja Luka,RS,43.58,2.0,0,0,0,0,0,0,0,285391
+Gradiška,Regija Banja Luka,RS,104.0,3.0,0,0,0,0,0,0,0,399999
+Gradiška,Regija Banja Luka,RS,44.1,1.5,0,0,0,0,0,0,0,157000
+Gradiška,Regija Banja Luka,RS,37.9,1.5,1,0,0,1,0,0,0,151600
+Gradiška,Regija Banja Luka,RS,66.0,2.0,0,0,0,0,0,0,0,127000
+Gradiška,Regija Banja Luka,RS,44.0,1.0,0,0,0,0,0,0,0,130000
+Gradiška,Regija Banja Luka,RS,55.49,2.0,0,0,0,0,0,0,0,122000
+Gradiška,Regija Banja Luka,RS,61.0,2.0,0,0,1,0,0,0,0,150000
+Gradiška,Regija Banja Luka,RS,56.0,2.0,0,0,0,1,0,0,0,140000
+Gradiška,Regija Banja Luka,RS,61.0,3.0,0,0,0,1,0,0,0,205000
+Gradiška,Regija Banja Luka,RS,147.69,1.0,0,0,0,0,0,0,0,236304
+Gradiška,Regija Banja Luka,RS,40.0,1.5,0,0,0,0,0,0,0,32000
+Gradiška,Regija Banja Luka,RS,61.0,2.0,0,0,0,1,0,0,0,205000
+Gradiška,Regija Banja Luka,RS,43.89,1.5,0,0,0,0,0,0,0,105336
+Gradiška,Regija Banja Luka,RS,69.35,2.0,1,0,0,0,0,0,0,178920
+Gradiška,Regija Banja Luka,RS,72.8,1.5,0,0,0,0,0,0,0,140000
+Gradiška,Regija Banja Luka,RS,44.32,1.5,0,0,0,1,0,0,0,149000
+Gradiška,Regija Banja Luka,RS,74.0,2.0,0,0,0,1,0,0,0,162800
+Gradiška,Regija Banja Luka,RS,64.8,2.0,1,0,0,0,0,0,0,165240
+Gradiška,Regija Banja Luka,RS,45.8,1.5,1,0,0,0,0,0,0,123660
+Gradiška,Regija Banja Luka,RS,69.0,2.0,0,0,0,0,0,0,0,207000
+Gradiška,Regija Banja Luka,RS,88.0,3.0,0,0,0,0,0,0,0,176340
+Kotor Varoš,Regija Banja Luka,RS,60.36,3.0,0,0,0,0,0,0,0,162972
+Kotor Varoš,Regija Banja Luka,RS,55.16,3.0,0,0,0,0,0,0,0,148932
+Kotor Varoš,Regija Banja Luka,RS,42.85,2.0,0,0,0,0,0,0,0,115695
+Kotor Varoš,Regija Banja Luka,RS,39.0,1.0,0,0,0,0,0,0,0,82000
+Laktaši,Regija Banja Luka,RS,29.06,2.0,0,0,0,1,0,0,0,209474
+Laktaši,Regija Banja Luka,RS,61.0,3.0,0,0,0,1,0,0,0,130000
+Laktaši,Regija Banja Luka,RS,93.0,3.0,0,0,0,0,0,0,0,200000
+Laktaši,Regija Banja Luka,RS,71.0,3.0,0,0,0,0,0,0,0,160000
+Laktaši,Regija Banja Luka,RS,49.0,1.0,0,0,0,0,1,0,0,200000
+Laktaši,Regija Banja Luka,RS,42.0,1.0,0,0,0,0,0,0,0,42000
+Mrkonjić Grad,Regija Banja Luka,RS,46.0,1.0,1,0,0,0,0,0,0,130284
+Prnjavor,Regija Banja Luka,RS,70.0,2.0,1,0,0,0,0,0,0,150000
+Prnjavor,Regija Banja Luka,RS,73.0,3.0,0,0,0,0,0,0,0,209000
+Prnjavor,Regija Banja Luka,RS,45.0,2.0,1,0,0,0,0,0,0,135000
+Prnjavor,Regija Banja Luka,RS,66.0,2.0,0,0,0,0,0,0,0,140000
+Srbac,Regija Banja Luka,RS,49.0,1.0,0,0,0,0,0,0,0,118000
+Čelinac,Regija Banja Luka,RS,37.0,1.5,0,0,0,0,0,0,0,105000
+Bijeljina,Regija Bijeljina,RS,63.54,2.0,0,0,0,0,0,0,0,203328
+Bijeljina,Regija Bijeljina,RS,50.85,1.0,0,0,0,0,0,0,0,162720
+Bijeljina,Regija Bijeljina,RS,38.95,1.5,1,0,0,0,0,0,0,114900
+Bijeljina,Regija Bijeljina,RS,42.06,1.5,0,0,0,0,0,0,0,98000
+Bijeljina,Regija Bijeljina,RS,37.0,1.0,0,0,0,0,0,0,0,110000
+Bijeljina,Regija Bijeljina,RS,43.41,2.0,0,0,0,0,0,0,0,139000
+Bijeljina,Regija Bijeljina,RS,58.0,2.0,0,0,0,0,0,0,0,98000
+Bijeljina,Regija Bijeljina,RS,31.0,1.0,0,0,0,0,0,0,0,125000
+Bijeljina,Regija Bijeljina,RS,24.0,1.0,0,0,0,0,0,0,0,64800
+Bijeljina,Regija Bijeljina,RS,75.0,3.0,0,0,0,0,0,0,0,165000
+Bijeljina,Regija Bijeljina,RS,38.91,1.0,0,0,0,0,0,0,0,112850
+Bijeljina,Regija Bijeljina,RS,53.0,3.0,0,0,0,0,0,0,0,120000
+Bijeljina,Regija Bijeljina,RS,69.0,3.0,0,0,0,0,0,0,0,189750
+Bijeljina,Regija Bijeljina,RS,64.19,2.0,0,0,0,0,0,0,0,189400
+Bijeljina,Regija Bijeljina,RS,42.0,2.0,0,0,0,0,0,0,0,147000
+Bijeljina,Regija Bijeljina,RS,87.0,4.0,0,0,0,0,0,0,0,213150
+Bijeljina,Regija Bijeljina,RS,35.5,1.0,0,0,0,0,0,0,0,102950
+Bijeljina,Regija Bijeljina,RS,46.05,1.0,0,0,0,0,0,0,0,133550
+Bijeljina,Regija Bijeljina,RS,39.56,2.0,0,0,0,0,0,0,0,102856
+Bijeljina,Regija Bijeljina,RS,76.05,3.0,0,0,0,0,0,0,0,212950
+Bijeljina,Regija Bijeljina,RS,42.06,1.0,0,0,0,0,0,0,0,124100
+Bijeljina,Regija Bijeljina,RS,64.52,2.0,0,0,0,0,0,0,0,183900
+Bijeljina,Regija Bijeljina,RS,75.0,3.0,1,0,0,0,0,0,0,232500
+Bijeljina,Regija Bijeljina,RS,42.0,2.0,0,0,0,0,0,0,0,105000
+Bijeljina,Regija Bijeljina,RS,54.0,2.0,0,0,0,1,0,0,0,130000
+Bijeljina,Regija Bijeljina,RS,58.0,2.0,0,0,0,1,0,0,0,115000
+Srebrenica,Regija Bijeljina,RS,100.0,3.0,0,0,0,0,0,0,0,90000
+Srebrenica,Regija Bijeljina,RS,64.0,2.0,0,0,0,0,0,0,0,77000
+Srebrenica,Regija Bijeljina,RS,70.0,3.0,0,1,0,0,0,0,0,45000
+Zvornik,Regija Bijeljina,RS,75.0,3.0,0,0,0,1,0,0,0,180000
+Zvornik,Regija Bijeljina,RS,55.0,2.0,0,0,0,0,0,0,0,121000
+Zvornik,Regija Bijeljina,RS,26.0,2.0,0,0,1,0,0,1,0,156000
+Zvornik,Regija Bijeljina,RS,33.0,2.0,0,0,1,0,0,1,0,196000
+Zvornik,Regija Bijeljina,RS,46.0,1.0,1,0,0,0,0,0,0,119626
+Zvornik,Regija Bijeljina,RS,69.0,2.0,1,0,0,0,0,0,0,178958
+Zvornik,Regija Bijeljina,RS,51.0,1.0,1,0,0,0,0,0,0,116265
+Derventa,Regija Doboj,RS,69.88,3.0,1,0,0,0,0,0,1,230000
+Derventa,Regija Doboj,RS,76.0,3.0,0,0,0,1,0,0,0,217500
+Derventa,Regija Doboj,RS,72.3,2.0,1,0,0,0,1,0,0,210000
+Doboj,Regija Doboj,RS,60.05,2.0,1,0,0,0,0,0,0,185000
+Doboj,Regija Doboj,RS,48.21,1.0,1,0,0,0,0,0,0,150000
+Doboj,Regija Doboj,RS,42.85,1.0,1,0,0,0,0,0,0,138000
+Doboj,Regija Doboj,RS,64.56,2.0,1,0,0,0,0,0,0,200000
+Doboj,Regija Doboj,RS,43.0,2.0,1,0,0,0,0,0,0,137000
+Doboj,Regija Doboj,RS,33.2,2.0,0,0,0,0,0,0,0,85000
+Doboj,Regija Doboj,RS,52.14,2.0,0,0,0,0,0,0,0,161634
+Doboj,Regija Doboj,RS,38.59,1.0,0,0,0,0,0,0,0,123488
+Doboj,Regija Doboj,RS,71.0,2.0,0,0,0,0,0,0,0,234300
+Doboj,Regija Doboj,RS,25.0,1.5,0,0,0,0,0,0,0,60000
+Doboj,Regija Doboj,RS,37.83,1.0,0,0,0,0,0,0,0,121560
+Modriča,Regija Doboj,RS,38.0,1.5,0,0,0,0,1,0,0,105000
+Modriča,Regija Doboj,RS,45.0,1.0,0,0,0,0,1,0,0,115000
+Modriča,Regija Doboj,RS,53.0,2.0,0,0,0,0,0,0,0,120000
+Teslić,Regija Doboj,RS,58.0,3.0,0,0,0,0,0,0,0,136500
+Teslić,Regija Doboj,RS,78.0,3.0,0,0,0,0,0,0,0,107000
+Han Pijesak,Regija Istočno Sarajevo,RS,38.0,1.0,0,0,0,0,0,0,0,50500
+Istočna Ilidža,Regija Istočno Sarajevo,RS,107.98,4.0,1,0,0,0,0,0,1,452436
+Istočna Ilidža,Regija Istočno Sarajevo,RS,64.53,3.0,1,0,0,0,0,0,1,251609
+Istočna Ilidža,Regija Istočno Sarajevo,RS,39.0,2.0,0,0,0,0,0,0,0,169000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,37.0,1.0,0,0,0,0,0,0,0,116000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,74.0,3.0,0,0,0,0,0,0,0,320000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,59.0,2.0,0,0,0,0,0,0,0,195000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,105.29,4.0,1,0,0,0,0,0,1,451694
+Istočna Ilidža,Regija Istočno Sarajevo,RS,58.98,3.0,1,0,0,0,0,0,1,246289
+Istočna Ilidža,Regija Istočno Sarajevo,RS,64.39,3.0,1,0,0,0,0,0,1,263634
+Istočna Ilidža,Regija Istočno Sarajevo,RS,64.39,3.0,1,0,0,0,0,0,1,259900
+Istočna Ilidža,Regija Istočno Sarajevo,RS,58.98,3.0,1,0,0,0,0,0,1,241064
+Istočna Ilidža,Regija Istočno Sarajevo,RS,59.1,3.0,1,0,0,0,0,0,1,239900
+Istočna Ilidža,Regija Istočno Sarajevo,RS,59.1,3.0,1,0,0,0,0,0,1,238749
+Istočna Ilidža,Regija Istočno Sarajevo,RS,64.53,3.0,1,0,0,0,0,0,1,255393
+Istočna Ilidža,Regija Istočno Sarajevo,RS,31.16,1.5,1,0,0,0,0,0,0,137104
+Istočna Ilidža,Regija Istočno Sarajevo,RS,43.0,1.0,0,0,0,0,0,0,0,184900
+Istočna Ilidža,Regija Istočno Sarajevo,RS,59.1,3.0,1,0,0,0,0,0,1,235297
+Istočna Ilidža,Regija Istočno Sarajevo,RS,64.53,3.0,1,0,0,0,0,0,1,249087
+Istočna Ilidža,Regija Istočno Sarajevo,RS,64.53,3.0,1,0,0,0,0,0,1,257915
+Istočna Ilidža,Regija Istočno Sarajevo,RS,64.53,3.0,1,0,0,0,0,0,1,245303
+Istočna Ilidža,Regija Istočno Sarajevo,RS,41.0,1.0,0,0,0,0,0,0,0,122000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,76.0,3.0,0,0,0,0,0,0,0,210000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,85.0,4.0,0,0,0,0,0,0,0,249000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,59.0,2.0,0,0,0,0,0,0,0,195000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,68.0,3.0,0,0,0,0,0,0,0,95000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,44.0,2.0,0,0,0,0,0,0,0,204000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,80.0,3.0,0,0,0,0,0,0,0,238000
+Istočna Ilidža,Regija Istočno Sarajevo,RS,93.0,4.0,0,0,0,0,0,0,0,455000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,92.0,4.0,1,0,0,0,0,0,0,760000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,52.4,3.0,1,0,0,0,0,1,0,183400
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,49.66,2.0,1,0,0,0,0,1,0,173810
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,40.56,2.0,1,0,0,0,0,1,0,141960
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,41.28,2.0,1,0,0,0,0,1,0,144480
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,51.73,2.0,1,0,0,0,0,1,0,181055
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,92.0,4.0,0,0,0,0,1,1,0,679000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,50.0,2.0,0,0,0,0,0,1,0,195000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,47.0,2.0,0,0,0,0,0,1,0,220000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,40.0,2.0,0,0,0,0,0,1,0,185000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,127.0,4.0,0,0,0,0,0,0,0,990000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,37.0,2.0,0,0,0,0,0,1,0,140600
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,40.55,2.0,1,0,0,0,0,1,0,141925
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,39.0,1.0,1,0,0,0,0,1,0,133000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,50.49,2.0,1,0,0,0,0,1,0,176715
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,37.0,2.0,1,0,0,0,0,1,0,140600
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,51.0,3.0,0,0,1,0,0,1,0,249000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,40.0,2.0,0,0,0,0,0,1,0,142000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,92.0,4.0,1,0,0,0,1,1,0,795000
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,51.95,2.0,0,0,0,0,0,1,0,188500
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,41.76,2.0,1,0,0,0,0,1,0,162864
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,37.0,2.0,1,0,0,0,0,1,0,139600
+Istočni Stari Grad,Regija Istočno Sarajevo,RS,65.0,2.0,0,0,0,0,0,1,0,549000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,48.66,1.0,0,0,0,0,0,0,0,205000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,51.0,3.0,0,0,0,0,0,0,0,173615
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,60.82,2.0,0,0,0,0,0,0,0,245000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,84.82,2.0,0,0,0,0,0,0,0,342000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,51.13,2.0,1,0,0,0,0,0,1,211310
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,41.36,2.0,1,0,0,0,0,0,0,169576
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,63.0,3.0,1,0,0,0,0,0,0,244000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,65.4,3.0,0,0,0,0,0,0,0,275000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,72.0,3.0,1,0,0,0,0,0,0,266400
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,91.0,3.0,0,0,1,0,0,0,1,388000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,33.0,2.0,0,0,1,0,0,0,0,189000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,46.0,2.0,0,0,1,0,0,0,0,173000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,81.9,4.0,0,0,0,0,0,0,0,286650
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,57.0,3.0,0,0,0,0,0,0,0,239000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,119.0,4.0,0,0,0,0,0,0,0,357000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,44.0,2.0,0,0,0,0,0,0,0,219000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,55.0,2.0,0,0,0,0,0,0,0,155000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,49.05,2.0,1,0,0,0,0,0,1,204504
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,59.0,2.0,0,0,0,0,0,0,0,195000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,120.47,4.0,0,0,0,0,0,0,0,602350
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,48.93,2.0,1,0,0,0,0,0,1,211642
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,64.0,3.0,0,0,0,0,0,0,0,262441
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,62.2,2.0,1,0,0,0,0,0,1,239900
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,49.0,3.0,1,0,0,0,0,0,0,311500
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,63.48,3.0,1,0,0,0,0,0,0,253000
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,54.42,3.0,1,0,0,0,0,0,0,217680
+Istočno Sarajevo,Regija Istočno Sarajevo,RS,33.1,2.0,1,0,0,0,0,0,0,136000
+Pale,Regija Istočno Sarajevo,RS,48.0,2.0,0,0,0,0,0,1,0,279900
+Pale,Regija Istočno Sarajevo,RS,52.0,2.0,1,0,0,0,1,1,0,375000
+Pale,Regija Istočno Sarajevo,RS,37.0,2.0,1,0,0,0,0,0,0,103404
+Pale,Regija Istočno Sarajevo,RS,27.0,1.0,0,0,0,0,0,1,0,169000
+Pale,Regija Istočno Sarajevo,RS,38.44,2.0,1,0,0,0,0,0,0,99950
+Pale,Regija Istočno Sarajevo,RS,38.0,2.0,0,0,0,0,0,1,0,205000
+Pale,Regija Istočno Sarajevo,RS,30.0,2.0,0,0,1,0,0,1,0,168000
+Pale,Regija Istočno Sarajevo,RS,37.0,2.0,0,0,0,0,0,1,0,255000
+Pale,Regija Istočno Sarajevo,RS,34.0,2.0,1,0,0,0,0,1,0,179140
+Pale,Regija Istočno Sarajevo,RS,30.0,2.0,1,0,0,0,0,1,0,159937
+Pale,Regija Istočno Sarajevo,RS,72.82,3.0,0,0,0,0,0,0,0,70000
+Pale,Regija Istočno Sarajevo,RS,48.0,2.0,0,0,1,1,0,0,0,80000
+Pale,Regija Istočno Sarajevo,RS,54.78,1.0,0,0,0,0,0,0,0,160000
+Pale,Regija Istočno Sarajevo,RS,72.0,3.0,0,0,0,0,0,0,0,145000
+Pale,Regija Istočno Sarajevo,RS,47.0,2.0,0,0,0,0,0,0,0,122000
+Pale,Regija Istočno Sarajevo,RS,58.0,2.0,0,0,0,0,0,0,0,179000
+Pale,Regija Istočno Sarajevo,RS,43.0,2.0,0,0,0,0,0,1,0,215000
+Pale,Regija Istočno Sarajevo,RS,50.0,3.0,0,0,0,0,0,0,0,72000
+Pale,Regija Istočno Sarajevo,RS,64.0,2.0,0,0,0,0,0,0,0,80000
+Pale,Regija Istočno Sarajevo,RS,80.0,4.0,0,0,0,0,0,0,0,125000
+Pale,Regija Istočno Sarajevo,RS,48.49,2.0,0,0,0,0,0,0,0,138000
+Pale,Regija Istočno Sarajevo,RS,38.59,2.0,0,0,0,1,0,0,0,110000
+Pale,Regija Istočno Sarajevo,RS,54.0,2.0,0,0,0,0,0,1,0,275000
+Pale,Regija Istočno Sarajevo,RS,45.46,2.0,0,0,0,0,1,1,1,220000
+Pale,Regija Istočno Sarajevo,RS,66.0,3.0,0,0,0,0,0,0,0,90000
+Pale,Regija Istočno Sarajevo,RS,58.0,2.0,0,0,0,0,0,0,0,109000
+Pale,Regija Istočno Sarajevo,RS,63.45,2.0,0,0,0,0,0,0,0,130000
+Pale,Regija Istočno Sarajevo,RS,70.0,4.0,0,0,0,0,0,1,0,380000
+Pale,Regija Istočno Sarajevo,RS,52.0,3.0,0,0,0,0,0,1,0,415000
+Pale,Regija Istočno Sarajevo,RS,45.0,2.0,0,0,0,0,0,1,0,185000
+Pale,Regija Istočno Sarajevo,RS,32.0,2.0,1,0,0,0,0,1,0,215000
+Pale,Regija Istočno Sarajevo,RS,43.0,1.0,0,0,0,0,0,0,0,130000
+Pale,Regija Istočno Sarajevo,RS,32.0,1.0,0,0,0,0,0,0,0,170000
+Pale,Regija Istočno Sarajevo,RS,33.0,2.0,1,0,0,0,0,1,0,215000
+Rogatica,Regija Istočno Sarajevo,RS,50.0,2.0,0,0,0,0,0,0,0,105000
+Sokolac,Regija Istočno Sarajevo,RS,64.0,2.0,0,0,1,0,0,0,0,124000
+Sokolac,Regija Istočno Sarajevo,RS,64.0,2.0,0,0,0,0,0,0,0,120000
+Sokolac,Regija Istočno Sarajevo,RS,58.0,2.0,0,0,0,0,0,0,0,105000
+Višegrad,Regija Istočno Sarajevo,RS,68.35,3.0,0,0,0,0,0,0,0,136000
+Višegrad,Regija Istočno Sarajevo,RS,46.0,1.0,0,0,1,0,0,0,0,95000
+Kozarska Dubica,Regija Prijedor,RS,60.0,2.0,0,0,0,0,0,0,0,105000
+Kozarska Dubica,Regija Prijedor,RS,60.0,2.0,0,0,0,0,0,0,0,95000
+Kozarska Dubica,Regija Prijedor,RS,60.0,2.0,0,0,0,0,0,0,0,95000
+Kozarska Dubica,Regija Prijedor,RS,60.0,2.0,0,1,0,0,0,0,0,95000
+Novi Grad,Regija Prijedor,RS,44.0,2.0,0,0,0,0,0,0,0,121000
+Novi Grad,Regija Prijedor,RS,48.0,2.0,0,0,0,0,0,0,0,128000
+Prijedor,Regija Prijedor,RS,70.0,2.0,0,0,0,0,0,0,0,175000
+Prijedor,Regija Prijedor,RS,52.0,2.0,0,0,0,1,1,0,0,185000
+Prijedor,Regija Prijedor,RS,29.0,3.0,0,0,0,0,0,0,0,90000
+Prijedor,Regija Prijedor,RS,42.0,2.0,0,0,0,0,0,0,0,136960
+Prijedor,Regija Prijedor,RS,37.0,1.5,0,0,0,0,0,0,0,110000
+Prijedor,Regija Prijedor,RS,52.0,2.0,0,0,0,0,0,0,0,163000
+Prijedor,Regija Prijedor,RS,50.0,1.0,0,0,0,0,0,0,0,70000
+Prijedor,Regija Prijedor,RS,43.4,1.0,0,0,0,0,0,0,0,138800
+Prijedor,Regija Prijedor,RS,50.0,1.0,0,0,0,0,0,0,0,95000
+Prijedor,Regija Prijedor,RS,60.0,2.0,0,0,0,0,0,0,0,156000
+Prijedor,Regija Prijedor,RS,37.5,2.0,0,0,0,0,0,0,0,120000
+Bileća,Regija Trebinje,RS,52.0,1.0,0,0,0,1,0,0,0,120000
+Foča,Regija Trebinje,RS,56.0,2.0,0,0,0,0,0,0,0,149000
+Foča,Regija Trebinje,RS,55.0,2.0,0,0,0,0,0,0,0,35500
+Trebinje,Regija Trebinje,RS,73.28,2.0,0,0,0,0,0,0,0,306000
+Trebinje,Regija Trebinje,RS,85.0,3.0,1,0,0,0,0,0,0,339000
+Trebinje,Regija Trebinje,RS,55.0,1.0,0,0,0,0,0,0,0,218800
+Trebinje,Regija Trebinje,RS,72.0,2.0,0,0,0,0,0,0,0,295000
+Trebinje,Regija Trebinje,RS,53.0,2.0,0,0,0,0,0,0,0,182800
+Trebinje,Regija Trebinje,RS,54.33,1.0,0,0,1,0,0,0,0,275000
+Trebinje,Regija Trebinje,RS,60.0,2.0,0,0,0,0,0,0,0,210000
+Trebinje,Regija Trebinje,RS,69.0,2.0,0,0,0,0,0,0,0,351900
+Trebinje,Regija Trebinje,RS,35.0,1.0,0,0,0,0,0,0,0,207500
+Trebinje,Regija Trebinje,RS,68.0,2.0,0,0,0,0,0,0,0,178000
+Trebinje,Regija Trebinje,RS,135.0,2.0,0,0,0,0,0,0,1,600000
+Trebinje,Regija Trebinje,RS,117.0,3.0,0,0,0,0,0,0,0,350000
+Trebinje,Regija Trebinje,RS,53.0,2.0,0,0,0,0,0,0,0,50000
+Trebinje,Regija Trebinje,RS,103.0,3.0,0,0,0,0,0,0,0,200000
+Bugojno,SBK,FBiH,70.0,2.0,1,0,0,0,0,0,0,210000
+Donji Vakuf,SBK,FBiH,53.5,2.0,0,0,0,0,0,0,0,127000
+Donji Vakuf,SBK,FBiH,68.0,3.0,0,0,0,0,0,0,0,170000
+Fojnica,SBK,FBiH,38.0,2.0,0,0,0,0,1,0,0,115000
+Jajce,SBK,FBiH,56.0,2.0,0,0,0,0,0,0,0,160000
+Jajce,SBK,FBiH,110.0,3.0,0,0,0,0,0,0,0,150000
+Kiseljak,SBK,FBiH,64.5,2.0,0,0,0,0,0,0,0,230000
+Kiseljak,SBK,FBiH,109.0,4.0,0,0,0,0,0,0,0,320000
+Kiseljak,SBK,FBiH,51.0,3.0,0,0,0,0,0,0,0,115000
+Novi Travnik,SBK,FBiH,43.0,2.0,0,0,0,0,0,0,0,108000
+Novi Travnik,SBK,FBiH,60.0,2.0,0,0,0,0,0,0,0,135000
+Novi Travnik,SBK,FBiH,51.57,3.0,0,0,0,0,0,0,0,154710
+Novi Travnik,SBK,FBiH,45.0,1.0,0,0,0,0,0,0,0,135000
+Novi Travnik,SBK,FBiH,47.0,2.0,0,0,0,0,0,0,0,115000
+Novi Travnik,SBK,FBiH,30.0,1.0,0,0,0,0,0,0,0,85000
+Novi Travnik,SBK,FBiH,70.0,3.0,0,0,0,0,0,0,0,180000
+Travnik,SBK,FBiH,52.0,2.0,0,0,0,0,0,1,0,205000
+Travnik,SBK,FBiH,35.0,1.5,0,0,0,0,0,0,0,110000
+Travnik,SBK,FBiH,49.5,2.0,0,0,0,0,0,1,0,210000
+Travnik,SBK,FBiH,58.0,2.0,0,0,0,1,0,0,0,250000
+Travnik,SBK,FBiH,57.0,2.0,0,0,0,0,0,0,0,150000
+Travnik,SBK,FBiH,133.0,4.0,0,0,0,0,0,0,0,290000
+Travnik,SBK,FBiH,86.39,3.0,0,0,0,0,0,1,0,225000
+Travnik,SBK,FBiH,50.0,2.0,0,0,0,0,0,1,0,100000
+Travnik,SBK,FBiH,110.0,3.0,0,0,0,0,0,0,0,235000
+Travnik,SBK,FBiH,39.0,1.0,0,0,0,0,0,0,0,138000
+Travnik,SBK,FBiH,65.0,2.0,0,0,0,0,0,0,0,220000
+Travnik,SBK,FBiH,60.7,2.0,0,0,0,0,0,0,0,285000
+Travnik,SBK,FBiH,99.0,3.0,0,0,0,0,0,0,0,220000
+Vitez,SBK,FBiH,44.9,1.0,0,0,0,0,0,0,0,115000
+Vitez,SBK,FBiH,50.0,1.0,1,0,1,0,0,0,0,199000
+Vitez,SBK,FBiH,49.0,1.0,0,0,0,1,0,0,0,115000
+Banovići,TK,FBiH,71.0,2.0,0,0,0,0,0,0,0,229000
+Banovići,TK,FBiH,84.0,3.0,0,0,0,1,0,0,0,235000
+Banovići,TK,FBiH,62.0,2.0,0,0,0,0,0,0,0,215000
+Gradačac,TK,FBiH,52.0,3.0,0,1,1,0,0,0,0,155000
+Gradačac,TK,FBiH,60.0,3.0,0,0,0,0,0,0,0,169000
+Gračanica,TK,FBiH,48.0,2.0,1,0,0,0,0,0,0,145000
+Kladanj,TK,FBiH,70.0,2.0,0,0,0,1,1,0,0,135000
+Kladanj,TK,FBiH,80.0,3.0,0,0,0,0,0,0,0,90000
+Lukavac,TK,FBiH,62.76,3.0,0,0,0,0,0,0,0,203970
+Lukavac,TK,FBiH,74.0,3.0,0,0,0,0,0,0,0,250000
+Lukavac,TK,FBiH,71.0,3.0,0,0,0,0,0,0,0,400000
+Lukavac,TK,FBiH,98.0,3.0,0,0,0,0,0,0,0,195000
+Lukavac,TK,FBiH,114.0,4.0,0,0,0,1,0,0,0,250000
+Lukavac,TK,FBiH,82.0,3.0,0,0,0,0,0,0,0,200000
+Lukavac,TK,FBiH,52.26,2.0,0,0,0,0,0,0,0,167232
+Lukavac,TK,FBiH,53.0,3.0,0,0,0,0,0,0,0,200000
+Lukavac,TK,FBiH,53.0,2.0,0,0,0,0,0,0,0,163000
+Srebrenik,TK,FBiH,41.0,2.0,0,0,0,0,0,0,0,145000
+Srebrenik,TK,FBiH,75.77,3.0,1,0,0,0,1,0,0,334000
+Srebrenik,TK,FBiH,54.0,3.0,0,0,0,0,0,0,0,220000
+Srebrenik,TK,FBiH,62.0,3.0,0,0,0,0,0,0,0,249000
+Srebrenik,TK,FBiH,76.0,2.0,0,0,0,0,0,0,0,270000
+Tuzla,TK,FBiH,86.0,3.0,0,0,0,0,0,0,0,280000
+Tuzla,TK,FBiH,86.0,3.0,0,0,0,0,0,0,0,229900
+Tuzla,TK,FBiH,54.29,2.0,0,0,1,0,0,0,0,364000
+Tuzla,TK,FBiH,140.0,2.0,1,0,0,0,0,0,1,320000
+Tuzla,TK,FBiH,64.0,2.0,0,0,0,0,0,0,0,250000
+Tuzla,TK,FBiH,70.0,3.0,0,0,0,0,0,0,0,299000
+Tuzla,TK,FBiH,54.0,2.0,0,0,0,0,0,0,0,189000
+Tuzla,TK,FBiH,56.0,2.0,0,0,0,0,0,0,0,239000
+Tuzla,TK,FBiH,76.0,4.0,0,0,0,0,0,0,0,365500
+Tuzla,TK,FBiH,59.0,2.0,0,0,0,0,0,0,0,206500
+Tuzla,TK,FBiH,79.0,3.0,1,0,0,0,0,0,0,366181
+Tuzla,TK,FBiH,99.2,3.0,0,0,0,0,0,0,0,396700
+Tuzla,TK,FBiH,66.81,3.0,0,0,0,0,0,0,0,316011
+Tuzla,TK,FBiH,43.55,2.0,0,0,0,0,0,0,0,197145
+Tuzla,TK,FBiH,34.0,1.5,0,0,0,0,0,0,0,170950
+Tuzla,TK,FBiH,69.0,3.0,0,0,0,0,0,0,0,345000
+Tuzla,TK,FBiH,80.0,3.0,1,0,0,0,0,0,0,274074
+Tuzla,TK,FBiH,57.0,2.0,0,0,0,0,0,0,0,165000
+Tuzla,TK,FBiH,53.0,2.0,0,0,0,1,0,0,0,210000
+Tuzla,TK,FBiH,56.0,2.0,0,0,0,1,0,0,0,255000
+Tuzla,TK,FBiH,86.0,3.0,0,0,0,0,0,0,0,230000
+Tuzla,TK,FBiH,88.0,3.0,0,0,0,0,0,0,0,295000
+Tuzla,TK,FBiH,44.0,1.5,0,1,0,0,0,0,0,132000
+Tuzla,TK,FBiH,97.0,3.0,0,0,0,1,0,0,0,300000
+Tuzla,TK,FBiH,80.65,4.0,0,0,0,0,0,0,0,362925
+Tuzla,TK,FBiH,50.0,2.0,0,0,0,0,0,0,0,189000
+Tuzla,TK,FBiH,69.5,3.0,0,0,0,0,0,0,0,345000
+Tuzla,TK,FBiH,63.0,2.0,0,0,0,0,0,0,0,250000
+Tuzla,TK,FBiH,101.0,3.0,0,0,0,0,0,0,0,363600
+Živinice,TK,FBiH,48.82,2.0,0,0,0,1,0,0,0,170870
+Živinice,TK,FBiH,59.0,2.0,0,0,0,0,0,0,0,220000
+Živinice,TK,FBiH,62.0,3.0,0,0,0,1,0,0,0,105000
+Bihać,USK,FBiH,61.0,3.0,0,0,0,0,0,0,0,140000
+Bihać,USK,FBiH,35.0,1.0,0,0,0,1,0,0,0,130000
+Bihać,USK,FBiH,55.0,2.0,0,0,0,1,0,0,0,210000
+Bihać,USK,FBiH,38.0,1.5,0,0,0,0,0,0,0,107000
+Bihać,USK,FBiH,71.0,3.0,0,0,0,0,0,0,0,225000
+Bihać,USK,FBiH,100.0,4.0,0,0,0,0,0,0,0,170000
+Bihać,USK,FBiH,62.14,3.0,0,0,0,0,0,0,0,217000
+Bihać,USK,FBiH,30.0,1.5,0,0,0,0,0,0,0,60000
+Bihać,USK,FBiH,45.0,2.0,1,0,0,0,0,0,0,130000
+Bihać,USK,FBiH,65.0,2.0,0,0,0,0,0,0,0,195000
+Bihać,USK,FBiH,45.0,1.0,0,0,0,0,0,0,0,45000
+Bosanska Krupa,USK,FBiH,52.0,1.5,0,0,0,0,0,0,0,90000
+Cazin,USK,FBiH,43.0,1.5,1,0,0,1,0,0,1,200000
+Cazin,USK,FBiH,54.0,2.0,0,0,1,0,0,0,1,215000
+Cazin,USK,FBiH,60.0,2.0,0,0,1,0,0,0,1,239000
+Cazin,USK,FBiH,66.0,3.0,0,0,0,0,0,0,0,198000
+Cazin,USK,FBiH,70.28,3.0,0,0,0,1,0,0,0,280000
+Cazin,USK,FBiH,96.65,3.0,0,0,0,0,0,0,0,170000
+Ključ,USK,FBiH,77.0,2.0,0,0,0,0,0,0,0,245000
+Sanski Most,USK,FBiH,64.0,2.0,0,0,0,0,0,0,0,150000
+Velika Kladuša,USK,FBiH,67.0,2.0,0,0,0,1,0,0,0,190000
+Velika Kladuša,USK,FBiH,62.0,2.0,0,0,0,1,0,0,0,150000
+Kakanj,ZDK,FBiH,103.0,3.0,0,0,0,0,0,0,1,824000
+Kakanj,ZDK,FBiH,101.0,4.0,0,0,0,0,0,0,0,300000
+Olovo,ZDK,FBiH,65.0,2.0,0,0,0,0,0,0,0,190000
+Tešanj,ZDK,FBiH,139.0,4.0,1,0,0,0,0,0,0,280000
+Tešanj,ZDK,FBiH,60.0,2.0,0,0,1,0,0,0,0,150000
+Tešanj,ZDK,FBiH,51.0,2.0,0,0,0,0,0,0,0,155000
+Tešanj,ZDK,FBiH,72.0,3.0,0,0,0,0,0,0,0,220000
+Vareš,ZDK,FBiH,62.0,2.0,0,0,0,0,0,0,0,38000
+Vareš,ZDK,FBiH,64.0,3.0,0,0,0,0,0,0,0,72000
+Visoko,ZDK,FBiH,112.0,3.0,1,0,0,1,0,0,1,495000
+Visoko,ZDK,FBiH,72.0,3.0,0,0,0,0,0,0,0,210000
+Visoko,ZDK,FBiH,36.0,1.0,0,0,0,0,0,0,0,155000
+Visoko,ZDK,FBiH,90.0,2.0,0,0,0,1,0,0,0,700000
+Visoko,ZDK,FBiH,58.0,2.0,0,0,0,0,0,0,0,205000
+Zenica,ZDK,FBiH,48.0,2.0,0,0,0,0,0,0,0,185000
+Zenica,ZDK,FBiH,51.35,2.0,0,0,0,1,0,0,0,190000
+Zenica,ZDK,FBiH,77.25,3.0,0,0,0,0,0,0,0,245000
+Zenica,ZDK,FBiH,81.0,3.0,0,0,0,1,0,0,0,336000
+Zenica,ZDK,FBiH,165.0,4.0,0,0,0,1,0,0,0,460000
+Zenica,ZDK,FBiH,45.0,2.0,0,0,0,0,0,0,0,185000
+Zenica,ZDK,FBiH,87.0,3.0,0,0,0,1,0,0,0,350000
+Zenica,ZDK,FBiH,53.6,2.0,0,0,0,0,0,0,0,200000
+Zenica,ZDK,FBiH,42.0,2.0,0,0,0,1,0,0,0,168000
+Zenica,ZDK,FBiH,53.0,2.0,0,0,0,0,0,0,0,185000
+Zenica,ZDK,FBiH,35.5,1.0,0,0,0,0,0,0,0,145000
+Zenica,ZDK,FBiH,125.0,4.0,0,0,0,1,0,0,0,330000
+Zenica,ZDK,FBiH,79.0,3.0,0,0,0,0,0,0,0,305000
+Zenica,ZDK,FBiH,47.7,2.0,0,0,0,0,0,0,0,185000
+Zenica,ZDK,FBiH,62.47,2.0,0,0,0,0,0,0,0,196000
+Zenica,ZDK,FBiH,80.26,3.0,0,0,0,1,0,0,0,260000
+Zenica,ZDK,FBiH,92.0,4.0,0,0,0,1,0,0,0,287000
+Zenica,ZDK,FBiH,68.0,2.0,0,0,0,0,0,0,0,257000
+Zenica,ZDK,FBiH,59.0,2.0,0,0,0,0,0,0,0,236000
+Zenica,ZDK,FBiH,42.0,2.0,0,0,0,0,0,0,0,190000
+Zenica,ZDK,FBiH,56.0,2.0,0,0,0,0,0,0,0,217000
+Zenica,ZDK,FBiH,103.0,4.0,0,0,0,1,0,0,0,390000
+Zenica,ZDK,FBiH,85.0,3.0,0,0,0,0,0,0,0,265000
+Zenica,ZDK,FBiH,37.0,1.0,0,0,0,0,0,0,0,128000
+Zenica,ZDK,FBiH,90.0,3.0,0,0,0,0,0,0,0,320000
+Zenica,ZDK,FBiH,52.0,2.0,0,0,0,0,0,0,0,219000
+Zenica,ZDK,FBiH,75.0,3.0,0,0,1,0,0,0,0,316000
+Zenica,ZDK,FBiH,86.0,3.0,0,0,0,0,0,0,0,320000
+Zenica,ZDK,FBiH,59.15,2.0,0,0,0,0,0,0,0,217000
+Zenica,ZDK,FBiH,60.0,2.0,0,0,0,0,0,0,0,70000
+Zenica,ZDK,FBiH,59.76,2.0,0,0,0,0,0,0,0,185000
+Zenica,ZDK,FBiH,43.0,2.0,0,0,1,0,0,0,0,250000
+Zenica,ZDK,FBiH,43.5,2.0,0,0,0,0,0,0,0,210000
+Zenica,ZDK,FBiH,80.0,3.0,1,0,0,0,0,0,0,291060
+Zenica,ZDK,FBiH,120.0,4.0,0,0,0,0,0,0,0,252000
+Zenica,ZDK,FBiH,63.5,3.0,0,0,1,0,0,0,0,185000
