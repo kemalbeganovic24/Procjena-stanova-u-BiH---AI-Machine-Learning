@@ -1,49 +1,47 @@
 grad,regija,naslov,kvadratura,broj_soba,novogradnja,cijena_km,datum_prikupljanja
-Gorazde,BPK,STAN U GORAZDU 40 M2 KONTAKT 062104105,49.0,1.0,0,155000,2026-12-15
-Gorazde,BPK,Stan Goražde 60m2,45.0,1.0,0,67000,2026-12-15
-Brcko,Brcko Distrikt,Stan Novo Brčko 75m2,75.0,3.0,0,250000,2026-12-15
-Brcko,Brcko Distrikt,Stan Brčko 42m2,42.0,1.0,0,86900,2026-12-15
-Brcko,Brcko Distrikt,Kompletno renoviran jednosoban stan 36 m2 u centru ID:2827/BN,36.0,1.0,0,105000,2026-12-15
-Brcko,Brcko Distrikt,Stan Novo Brčko 57 m2,60.0,3.0,0,200000,2026-12-15
-Brcko,Brcko Distrikt,Jednoiposoban stan na prodaju ID:0071-P Kuća nekretnina Pančić,33.0,1.5,0,100000,2026-12-15
-Brcko,Brcko Distrikt,"Stanovi u izgradnji, 2.580 KM/m2 ID:0050-P Kuća nekretnina Pančić",30.0,1.0,0,77762,2026-12-15
-Brcko,Brcko Distrikt,Stan Brčko 64m2,64.0,2.0,0,130900,2026-12-15
-Brcko,Brcko Distrikt,Stan Brčko 44m2,44.0,1.0,0,89900,2026-12-15
-Brcko,Brcko Distrikt,"Namješten dvoiposoban stan, 55 m2 u centru grada ID:2855/EN",55.0,3.0,0,145000,2026-12-15
-Brcko,Brcko Distrikt,Renoviran i kompletno namješten jednosoban stan ID:2710/BN,38.0,1.0,0,100000,2026-12-15
-Brcko,Brcko Distrikt,Jednoiposoban stan 34.02 m2 u novogradnji u Brčkom,34.02,1.5,0,88500,2026-12-15
-Brcko,Brcko Distrikt,- CENTAR - Dvosoban stan u novoj gradnji ID: 4361/MM,43.0,2.0,1,125000,2026-12-15
-Brcko,Brcko Distrikt,- KOLOBARA - Jednosoban stan površine 36m2 ID: 4373/MM,36.0,1.0,0,95000,2026-12-15
-Brcko,Brcko Distrikt,"Jednosoban useljiv stan površine 33,10 m2 ID 4205/DŠ",33.1,1.0,0,89370,2026-12-15
-Brcko,Brcko Distrikt,Kompletno renoviran i namješten dvosoban stan u centru ID:2808/EN,53.0,2.0,0,155000,2026-12-15
-Brcko,Brcko Distrikt,Jednoiposoban stan cca 50 m2 u strogom centru grada ID:2843/BN,50.0,1.5,0,180000,2026-12-15
-Brcko,Brcko Distrikt,Jednoiposoban stan površine 43 m2 u prizemlju ID:2846/EN,43.0,1.5,0,133300,2026-12-15
-Brcko,Brcko Distrikt,"EMPORIUM Opremljen dvoiposoban stan, Brčko ID:2487/EN",57.0,2.0,0,175000,2026-12-15
-Brcko,Brcko Distrikt,"EMPORIUM Trosoban stan 93m2, Brčko ID:2410/BN",93.0,3.0,0,180000,2026-12-15
-Brcko,Brcko Distrikt,"EMPORIUM Trosoban namješten stan, Brčko centar ID:2616/BN",73.0,3.0,0,120000,2026-12-15
-Brcko,Brcko Distrikt,Namješten stan 67 m2 sa garažnim parking mjestom ID:2826/IP,67.0,3.0,1,250000,2026-12-15
-Brcko,Brcko Distrikt,"EMPORIUM Jednoiposoban stan u izgradnji, Brčko ID:2683/BN",36.0,1.5,0,97200,2026-12-15
-Brcko,Brcko Distrikt,Kompletno renoviran i namješten trosoban stan ID:2804/IP,82.0,3.0,0,237000,2026-12-15
-Brcko,Brcko Distrikt,"MODERNA Prodaje : Stan u izgradnji, 85m2, Kolobara Brčko",56.0,2.0,1,196000,2026-12-15
-Brcko,Brcko Distrikt,"MODERNA Prodaje : Stan u izgradnji, 52m2, EŠ Brčko",52.0,3.0,0,171600,2026-12-15
-Brcko,Brcko Distrikt,"MODERNA Prodaje : Stan u izgradnji, 71m2, EŠ Naselje Brčko",71.0,3.0,0,284000,2026-12-15
-Brcko,Brcko Distrikt,"Kolobara,dva stana pod jednim krovom",60.0,3.0,0,165000,2026-12-15
-Brcko,Brcko Distrikt,Trosoban stan u Eš Naselju 70 m2,70.0,3.0,0,175000,2026-12-15
-Brcko,Brcko Distrikt,"Dvoiposoban stan, Š naselje ID:0036-P Kuća nekretnina Pančić",55.0,3.0,0,192500,2026-12-15
-Brcko,Brcko Distrikt,"Jednoiposoban stan, Brčko ID:0034-P Kuća nekretnina Pančić",49.0,1.5,0,120000,2026-12-15
-Brcko,Brcko Distrikt,"Troiposoban stan, Kolobara Brčko ID:0021-P Kuća nekretnina Pančić",85.0,3.0,0,297500,2026-12-15
-Brcko,Brcko Distrikt,Troiposoban stan u Brčkom ID:0005-P - Kuća nekretnina Pančić,108.0,4.0,0,343000,2026-12-15
-Brcko,Brcko Distrikt,"Trosoban stan, 99m2 Brčko ID:0019-P - Kuća nekretnina Pančić",99.0,3.0,0,185000,2026-12-15
-Brcko,Brcko Distrikt,"Jednoiposoban stan, 50m2 ID:0035-P Kuća nekretnina Pančić",50.0,1.5,0,180000,2026-12-15
-Brcko,Brcko Distrikt,"Stanovi u izgradnji, Brčko ID:0024-P - Kuća nekretnina Pančić",56.0,2.0,0,196000,2026-12-15
-Brcko,Brcko Distrikt,"Troiposoban stan, Š naselje ID:0022-P - Kuća nekretnina Pančić",71.0,3.0,0,284000,2026-12-15
-Brcko,Brcko Distrikt,"Dvosoban apartman, Jahorina ID:0020-P - Kuća nekretnina Pančić",38.0,2.0,0,210000,2026-12-15
-Brcko,Brcko Distrikt,Namješten jednosoban stan 33 m2 ID 4387/DŠ,33.0,1.0,0,100000,2026-12-15
-Brcko,Brcko Distrikt,Trosoban stan 68 m2 Brčko,63.0,3.0,0,120000,2026-12-15
-Brcko,Brcko Distrikt,Trosoban stan 64m2,64.0,3.0,0,105000,2026-12-15
-Brcko,Brcko Distrikt,Trosoban stan u strogom centru grada,81.0,3.0,0,215000,2026-12-15
-Capljina,HNK,Stan Čapljina,85.0,4.0,0,355000,2026-12-15
-Citluk,HNK,Medjugorje / Dvosoban Stan 85 m2 / Two-bedroom apartment 85 m2,112.0,4.0,0,450000,2026-12-15
+Goražde,BPK,STAN U GORAZDU 40 M2 KONTAKT 062104105,49.0,1.0,0,155000,2026-12-15
+Goražde,BPK,Stan Goražde 60m2,45.0,1.0,0,67000,2026-12-15
+Brčko,Brcko Distrikt,Stan Novo Brčko 75m2,75.0,3.0,0,250000,2026-12-15
+Brčko,Brcko Distrikt,Stan Brčko 42m2,42.0,1.0,0,86900,2026-12-15
+Brčko,Brcko Distrikt,Kompletno renoviran jednosoban stan 36 m2 u centru ID:2827/BN,36.0,1.0,0,105000,2026-12-15
+Brčko,Brcko Distrikt,Stan Novo Brčko 57 m2,60.0,3.0,0,200000,2026-12-15
+Brčko,Brcko Distrikt,Jednoiposoban stan na prodaju ID:0071-P Kuća nekretnina Pančić,33.0,1.5,0,100000,2026-12-15
+Brčko,Brcko Distrikt,"Stanovi u izgradnji, 2.580 KM/m2 ID:0050-P Kuća nekretnina Pančić",30.0,1.0,0,77762,2026-12-15
+Brčko,Brcko Distrikt,Stan Brčko 64m2,64.0,2.0,0,130900,2026-12-15
+Brčko,Brcko Distrikt,Stan Brčko 44m2,44.0,1.0,0,89900,2026-12-15
+Brčko,Brcko Distrikt,"Namješten dvoiposoban stan, 55 m2 u centru grada ID:2855/EN",55.0,3.0,0,145000,2026-12-15
+Brčko,Brcko Distrikt,Renoviran i kompletno namješten jednosoban stan ID:2710/BN,38.0,1.0,0,100000,2026-12-15
+Brčko,Brcko Distrikt,Jednoiposoban stan 34.02 m2 u novogradnji u Brčkom,34.02,1.5,0,88500,2026-12-15
+Brčko,Brcko Distrikt,- CENTAR - Dvosoban stan u novoj gradnji ID: 4361/MM,43.0,2.0,1,125000,2026-12-15
+Brčko,Brcko Distrikt,- KOLOBARA - Jednosoban stan površine 36m2 ID: 4373/MM,36.0,1.0,0,95000,2026-12-15
+Brčko,Brcko Distrikt,"Jednosoban useljiv stan površine 33,10 m2 ID 4205/DŠ",33.1,1.0,0,89370,2026-12-15
+Brčko,Brcko Distrikt,Kompletno renoviran i namješten dvosoban stan u centru ID:2808/EN,53.0,2.0,0,155000,2026-12-15
+Brčko,Brcko Distrikt,Jednoiposoban stan cca 50 m2 u strogom centru grada ID:2843/BN,50.0,1.5,0,180000,2026-12-15
+Brčko,Brcko Distrikt,Jednoiposoban stan površine 43 m2 u prizemlju ID:2846/EN,43.0,1.5,0,133300,2026-12-15
+Brčko,Brcko Distrikt,"EMPORIUM Opremljen dvoiposoban stan, Brčko ID:2487/EN",57.0,2.0,0,175000,2026-12-15
+Brčko,Brcko Distrikt,"EMPORIUM Trosoban stan 93m2, Brčko ID:2410/BN",93.0,3.0,0,180000,2026-12-15
+Brčko,Brcko Distrikt,"EMPORIUM Trosoban namješten stan, Brčko centar ID:2616/BN",73.0,3.0,0,120000,2026-12-15
+Brčko,Brcko Distrikt,Namješten stan 67 m2 sa garažnim parking mjestom ID:2826/IP,67.0,3.0,1,250000,2026-12-15
+Brčko,Brcko Distrikt,"EMPORIUM Jednoiposoban stan u izgradnji, Brčko ID:2683/BN",36.0,1.5,0,97200,2026-12-15
+Brčko,Brcko Distrikt,Kompletno renoviran i namješten trosoban stan ID:2804/IP,82.0,3.0,0,237000,2026-12-15
+Brčko,Brcko Distrikt,"MODERNA Prodaje : Stan u izgradnji, 85m2, Kolobara Brčko",56.0,2.0,1,196000,2026-12-15
+Brčko,Brcko Distrikt,"MODERNA Prodaje : Stan u izgradnji, 52m2, EŠ Brčko",52.0,3.0,0,171600,2026-12-15
+Brčko,Brcko Distrikt,"MODERNA Prodaje : Stan u izgradnji, 71m2, EŠ Naselje Brčko",71.0,3.0,0,284000,2026-12-15
+Brčko,Brcko Distrikt,"Kolobara,dva stana pod jednim krovom",60.0,3.0,0,165000,2026-12-15
+Brčko,Brcko Distrikt,Trosoban stan u Eš Naselju 70 m2,70.0,3.0,0,175000,2026-12-15
+Brčko,Brcko Distrikt,"Dvoiposoban stan, Š naselje ID:0036-P Kuća nekretnina Pančić",55.0,3.0,0,192500,2026-12-15
+Brčko,Brcko Distrikt,"Jednoiposoban stan, Brčko ID:0034-P Kuća nekretnina Pančić",49.0,1.5,0,120000,2026-12-15
+Brčko,Brcko Distrikt,"Troiposoban stan, Kolobara Brčko ID:0021-P Kuća nekretnina Pančić",85.0,3.0,0,297500,2026-12-15
+Brčko,Brcko Distrikt,Troiposoban stan u Brčkom ID:0005-P - Kuća nekretnina Pančić,108.0,4.0,0,343000,2026-12-15
+Brčko,Brcko Distrikt,"Trosoban stan, 99m2 Brčko ID:0019-P - Kuća nekretnina Pančić",99.0,3.0,0,185000,2026-12-15
+Brčko,Brcko Distrikt,"Jednoiposoban stan, 50m2 ID:0035-P Kuća nekretnina Pančić",50.0,1.5,0,180000,2026-12-15
+Brčko,Brcko Distrikt,"Stanovi u izgradnji, Brčko ID:0024-P - Kuća nekretnina Pančić",56.0,2.0,0,196000,2026-12-15
+Brčko,Brcko Distrikt,"Troiposoban stan, Š naselje ID:0022-P - Kuća nekretnina Pančić",71.0,3.0,0,284000,2026-12-15
+Brčko,Brcko Distrikt,"Dvosoban apartman, Jahorina ID:0020-P - Kuća nekretnina Pančić",38.0,2.0,0,210000,2026-12-15
+Brčko,Brcko Distrikt,Namješten jednosoban stan 33 m2 ID 4387/DŠ,33.0,1.0,0,100000,2026-12-15
+Brčko,Brcko Distrikt,Trosoban stan 68 m2 Brčko,63.0,3.0,0,120000,2026-12-15
+Brčko,Brcko Distrikt,Trosoban stan 64m2,64.0,3.0,0,105000,2026-12-15
+Brčko,Brcko Distrikt,Trosoban stan u strogom centru grada,81.0,3.0,0,215000,2026-12-15
 Jablanica,HNK,m2: Jablanica - dvosoban stan u kući 54m2 / 1. sprat,54.0,2.0,0,160000,2026-12-15
 Konjic,HNK,Useljivi Stanovi Konjic,64.0,3.0,0,192000,2026-12-15
 Konjic,HNK,Stan Konjic Stari Grad,68.0,3.0,0,250000,2026-12-15
@@ -86,49 +84,51 @@ Neum,HNK,Stan Neum 82m2,82.0,3.0,0,330000,2026-12-15
 Neum,HNK,Stan Neum,46.0,1.0,0,320000,2026-12-15
 Ravno,HNK,"Ivanica kod Dubrovnika 65m2 + 13m2 garaža, bazen pogled na more",65.0,3.0,1,349700,2026-12-15
 Stolac,HNK,Stanovi i apartmani Stolac 84m2,84.0,2.0,0,170000,2026-12-15
-Bosanskograhovo,K10,Stanovi i apartmani Bosansko Grahovo 43m2,43.0,1.0,0,30000,2026-12-15
-Bosanskograhovo,K10,Stanovi i apartmani Bosansko Grahovo,53.0,2.0,0,48000,2026-12-15
-Hadzici,KS,Stan 113 m2/ Garaža 13 m2/ Hadžići,113.0,3.0,1,430000,2026-12-15
-Hadzici,KS,Stanovi i apartmani Hadžići 37m2,37.0,1.0,0,150000,2026-12-15
-Hadzici,KS,m2: Hadžići / novogradnja / trosoban stan 71m2 / garaža 13m2,71.0,3.0,0,315000,2026-12-15
-Hadzici,KS,"Dva apartmana u jednoj nekretnini, 74 m2, Alipašina, Sarajevo",74.0,2.0,0,610000,2026-12-15
-Hadzici,KS,Hadžići - novogradnja - četverosoban stan 113m2 - garaža 18m2,113.0,4.0,0,480000,2026-12-15
-Hadzici,KS,"Apartman Vila Eskim Jahorina, Obućina Bare- 25m2",25.0,1.0,0,129500,2026-12-15
-Hadzici,KS,Stan Hadžići,114.0,3.0,0,480000,2026-12-15
-Ilidza,KS,UKNJIZENO/48m2/TROSOBAN STAN/NOVOGRADNJA/STUP/ILIDŽA/pnk,48.0,3.0,1,276900,2026-12-15
-Ilidza,KS,UKNJIŽENO / 30m2 / BRANILACA STUPA 36,30.0,2.0,1,194900,2026-12-15
-Ilidza,KS,Stan Sarajevo,53.0,2.0,0,299000,2026-12-15
-Ilidza,KS,Dvosoban stan Sokolović Kolonija Ilidža Sarajevo,49.0,2.0,0,205000,2026-12-15
-Ilidza,KS,Trosoban stan 55 m2 novogradnja Stup Ilidza Harmony Residence,56.0,3.0,0,268560,2026-12-15
-Ilidza,KS,Dvoetazni - penthouse stan - Stup / Ilidza / Hifzi Bjelevca 125m2,125.0,4.0,0,456500,2026-12-15
-Ilidza,KS,CASA MIA / Dvosoban stan / 59m2 / Otes / Ilidža,59.0,2.0,0,265000,2026-12-15
-Ilidza,KS,"Dvosoban stan 53,52 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",53.52,2.0,0,321120,2026-12-15
-Ilidza,KS,Top Stan Bulevar Sarajevo 76m2,76.0,3.0,0,475000,2026-12-15
-Ilidza,KS,Ilidza - Luksuzan Namjesten Trosoban Stan 58 m2 | Novogradnja,58.0,3.0,0,349000,2026-12-15
-Ilidza,KS,Stanovi i apartmani Ilidža 37.6m2,37.6,1.5,0,215000,2026-12-15
-Ilidza,KS,Stan Ilidža,64.0,3.0,0,279000,2026-12-15
-Ilidza,KS,Stan Ilidza-Luzani 61m2,61.0,3.0,0,340000,2026-12-15
-Ilidza,KS,AURA/ Stan / Top lokacija / Ilidža,62.0,3.0,0,309999,2026-12-15
-Ilidza,KS,m2: Stup - dvosoban stan 49m2 - pogled sa južne strane,49.0,2.0,0,259000,2026-12-15
-Ilidza,KS,"U potpunosti adaptiran trosoban stan Ilidža , Pejton 1. sprat",86.0,3.0,0,370000,2026-12-15
-Ilidza,KS,NN Nekretnine : Trosoban stan - Stup - novogradnja,54.59,3.0,0,327540,2026-12-15
-Ilidza,KS,NN Nekretnine : Četverosoban stan - Sokolović Kolonija,99.0,4.0,0,500000,2026-12-15
-Ilidza,KS,Adaptiran i namješten jednosoban stan / 30m2 / Hrasnica / Ilidža,30.0,1.0,0,150000,2026-12-15
-Ilidza,KS,"Trosoban stan 80,69 m2, 6. sprat - Novogradnja Izvor FP 4, Stup",80.69,3.0,0,524485,2026-12-15
-Ilidza,KS,"Dvosoban stan 52,61 m2, 6. sprat - Novogradnja Izvor FP 4, Stup",52.61,2.0,0,326182,2026-12-15
-Ilidza,KS,"Dvosoban stan 53,52 m2, 6. sprat - Novogradnja Izvor FP 4, Stup",53.52,2.0,0,331824,2026-12-15
-Ilidza,KS,"Dvosoban stan 53,63 m2, 6. sprat - Novogradnja Izvor FP 4, Stup",53.63,2.0,0,332506,2026-12-15
-Ilidza,KS,"Dvosoban stan 50,44 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",50.44,2.0,0,322816,2026-12-15
-Ilidza,KS,"Četverosoban stan 94,27 m2, 6. sprat - Novogradnja Izvor FP 4",94.27,4.0,0,565620,2026-12-15
-Ilidza,KS,"Dvosoban stan 53,63 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",53.63,2.0,0,321780,2026-12-15
-Ilidza,KS,"Trosoban stan 73,53 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",73.53,3.0,0,441180,2026-12-15
-Ilidza,KS,"Trosoban stan 71,65 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",71.65,3.0,0,415570,2026-12-15
-Ilidza,KS,"Dvosoban stan 48,24 m2, 4. sprat - Novogradnja Izvor FP 4, Stup",48.24,2.0,0,308736,2026-12-15
-Ilidza,KS,"Dvosoban stan 50,44 m2, 4. sprat - Novogradnja Izvor FP 4, Stup",50.44,2.0,0,312728,2026-12-15
-Ilidza,KS,"Trosoban stan 73,53 m2, 4. sprat - Novogradnja Izvor FP 4, Stup",73.53,3.0,0,433827,2026-12-15
-Ilidza,KS,"Trosoban stan 71,65 m2, 4. sprat - Novogradnja Izvor FP 4, Stup",71.65,3.0,0,408405,2026-12-15
-Ilijas,KS,Stan Ilijaš 72.63m2,72.63,2.0,1,290520,2026-12-15
-Ilijas,KS,Stan 89m2,89.0,4.0,0,329000,2026-12-15
+Čapljina,HNK,Stan Čapljina,85.0,4.0,0,355000,2026-12-15
+Čitluk,HNK,Medjugorje / Dvosoban Stan 85 m2 / Two-bedroom apartment 85 m2,112.0,4.0,0,450000,2026-12-15
+Bosansko Grahovo,K10,Stanovi i apartmani Bosansko Grahovo 43m2,43.0,1.0,0,30000,2026-12-15
+Bosansko Grahovo,K10,Stanovi i apartmani Bosansko Grahovo,53.0,2.0,0,48000,2026-12-15
+Hadžići,KS,Stan 113 m2/ Garaža 13 m2/ Hadžići,113.0,3.0,1,430000,2026-12-15
+Hadžići,KS,Stanovi i apartmani Hadžići 37m2,37.0,1.0,0,150000,2026-12-15
+Hadžići,KS,m2: Hadžići / novogradnja / trosoban stan 71m2 / garaža 13m2,71.0,3.0,0,315000,2026-12-15
+Hadžići,KS,"Dva apartmana u jednoj nekretnini, 74 m2, Alipašina, Sarajevo",74.0,2.0,0,610000,2026-12-15
+Hadžići,KS,Hadžići - novogradnja - četverosoban stan 113m2 - garaža 18m2,113.0,4.0,0,480000,2026-12-15
+Hadžići,KS,"Apartman Vila Eskim Jahorina, Obućina Bare- 25m2",25.0,1.0,0,129500,2026-12-15
+Hadžići,KS,Stan Hadžići,114.0,3.0,0,480000,2026-12-15
+Ilidža,KS,UKNJIZENO/48m2/TROSOBAN STAN/NOVOGRADNJA/STUP/ILIDŽA/pnk,48.0,3.0,1,276900,2026-12-15
+Ilidža,KS,UKNJIŽENO / 30m2 / BRANILACA STUPA 36,30.0,2.0,1,194900,2026-12-15
+Ilidža,KS,Stan Sarajevo,53.0,2.0,0,299000,2026-12-15
+Ilidža,KS,Dvosoban stan Sokolović Kolonija Ilidža Sarajevo,49.0,2.0,0,205000,2026-12-15
+Ilidža,KS,Trosoban stan 55 m2 novogradnja Stup Ilidza Harmony Residence,56.0,3.0,0,268560,2026-12-15
+Ilidža,KS,Dvoetazni - penthouse stan - Stup / Ilidza / Hifzi Bjelevca 125m2,125.0,4.0,0,456500,2026-12-15
+Ilidža,KS,CASA MIA / Dvosoban stan / 59m2 / Otes / Ilidža,59.0,2.0,0,265000,2026-12-15
+Ilidža,KS,"Dvosoban stan 53,52 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",53.52,2.0,0,321120,2026-12-15
+Ilidža,KS,Top Stan Bulevar Sarajevo 76m2,76.0,3.0,0,475000,2026-12-15
+Ilidža,KS,Ilidza - Luksuzan Namjesten Trosoban Stan 58 m2 | Novogradnja,58.0,3.0,0,349000,2026-12-15
+Ilidža,KS,Stanovi i apartmani Ilidža 37.6m2,37.6,1.5,0,215000,2026-12-15
+Ilidža,KS,Stan Ilidža,64.0,3.0,0,279000,2026-12-15
+Ilidža,KS,Stan Ilidza-Luzani 61m2,61.0,3.0,0,340000,2026-12-15
+Ilidža,KS,AURA/ Stan / Top lokacija / Ilidža,62.0,3.0,0,309999,2026-12-15
+Ilidža,KS,m2: Stup - dvosoban stan 49m2 - pogled sa južne strane,49.0,2.0,0,259000,2026-12-15
+Ilidža,KS,"U potpunosti adaptiran trosoban stan Ilidža , Pejton 1. sprat",86.0,3.0,0,370000,2026-12-15
+Ilidža,KS,NN Nekretnine : Trosoban stan - Stup - novogradnja,54.59,3.0,0,327540,2026-12-15
+Ilidža,KS,NN Nekretnine : Četverosoban stan - Sokolović Kolonija,99.0,4.0,0,500000,2026-12-15
+Ilidža,KS,Adaptiran i namješten jednosoban stan / 30m2 / Hrasnica / Ilidža,30.0,1.0,0,150000,2026-12-15
+Ilidža,KS,"Trosoban stan 80,69 m2, 6. sprat - Novogradnja Izvor FP 4, Stup",80.69,3.0,0,524485,2026-12-15
+Ilidža,KS,"Dvosoban stan 52,61 m2, 6. sprat - Novogradnja Izvor FP 4, Stup",52.61,2.0,0,326182,2026-12-15
+Ilidža,KS,"Dvosoban stan 53,52 m2, 6. sprat - Novogradnja Izvor FP 4, Stup",53.52,2.0,0,331824,2026-12-15
+Ilidža,KS,"Dvosoban stan 53,63 m2, 6. sprat - Novogradnja Izvor FP 4, Stup",53.63,2.0,0,332506,2026-12-15
+Ilidža,KS,"Dvosoban stan 50,44 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",50.44,2.0,0,322816,2026-12-15
+Ilidža,KS,"Četverosoban stan 94,27 m2, 6. sprat - Novogradnja Izvor FP 4",94.27,4.0,0,565620,2026-12-15
+Ilidža,KS,"Dvosoban stan 53,63 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",53.63,2.0,0,321780,2026-12-15
+Ilidža,KS,"Trosoban stan 73,53 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",73.53,3.0,0,441180,2026-12-15
+Ilidža,KS,"Trosoban stan 71,65 m2, 5. sprat - Novogradnja Izvor FP 4, Stup",71.65,3.0,0,415570,2026-12-15
+Ilidža,KS,"Dvosoban stan 48,24 m2, 4. sprat - Novogradnja Izvor FP 4, Stup",48.24,2.0,0,308736,2026-12-15
+Ilidža,KS,"Dvosoban stan 50,44 m2, 4. sprat - Novogradnja Izvor FP 4, Stup",50.44,2.0,0,312728,2026-12-15
+Ilidža,KS,"Trosoban stan 73,53 m2, 4. sprat - Novogradnja Izvor FP 4, Stup",73.53,3.0,0,433827,2026-12-15
+Ilidža,KS,"Trosoban stan 71,65 m2, 4. sprat - Novogradnja Izvor FP 4, Stup",71.65,3.0,0,408405,2026-12-15
+Ilijaš,KS,Stan Ilijaš 72.63m2,72.63,2.0,1,290520,2026-12-15
+Ilijaš,KS,Stan 89m2,89.0,4.0,0,329000,2026-12-15
 Sarajevo,KS,Stan Sarajevo - Centar,82.0,4.0,0,680000,2026-12-15
 Sarajevo,KS,Luksuzno opremljen trosoban stan na Ilidži,66.0,3.0,0,345000,2026-12-15
 Sarajevo,KS,Salonski AU Stan Sarajevo - Centar - Skenderija - 120m2 - Prodaja,120.0,4.0,0,600000,2026-12-15
@@ -188,43 +188,43 @@ Trnovo,KS,Bjelašnica 77 m2 trosoban dvoetažni + balkon GRATIS kuhinja,77.0,3.0
 Trnovo,KS,ON TIME prodaje: Dvosoban apartman Bjelašnica,42.56,2.0,0,255000,2026-12-15
 Trnovo,KS,ON TIME prodaje: Dvosoban apartman Bjelašnica,37.0,2.0,0,240000,2026-12-15
 Trnovo,KS,ON TIME prodaje: Četvorosoban apartman Bjelašnica,78.0,4.0,0,399000,2026-12-15
-Vogosca,KS,NOVOGRADNJA VOGOŠĆA/ DVOSOBNI TROSOBNI STANOVI/ 56-92 m2,56.0,2.0,0,268428,2026-12-15
-Vogosca,KS,NN Nekretnine : Trosoban stan - Vogošća,66.08,3.0,0,305000,2026-12-15
-Vogosca,KS,RASPRODAJA Trosoban 54m2 na rate ili zamjena za skuplje vozilo,54.0,3.0,0,251000,2026-12-15
-Vogosca,KS,FIXNO RASPRODAJA PREMIUM dvosoban stan 33.5m2,33.5,2.0,0,160000,2026-12-15
-Vogosca,KS,FIXNO RASPRODAJA Jednosoban stan NOVOGRADNJA,21.0,1.0,0,102000,2026-12-15
-Vogosca,KS,"FIXNO RASPRODAJA Dvosoban, moze i ma rate 180x1.500km mjesecno",30.6,2.0,0,141000,2026-12-15
-Vogosca,KS,Stan/apartman Vogošća,60.0,3.0,1,180000,2026-12-15
-Vogosca,KS,NN Nekretnine : Trosoban stan sa garažom - Vogošća,65.0,3.0,0,325000,2026-12-15
-Vogosca,KS,Sigenx prodaje trosoban stan/Vogošća/67 m2,67.0,3.0,0,250000,2026-12-15
-Vogosca,KS,NN Nekretnine : Jednosoban stan - Vogošća - novogradnja,25.0,1.0,0,117000,2026-12-15
-Vogosca,KS,Stanovi i apartmani Vogošća troiposoban 79.26m2 LIFT,79.26,3.0,0,317040,2026-12-15
-Vogosca,KS,"AURA/ Trosoban Stan 99m2 / Sarajevo, Vogošća",99.0,3.0,0,320000,2026-12-15
-Vogosca,KS,"Dvosoban stan Vogošća 59m2, podrum, 2 balkona",59.0,2.0,0,235000,2026-12-15
-Vogosca,KS,AURA/ Stan sa pogledom 65m2 (68m2) / Vogošća,65.0,3.0,0,229999,2026-12-15
-Vogosca,KS,"Trosoban stan Vogošća 72m2, Rosulje",72.0,3.0,0,280000,2026-12-15
-Vogosca,KS,"PRODAJE SE STAN 49 m2 CENTAR TUZLE, BLIZINA SLANE BANJE",49.0,2.0,0,220000,2026-12-15
-Vogosca,KS,AKCIJA - NOVOGRADNJA/Četverosoban stan/112.68m,112.68,4.0,0,412000,2026-12-15
-Vogosca,KS,AKCIJA - NOVOGRADNJA/Četverosoban stan/122.10m,122.1,4.0,0,440000,2026-12-15
-Vogosca,KS,AKCIJA - NOVOGRADNJA/90.15m/ Poljine Hills,90.15,3.0,0,325000,2026-12-15
-Vogosca,KS,Stan NOVOGRADNJA/Dvosoban stan/69.40m Poljine Hills 270.000 KM,69.4,2.0,0,270000,2026-12-15
-Vogosca,KS,"Dvoetažni stan sa dvije spavaće, dva balkona parkingom i garažom",97.0,3.0,0,298000,2026-12-15
-Vogosca,KS,PICCOLO GRANDE PRODAJE/Stan/Vogosca/Novogradnja/58 m2,58.0,2.0,0,230000,2026-12-15
-Vogosca,KS,Vogošća 68 m2 trosoban stan dva balkona GRATIS ostava i parking,68.0,3.0,0,315638,2026-12-15
-Vogosca,KS,Vogošća 92 m2 trosoban penthouse sa 2 balkona gratis parking,92.0,3.0,0,457281,2026-12-15
-Vogosca,KS,PRODAJA - Trosoban stan 59.58 m2 - NAMJEŠTEN - VOGOŠĆA,59.58,3.0,0,223500,2026-12-15
-Vogosca,KS,"B.D. prodaje: Dvosoban namješten stan, Hotonj",40.35,2.0,0,209000,2026-12-15
-Vogosca,KS,Četverosoban stan sa bakonom / 120m2 / Poljine Hills / Hotonj,120.0,4.0,0,440000,2026-12-15
-Vogosca,KS,USELJIVO! Trosoban stan sa balkonom / 90m2 / Poljine Hills,90.0,3.0,1,325000,2026-12-15
-Vogosca,KS,Vogošća dvosoban stan 57 m2 sa balkonom GRATIS ostava i parking,57.0,2.0,0,268427,2026-12-15
-Vogosca,KS,Prodajem stan Vogošća 65m2 plus 15m2 dvije terase i ostava,65.0,3.0,0,240000,2026-12-15
-Vogosca,KS,MY SPACE/ Stan/ Vogosca/ Josanicka/ 87 m2,87.0,4.0,0,287000,2026-12-15
-Vogosca,KS,"NOVA VOGOŠĆA / NOVOGRADNJA / Trosoban stan 83,86 m2",84.0,3.0,1,343826,2026-12-15
-Vogosca,KS,Stan Vogošća - Rosulje,43.5,2.0,0,187000,2026-12-15
-Vogosca,KS,FIXNO RASPRODAJA Mini dvosoban 22.50m2,22.5,2.0,0,108000,2026-12-15
-Vogosca,KS,Stanovi 56.7 do 68.5m2 Vogošća Sarajevo + parking+ostava uz stan,56.7,2.0,0,267000,2026-12-15
-Vogosca,KS,"Dvosoban stan Omladinska/Vogošća 42,91m2",43.0,2.0,0,210000,2026-12-15
-Domaljevacsamac,PK,Stan/apartman Domaljevac-Šamac,59.0,2.0,0,65000,2026-12-15
+Vogošća,KS,NOVOGRADNJA VOGOŠĆA/ DVOSOBNI TROSOBNI STANOVI/ 56-92 m2,56.0,2.0,0,268428,2026-12-15
+Vogošća,KS,NN Nekretnine : Trosoban stan - Vogošća,66.08,3.0,0,305000,2026-12-15
+Vogošća,KS,RASPRODAJA Trosoban 54m2 na rate ili zamjena za skuplje vozilo,54.0,3.0,0,251000,2026-12-15
+Vogošća,KS,FIXNO RASPRODAJA PREMIUM dvosoban stan 33.5m2,33.5,2.0,0,160000,2026-12-15
+Vogošća,KS,FIXNO RASPRODAJA Jednosoban stan NOVOGRADNJA,21.0,1.0,0,102000,2026-12-15
+Vogošća,KS,"FIXNO RASPRODAJA Dvosoban, moze i ma rate 180x1.500km mjesecno",30.6,2.0,0,141000,2026-12-15
+Vogošća,KS,Stan/apartman Vogošća,60.0,3.0,1,180000,2026-12-15
+Vogošća,KS,NN Nekretnine : Trosoban stan sa garažom - Vogošća,65.0,3.0,0,325000,2026-12-15
+Vogošća,KS,Sigenx prodaje trosoban stan/Vogošća/67 m2,67.0,3.0,0,250000,2026-12-15
+Vogošća,KS,NN Nekretnine : Jednosoban stan - Vogošća - novogradnja,25.0,1.0,0,117000,2026-12-15
+Vogošća,KS,Stanovi i apartmani Vogošća troiposoban 79.26m2 LIFT,79.26,3.0,0,317040,2026-12-15
+Vogošća,KS,"AURA/ Trosoban Stan 99m2 / Sarajevo, Vogošća",99.0,3.0,0,320000,2026-12-15
+Vogošća,KS,"Dvosoban stan Vogošća 59m2, podrum, 2 balkona",59.0,2.0,0,235000,2026-12-15
+Vogošća,KS,AURA/ Stan sa pogledom 65m2 (68m2) / Vogošća,65.0,3.0,0,229999,2026-12-15
+Vogošća,KS,"Trosoban stan Vogošća 72m2, Rosulje",72.0,3.0,0,280000,2026-12-15
+Vogošća,KS,"PRODAJE SE STAN 49 m2 CENTAR TUZLE, BLIZINA SLANE BANJE",49.0,2.0,0,220000,2026-12-15
+Vogošća,KS,AKCIJA - NOVOGRADNJA/Četverosoban stan/112.68m,112.68,4.0,0,412000,2026-12-15
+Vogošća,KS,AKCIJA - NOVOGRADNJA/Četverosoban stan/122.10m,122.1,4.0,0,440000,2026-12-15
+Vogošća,KS,AKCIJA - NOVOGRADNJA/90.15m/ Poljine Hills,90.15,3.0,0,325000,2026-12-15
+Vogošća,KS,Stan NOVOGRADNJA/Dvosoban stan/69.40m Poljine Hills 270.000 KM,69.4,2.0,0,270000,2026-12-15
+Vogošća,KS,"Dvoetažni stan sa dvije spavaće, dva balkona parkingom i garažom",97.0,3.0,0,298000,2026-12-15
+Vogošća,KS,PICCOLO GRANDE PRODAJE/Stan/Vogosca/Novogradnja/58 m2,58.0,2.0,0,230000,2026-12-15
+Vogošća,KS,Vogošća 68 m2 trosoban stan dva balkona GRATIS ostava i parking,68.0,3.0,0,315638,2026-12-15
+Vogošća,KS,Vogošća 92 m2 trosoban penthouse sa 2 balkona gratis parking,92.0,3.0,0,457281,2026-12-15
+Vogošća,KS,PRODAJA - Trosoban stan 59.58 m2 - NAMJEŠTEN - VOGOŠĆA,59.58,3.0,0,223500,2026-12-15
+Vogošća,KS,"B.D. prodaje: Dvosoban namješten stan, Hotonj",40.35,2.0,0,209000,2026-12-15
+Vogošća,KS,Četverosoban stan sa bakonom / 120m2 / Poljine Hills / Hotonj,120.0,4.0,0,440000,2026-12-15
+Vogošća,KS,USELJIVO! Trosoban stan sa balkonom / 90m2 / Poljine Hills,90.0,3.0,1,325000,2026-12-15
+Vogošća,KS,Vogošća dvosoban stan 57 m2 sa balkonom GRATIS ostava i parking,57.0,2.0,0,268427,2026-12-15
+Vogošća,KS,Prodajem stan Vogošća 65m2 plus 15m2 dvije terase i ostava,65.0,3.0,0,240000,2026-12-15
+Vogošća,KS,MY SPACE/ Stan/ Vogosca/ Josanicka/ 87 m2,87.0,4.0,0,287000,2026-12-15
+Vogošća,KS,"NOVA VOGOŠĆA / NOVOGRADNJA / Trosoban stan 83,86 m2",84.0,3.0,1,343826,2026-12-15
+Vogošća,KS,Stan Vogošća - Rosulje,43.5,2.0,0,187000,2026-12-15
+Vogošća,KS,FIXNO RASPRODAJA Mini dvosoban 22.50m2,22.5,2.0,0,108000,2026-12-15
+Vogošća,KS,Stanovi 56.7 do 68.5m2 Vogošća Sarajevo + parking+ostava uz stan,56.7,2.0,0,267000,2026-12-15
+Vogošća,KS,"Dvosoban stan Omladinska/Vogošća 42,91m2",43.0,2.0,0,210000,2026-12-15
+Domaljevac Šamac,PK,Stan/apartman Domaljevac-Šamac,59.0,2.0,0,65000,2026-12-15
 Banja Luka,Regija Banja Luka,"NOV, USELJIV STAN, 38,4m2",38.0,1.0,0,165000,2026-12-15
 Banja Luka,Regija Banja Luka,"NOV STAN 80.25 m2, STARČEVICA, Banja Luka",80.25,3.0,0,280875,2026-12-15
 Banja Luka,Regija Banja Luka,"Na prodaju dvosoban stan u Novoj Varoši, ODLIČNA INVESTICIJA 49 m",49.0,2.0,0,255000,2026-12-15
@@ -403,55 +403,61 @@ Istočno Sarajevo,Regija Istocno Sarajevo,Stanovi i apartmani Istočno Sarajevo 
 Istočno Sarajevo,Regija Istocno Sarajevo,Novogradnja - Luxury Gradnja - Sarajevo Dobrinja - Lumina Hills,51.13,2.0,0,211310,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,ON TIME prodaje Dvosoban Stan Istočno Sarajevo,41.36,2.0,1,169576,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,"ON TIME prodaje: Trosoban stan, I. Sarajevo, Dobrinja",63.0,3.0,1,244000,2026-12-15
-Istočno Sarajevo,Regija Istocno Sarajevo,Trosoban stan 72m2 Istočno Sarajevo / 7.sprat / Terex,72.0,3.0,1,266400,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,"ON TIME prodaje: Trosoban stan Istočno Sarajevo, Spasovdanska",65.4,3.0,0,275000,2026-12-15
+Istočno Sarajevo,Regija Istocno Sarajevo,Trosoban stan 72m2 Istočno Sarajevo / 7.sprat / Terex,72.0,3.0,1,266400,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,Namješten Penthouse trosoban stan / 91m2 / terasa 30m2 / Dobrinja,91.0,3.0,0,388000,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,Namješten dvosoban stan / Dobrinja / Istočno Sarajevo,33.0,2.0,0,189000,2026-12-15
-Istočno Sarajevo,Regija Istocno Sarajevo,Stan Istocno Sarajevo Lukavica 55m2 prvi sprat,55.0,2.0,0,155000,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,PRODAJA-STAN / LUKAVICA / ISTOČNO SARAJEVO / 46 M2 / NAMJEŠTEN,46.0,2.0,0,173000,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,NN Nekretnine : Četverosoban stan 82m2 - Istočno Sarajevo,81.9,4.0,0,286650,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,NN Nekretnine : Trosoban stan - Istočno Sarajevo - Lukavica,57.0,3.0,0,239000,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,NN Nekretnine : Dvoetažni četverosoban stan - Istočno Sarajevo,119.0,4.0,0,357000,2026-12-15
+Istočno Sarajevo,Regija Istocno Sarajevo,TOTAL PRO / Dvosoban stan 44 m2 / Dobrinja 4 / Istočna Ilidža,44.0,2.0,0,219000,2026-12-15
+Istočno Sarajevo,Regija Istocno Sarajevo,Stan Istocno Sarajevo Lukavica 55m2 prvi sprat,55.0,2.0,0,155000,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,Novogradnja - Luxury Gradnja - Sarajevo Dobrinja - Lumina Hills,49.05,2.0,0,204504,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,APARTMANI STAN TREBEVIĆ NOVOGRADNJA!!! NPL WOLVES!!! 52.40m2,52.4,2.0,1,183400,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,NN Nekretnine : Dvosoban stan - Istočno Sarajevo,59.0,2.0,0,195000,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,Stan Istočno Sarajevo 121m2,120.47,4.0,0,602350,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,Novogradnja - Luxury Gradnja - Sarajevo Dobrinja - Lumina Hills,48.93,2.0,0,211642,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,"Stan Istočno Sarajevo 64,01m2 | Kvart Nekretnine",64.0,3.0,0,262441,2026-12-15
-Istočno Sarajevo,Regija Istocno Sarajevo,"Stan Istočno Sarajevo| Kvart Nekretnine 38,24m2",38.0,1.0,0,160608,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,Novogradnja - Luxury Gradnja - Sarajevo Dobrinja - Lumina Hills,62.2,2.0,0,239900,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,HITNO !!! Stan Istočno Sarajevo/ Nova Dobrinja 89m2,49.0,3.0,1,311500,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,Trosoban stan Istočno Sarajevo 63 m2,63.48,3.0,1,253000,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,Trosoban stan Istočno Sarajevo 54 m2,54.42,3.0,1,217680,2026-12-15
 Istočno Sarajevo,Regija Istocno Sarajevo,Jednosoban stan Istočno Sarajevo 33m2 / 1. sprat,33.1,2.0,1,136000,2026-12-15
-Pale,Regija Istocno Sarajevo,Stanovi i apartmani Istočno Sarajevo 48.66m2 DOBRINJA br.6,48.66,1.0,0,205000,2026-12-15
-Pale,Regija Istocno Sarajevo,Trosobni Stanovi 51m2 Istočno Sarajevo,51.0,3.0,0,173615,2026-12-15
-Pale,Regija Istocno Sarajevo,Stanovi i apartmani Istočno Sarajevo 60.82m2,60.82,2.0,0,245000,2026-12-15
-Pale,Regija Istocno Sarajevo,Stanovi i apartmani Istočno Sarajevo 84.82m2,84.82,2.0,0,342000,2026-12-15
-Pale,Regija Istocno Sarajevo,Novogradnja - Luxury Gradnja - Sarajevo Dobrinja - Lumina Hills,51.13,2.0,0,211310,2026-12-15
-Pale,Regija Istocno Sarajevo,ON TIME prodaje Dvosoban Stan Istočno Sarajevo,41.36,2.0,1,169576,2026-12-15
-Pale,Regija Istocno Sarajevo,"ON TIME prodaje: Trosoban stan, I. Sarajevo, Dobrinja",63.0,3.0,1,244000,2026-12-15
-Pale,Regija Istocno Sarajevo,Trosoban stan 72m2 Istočno Sarajevo / 7.sprat / Terex,72.0,3.0,1,266400,2026-12-15
-Pale,Regija Istocno Sarajevo,"ON TIME prodaje: Trosoban stan Istočno Sarajevo, Spasovdanska",65.4,3.0,0,275000,2026-12-15
-Pale,Regija Istocno Sarajevo,Namješten Penthouse trosoban stan / 91m2 / terasa 30m2 / Dobrinja,91.0,3.0,0,388000,2026-12-15
-Pale,Regija Istocno Sarajevo,Namješten dvosoban stan / Dobrinja / Istočno Sarajevo,33.0,2.0,0,189000,2026-12-15
-Pale,Regija Istocno Sarajevo,Stan Istocno Sarajevo Lukavica 55m2 prvi sprat,55.0,2.0,0,155000,2026-12-15
-Pale,Regija Istocno Sarajevo,PRODAJA-STAN / LUKAVICA / ISTOČNO SARAJEVO / 46 M2 / NAMJEŠTEN,46.0,2.0,0,173000,2026-12-15
-Pale,Regija Istocno Sarajevo,NN Nekretnine : Četverosoban stan 82m2 - Istočno Sarajevo,81.9,4.0,0,286650,2026-12-15
-Pale,Regija Istocno Sarajevo,NN Nekretnine : Trosoban stan - Istočno Sarajevo - Lukavica,57.0,3.0,0,239000,2026-12-15
-Pale,Regija Istocno Sarajevo,NN Nekretnine : Dvoetažni četverosoban stan - Istočno Sarajevo,119.0,4.0,0,357000,2026-12-15
-Pale,Regija Istocno Sarajevo,Novogradnja - Luxury Gradnja - Sarajevo Dobrinja - Lumina Hills,49.05,2.0,0,204504,2026-12-15
-Pale,Regija Istocno Sarajevo,APARTMANI STAN TREBEVIĆ NOVOGRADNJA!!! NPL WOLVES!!! 52.40m2,52.4,2.0,1,183400,2026-12-15
-Pale,Regija Istocno Sarajevo,NN Nekretnine : Dvosoban stan - Istočno Sarajevo,59.0,2.0,0,195000,2026-12-15
-Pale,Regija Istocno Sarajevo,Stan Istočno Sarajevo 121m2,120.47,4.0,0,602350,2026-12-15
-Pale,Regija Istocno Sarajevo,Novogradnja - Luxury Gradnja - Sarajevo Dobrinja - Lumina Hills,48.93,2.0,0,211642,2026-12-15
-Pale,Regija Istocno Sarajevo,"Stan Istočno Sarajevo 64,01m2 | Kvart Nekretnine",64.0,3.0,0,262441,2026-12-15
-Pale,Regija Istocno Sarajevo,"Stan Istočno Sarajevo| Kvart Nekretnine 38,24m2",38.0,1.0,0,160608,2026-12-15
-Pale,Regija Istocno Sarajevo,Novogradnja - Luxury Gradnja - Sarajevo Dobrinja - Lumina Hills,62.2,2.0,0,239900,2026-12-15
-Pale,Regija Istocno Sarajevo,HITNO !!! Stan Istočno Sarajevo/ Nova Dobrinja 89m2,49.0,3.0,1,311500,2026-12-15
-Pale,Regija Istocno Sarajevo,Trosoban stan Istočno Sarajevo 63 m2,63.48,3.0,1,253000,2026-12-15
-Pale,Regija Istocno Sarajevo,Trosoban stan Istočno Sarajevo 54 m2,54.42,3.0,1,217680,2026-12-15
-Pale,Regija Istocno Sarajevo,Jednosoban stan Istočno Sarajevo 33m2 / 1. sprat,33.1,2.0,1,136000,2026-12-15
+Pale,Regija Istocno Sarajevo,Stan-apartman Jahorina 48m2 + skijašnica,48.0,2.0,0,279900,2026-12-15
+Pale,Regija Istocno Sarajevo,Apartman sa garažom i skijašnicom 52m2 Vucko Residence Jahorina,52.0,2.0,1,375000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Dvosoban stan - Novogradnja - Pale - 36,93 m2",37.0,2.0,1,103404,2026-12-15
+Pale,Regija Istocno Sarajevo,Apartman na stazi sa saunom u apart/hotelu Dvosjed 2 Jahorina.,27.0,1.0,0,169000,2026-12-15
+Pale,Regija Istocno Sarajevo,Stan dvosoban Pale 38.44m2 novogradnja,38.44,2.0,0,99950,2026-12-15
+Pale,Regija Istocno Sarajevo,ON TIME prodaje: Dvosoban apartman Jahorina,38.0,2.0,0,205000,2026-12-15
+Pale,Regija Istocno Sarajevo,Namješten apartman 30m2 Snježna dolina Jahorina ski-in/ski-out,30.0,2.0,0,168000,2026-12-15
+Pale,Regija Istocno Sarajevo,Apartman jedna spavaća skijašnica Jahorina pogled Poljice prodaja,37.0,2.0,0,255000,2026-12-15
+Pale,Regija Istocno Sarajevo,NOVOGRADNJA JAHORINA! Dvosoban apartman 34-37m2,34.0,2.0,0,179140,2026-12-15
+Pale,Regija Istocno Sarajevo,NOVOGRADNJA JAHORINA!Dvosoban apartman 30-39 m2,30.0,2.0,0,159937,2026-12-15
+Pale,Regija Istocno Sarajevo,"LOCUS prodaje: Trosoban stan, Pale",72.82,3.0,0,70000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale, 48m2, dvosoban, strogi centar, 3. sprat, namješten",48.0,2.0,0,80000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale, šetalište, 54,78m2, prizemlje, kao nov",54.78,1.0,0,160000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale,72 m2,Koran,do sports. terena,podrum 25m2,+brvnara 10m2",72.0,3.0,0,145000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale, 47m2, 6. sprat, terasa, ostava, idealan, jugozapad",47.0,2.0,0,122000,2026-12-15
+Pale,Regija Istocno Sarajevo,Dvosoban stan 58m2 Dobrinja 1 I. Sarajevo 1. sprat ostava terasa,58.0,2.0,0,179000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Jahorina apartman, 43m2, terasa, na stazi, odmah do hotela Lavina",43.0,2.0,0,215000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale, 50m2 (40+10), prizemlje+galerija, moguća nadogradnja",50.0,3.0,0,72000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale, dvosoban, cca 64m2, plus ostava 2m2 cca",64.0,2.0,0,80000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale Luke, 80m2, prvi sprat, četvorosoban, siva faza",80.0,4.0,0,125000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale 48,49m2, drugi sprat, pogled na Pale",48.49,2.0,0,138000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale, 38,59m2, visoko prizemlje, centar, pogled na Romaniju",38.59,2.0,0,110000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Akcija! Apartman hotel Vučko Jahorina, 54m2, jako povoljno",54.0,2.0,0,275000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Lux apartman Jahorina, Dvorišta, 45.46m2 sa garaznim mjestom",45.46,2.0,0,220000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Sniženo!! Stan Pale, Koran, 66m2, prizemlje, trosoban, ostave",66.0,3.0,0,90000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale 58m2, 3. sprat, ostava dodatno 4m2",58.0,2.0,0,109000,2026-12-15
+Pale,Regija Istocno Sarajevo,"Stan Pale, 63.45m2, ostava, terasa, bez stvari",63.45,2.0,0,130000,2026-12-15
+Pale,Regija Istocno Sarajevo,Jahorina-Ogorjelica | Kvart Nekretnine,70.0,4.0,0,380000,2026-12-15
+Pale,Regija Istocno Sarajevo,Apartman Jahorina | Kvart Nekretnine,52.0,3.0,0,415000,2026-12-15
+Pale,Regija Istocno Sarajevo,m2: Jahorina / Snježna dolina / apartman 45m2,45.0,2.0,0,185000,2026-12-15
+Pale,Regija Istocno Sarajevo,"NOVOGRADNJA JAHORINA:Dvosoban apartman, Cijena:6.670 KM/m2",32.0,2.0,0,215000,2026-12-15
+Pale,Regija Istocno Sarajevo,Stan Pale,43.0,1.0,0,130000,2026-12-15
+Pale,Regija Istocno Sarajevo,Stan Pale,32.0,1.0,0,170000,2026-12-15
+Pale,Regija Istocno Sarajevo,NOVOGRADNJA JAHORINA: Dvosoban apartman 33m2,33.0,2.0,0,215000,2026-12-15
 Rogatica,Regija Istocno Sarajevo,Stan Rogatica 50 m2 Trg Oslobodilaca,50.0,2.0,0,105000,2026-12-15
 Sokolac,Regija Istocno Sarajevo,"Prodajem opremljen stan na Sokocu, Cara Lazara",64.0,2.0,0,124000,2026-12-15
 Sokolac,Regija Istocno Sarajevo,Stanovi i apartmani Sokolac 64m2,64.0,2.0,0,120000,2026-12-15
@@ -495,21 +501,21 @@ Trebinje,Regija Trebinje,Salonac 117m2 na Glavnoj Ulici!!! Trebinje,117.0,3.0,0,
 Trebinje,Regija Trebinje,Stan na željezničkoj stanici Grančarevo - opština Trebinje,53.0,2.0,0,50000,2026-12-15
 Trebinje,Regija Trebinje,Stan na prodaju na Gradini - Trebinje,103.0,3.0,0,200000,2026-12-15
 Bugojno,SBK,Stanovi i apartmani Bugojno,70.0,2.0,1,210000,2026-12-15
-Donjivakuf,SBK,Stan Donji Vakuf,53.5,2.0,0,127000,2026-12-15
-Donjivakuf,SBK,Stanovi i apartmani Donji Vakuf 68m2,68.0,3.0,0,170000,2026-12-15
+Donji Vakuf,SBK,Stan Donji Vakuf,53.5,2.0,0,127000,2026-12-15
+Donji Vakuf,SBK,Stanovi i apartmani Donji Vakuf 68m2,68.0,3.0,0,170000,2026-12-15
 Fojnica,SBK,Prodaje se Apartman 2 S Garažom I Ostavom U Fojnici,38.0,2.0,0,115000,2026-12-15
 Jajce,SBK,Stan Jajce 56m2,56.0,2.0,0,160000,2026-12-15
 Jajce,SBK,Stanovi i apartmani Jajce 110m2,110.0,3.0,0,150000,2026-12-15
 Kiseljak,SBK,Stanovi i apartmani Kiseljak,64.5,2.0,0,230000,2026-12-15
 Kiseljak,SBK,Predivan četverosoban stan,109.0,4.0,0,320000,2026-12-15
 Kiseljak,SBK,Stanovi i apartmani Kiseljak 51m2,51.0,3.0,0,115000,2026-12-15
-Novitravnik,SBK,Stanovi i apartmani Novi Travnik 43m2,43.0,2.0,0,108000,2026-12-15
-Novitravnik,SBK,Stan/apartman Novi Travnik,60.0,2.0,0,135000,2026-12-15
-Novitravnik,SBK,Stan Novi Travnik / Travnik / Vitez,51.57,3.0,0,154710,2026-12-15
-Novitravnik,SBK,Stanovi i apartmani Novi Travnik 45m2,45.0,1.0,0,135000,2026-12-15
-Novitravnik,SBK,Stan Novi Travnik 47m2,47.0,2.0,0,115000,2026-12-15
-Novitravnik,SBK,Stanovi i apartmani Novi Travnik 30m2,30.0,1.0,0,85000,2026-12-15
-Novitravnik,SBK,Stan Novi Travnik 70m2,70.0,3.0,0,180000,2026-12-15
+Novi Travnik,SBK,Stanovi i apartmani Novi Travnik 43m2,43.0,2.0,0,108000,2026-12-15
+Novi Travnik,SBK,Stan/apartman Novi Travnik,60.0,2.0,0,135000,2026-12-15
+Novi Travnik,SBK,Stan Novi Travnik / Travnik / Vitez,51.57,3.0,0,154710,2026-12-15
+Novi Travnik,SBK,Stanovi i apartmani Novi Travnik 45m2,45.0,1.0,0,135000,2026-12-15
+Novi Travnik,SBK,Stan Novi Travnik 47m2,47.0,2.0,0,115000,2026-12-15
+Novi Travnik,SBK,Stanovi i apartmani Novi Travnik 30m2,30.0,1.0,0,85000,2026-12-15
+Novi Travnik,SBK,Stan Novi Travnik 70m2,70.0,3.0,0,180000,2026-12-15
 Travnik,SBK,[PRODAJA] Apartman Vlašić 52m2,52.0,2.0,0,205000,2026-12-15
 Travnik,SBK,Jednosoban stan u Travniku,35.0,1.5,0,110000,2026-12-15
 Travnik,SBK,"Apartman na Vlašiću, 49.50 m2 - sprat I",49.5,2.0,0,210000,2026-12-15
@@ -526,11 +532,11 @@ Travnik,SBK,Stan/apartman Travnik,99.0,3.0,0,220000,2026-12-15
 Vitez,SBK,Prodajem stan u Vitezu,44.9,1.0,0,115000,2026-12-15
 Vitez,SBK,Stan Vitez 50m2 Novogradnja Potpuno Namješten,50.0,1.0,0,199000,2026-12-15
 Vitez,SBK,Jednosoban stan u strogom centru Viteza,49.0,1.0,0,115000,2026-12-15
-Banovici,TK,"Dvosoban stan 71 m2, u naselju Hanke / 10 Septembar br 3",71.0,2.0,0,229000,2026-12-15
-Banovici,TK,Stan (kuća) u centru Banovića,84.0,3.0,0,235000,2026-12-15
-Banovici,TK,Stanovi i apartmani Banovići 62m2,62.0,2.0,0,215000,2026-12-15
-Gradacac,TK,STAN 52 m2 | GRADAČAC | RENOVIRAN I ELEGANTNO NAMJEŠTEN,52.0,3.0,0,155000,2026-12-15
-Gradacac,TK,Stan / Kuca 60m2 Gradačac Gradacac Novo kuća useljivo,60.0,3.0,0,169000,2026-12-15
+Banovići,TK,"Dvosoban stan 71 m2, u naselju Hanke / 10 Septembar br 3",71.0,2.0,0,229000,2026-12-15
+Banovići,TK,Stan (kuća) u centru Banovića,84.0,3.0,0,235000,2026-12-15
+Banovići,TK,Stanovi i apartmani Banovići 62m2,62.0,2.0,0,215000,2026-12-15
+Gradačac,TK,STAN 52 m2 | GRADAČAC | RENOVIRAN I ELEGANTNO NAMJEŠTEN,52.0,3.0,0,155000,2026-12-15
+Gradačac,TK,Stan / Kuca 60m2 Gradačac Gradacac Novo kuća useljivo,60.0,3.0,0,169000,2026-12-15
 Gračanica,TK,Dvosoban Stan - Gračanica - 48m2,48.0,2.0,1,145000,2026-12-15
 Kladanj,TK,Dvosoban stan sa garažom/poslovnim prostorom u centru Kladnja,70.0,2.0,0,135000,2026-12-15
 Kladanj,TK,Stanovi i apartmani Kladanj,80.0,3.0,0,90000,2026-12-15
@@ -577,9 +583,9 @@ Tuzla,TK,"Dvosoban stan na 3.spratu, 50m2, Slatina, Tuzla",50.0,2.0,0,189000,202
 Tuzla,TK,Trosoban stan Stupine - 69m2 - novo,69.5,3.0,0,345000,2026-12-15
 Tuzla,TK,Stanovi i apartmani Tuzla 63m2,63.0,2.0,0,250000,2026-12-15
 Tuzla,TK,Stan Tuzla,101.0,3.0,0,363600,2026-12-15
-Zivinice,TK,"NOVO DVOSOBAN STAN 48,82m2 Stan br.8 1.Sprat STROGI CENTAR",48.82,2.0,0,170870,2026-12-15
-Zivinice,TK,"Stan/apartman Živinice TIP-TOP, prodaja sa namjestajem",59.0,2.0,0,220000,2026-12-15
-Zivinice,TK,Stan u centru Kladnja 65m2,62.0,3.0,0,105000,2026-12-15
+Živinice,TK,"NOVO DVOSOBAN STAN 48,82m2 Stan br.8 1.Sprat STROGI CENTAR",48.82,2.0,0,170870,2026-12-15
+Živinice,TK,"Stan/apartman Živinice TIP-TOP, prodaja sa namjestajem",59.0,2.0,0,220000,2026-12-15
+Živinice,TK,Stan u centru Kladnja 65m2,62.0,3.0,0,105000,2026-12-15
 Bihać,USK,Stan Bihać 61m2,61.0,3.0,0,140000,2026-12-15
 Bihać,USK,Stan Bihać centar,35.0,1.0,0,130000,2026-12-15
 Bihać,USK,"Stan Bihać, Centar grada",55.0,2.0,0,210000,2026-12-15
@@ -591,27 +597,27 @@ Bihać,USK,Stan Kulen Vakuf - Nacionalni park Una Bihać,30.0,1.5,0,60000,2026-1
 Bihać,USK,"Moderan Stan Novogradnja Ozimice II, 1. sprat",45.0,2.0,0,130000,2026-12-15
 Bihać,USK,"Prodajem , rentam stan u Velikoj Kladuši",65.0,2.0,0,195000,2026-12-15
 Bihać,USK,Stan Bihać,45.0,1.0,0,45000,2026-12-15
-Bosanska,USK,Stanovi i apartmani Bosanska Krupa,52.0,1.5,0,90000,2026-12-15
+Bosanska Krupa,USK,Stanovi i apartmani Bosanska Krupa,52.0,1.5,0,90000,2026-12-15
 Cazin,USK,"Luksuzni dizajnerski stan Cazin 43m2, centar, panorama",43.0,1.5,1,200000,2026-12-15
 Cazin,USK,Eksluzivno opremljen stan 54 m2 - NOVO,54.0,2.0,0,215000,2026-12-15
 Cazin,USK,Eksluzivno opremljen dvosoban stan - NOVO,60.0,2.0,0,239000,2026-12-15
 Cazin,USK,Stan Cazin 66m2,66.0,3.0,0,198000,2026-12-15
 Cazin,USK,Stan 70 m2 u centru Cazina,70.28,3.0,0,280000,2026-12-15
 Cazin,USK,Stanovi i apartmani Cazin 96.65m2,96.65,3.0,0,170000,2026-12-15
-Kljuc,USK,Stanovi i apartmani Ključ 77m2,77.0,2.0,0,245000,2026-12-15
-Kljuc,USK,"PRODAJA Stan Ključ, II sprat, 68m2, opremljen, odmah useljiv",68.0,3.0,0,2750,2026-12-15
-Sanskimost,USK,Stanovi i apartmani Sanski Most 64m2,64.0,2.0,0,150000,2026-12-15
-Velikakladusa,USK,"Stan Velika Kladuša, centar, dvosoban, 67 kvadrata",67.0,2.0,0,190000,2026-12-15
-Velikakladusa,USK,Stan u centru Velika Kladuša 62m2,62.0,2.0,0,150000,2026-12-15
+Ključ,USK,Stanovi i apartmani Ključ 77m2,77.0,2.0,0,245000,2026-12-15
+Ključ,USK,"PRODAJA Stan Ključ, II sprat, 68m2, opremljen, odmah useljiv",68.0,3.0,0,2750,2026-12-15
+Sanski Most,USK,Stanovi i apartmani Sanski Most 64m2,64.0,2.0,0,150000,2026-12-15
+Velika Kladuša,USK,"Stan Velika Kladuša, centar, dvosoban, 67 kvadrata",67.0,2.0,0,190000,2026-12-15
+Velika Kladuša,USK,Stan u centru Velika Kladuša 62m2,62.0,2.0,0,150000,2026-12-15
 Kakanj,ZDK,"Penthouse 103 m2, Kakanj - ZettaNekretnine",103.0,3.0,0,824000,2026-12-15
 Kakanj,ZDK,Stan Kakanj,101.0,4.0,0,300000,2026-12-15
 Olovo,ZDK,Stan/apartman Olovo,65.0,2.0,0,190000,2026-12-15
-Tesanj,ZDK,Stan 140m2 Tesanj- Jelah/ Poslovni,139.0,4.0,1,280000,2026-12-15
-Tesanj,ZDK,"Potpuno namješten stan U Tešnju, naselje Krndija, 60 m2",60.0,2.0,0,150000,2026-12-15
-Tesanj,ZDK,Stan Jelah Tešanj 51m2 BHD 2,51.0,2.0,0,155000,2026-12-15
-Tesanj,ZDK,Stan Jelah Tešanj 72m2 BHD 2,72.0,3.0,0,220000,2026-12-15
-Vares,ZDK,Devastiran stan u Varešu - Vareš Majdan,62.0,2.0,0,38000,2026-12-15
-Vares,ZDK,Vareš trosoban stan 64 kvadrata,64.0,3.0,0,72000,2026-12-15
+Tešanj,ZDK,Stan 140m2 Tesanj- Jelah/ Poslovni,139.0,4.0,1,280000,2026-12-15
+Tešanj,ZDK,"Potpuno namješten stan U Tešnju, naselje Krndija, 60 m2",60.0,2.0,0,150000,2026-12-15
+Tešanj,ZDK,Stan Jelah Tešanj 51m2 BHD 2,51.0,2.0,0,155000,2026-12-15
+Tešanj,ZDK,Stan Jelah Tešanj 72m2 BHD 2,72.0,3.0,0,220000,2026-12-15
+Vareš,ZDK,Devastiran stan u Varešu - Vareš Majdan,62.0,2.0,0,38000,2026-12-15
+Vareš,ZDK,Vareš trosoban stan 64 kvadrata,64.0,3.0,0,72000,2026-12-15
 Visoko,ZDK,Eksluzivan trosoban stan 112 m2 Visoko Centar Novogradnja,112.0,3.0,0,495000,2026-12-15
 Visoko,ZDK,Stan 72 m2 - TROSOBAN - VISOKO - LUKE,72.0,3.0,0,210000,2026-12-15
 Visoko,ZDK,Stanovi i apartmani Visoko 36m2,36.0,1.0,0,155000,2026-12-15
