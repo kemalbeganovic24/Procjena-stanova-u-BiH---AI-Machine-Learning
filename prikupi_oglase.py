@@ -30,7 +30,7 @@ RE_SOBE = re.compile(r"\((\d+(?:[.,]\d)?)\)\s*$")
 RE_CIJENA = re.compile(r"^([\d.]+)\s*KM$")
 RE_VRIJEME = re.compile(r"^prije \d+")
 
-KOLONE = ["grad", "naslov", "kvadratura", "broj_soba", "novogradnja",
+KOLONE = ["grad", "regija", "naslov", "kvadratura", "broj_soba", "novogradnja",
           "cijena_km", "datum_prikupljanja"]
 
 
@@ -78,7 +78,8 @@ def grad_iz_naziva(putanja):
 
 
 def main(folder="sirovi", izlaz="data/stanovi_olx.csv"):
-    fajlovi = sorted(glob.glob(os.path.join(folder, "*.txt")))
+    # Traži .txt i u podfolderima (npr. sirovi/ZDK/Zenica.txt)
+    fajlovi = sorted(glob.glob(os.path.join(folder, "**", "*.txt"), recursive=True))
     if not fajlovi:
         sys.exit(f"Nema .txt fajlova u folderu '{folder}/'. Pogledaj upute na vrhu skripte.")
 
@@ -89,6 +90,9 @@ def main(folder="sirovi", izlaz="data/stanovi_olx.csv"):
 
     for putanja in fajlovi:
         grad = grad_iz_naziva(putanja)
+        # Regija/kanton = naziv podfoldera (prazno ako je fajl direktno u sirovi/)
+        roditelj = os.path.basename(os.path.dirname(putanja))
+        regija = "" if os.path.abspath(os.path.dirname(putanja)) == os.path.abspath(folder) else roditelj
         with open(putanja, encoding="utf-8") as f:
             oglasi = parsiraj_tekst(f.read(), grad)
         print(f"{putanja}: {len(oglasi)} oglasa pronađeno ({grad})")
@@ -110,6 +114,7 @@ def main(folder="sirovi", izlaz="data/stanovi_olx.csv"):
                 continue
             vidjeni.add(kljuc)
             o["datum_prikupljanja"] = danas
+            o["regija"] = regija
             svi.append({k: o[k] for k in KOLONE})
 
     # Dodaj na postojeći CSV (da možeš skupljati više dana), bez duplikata
