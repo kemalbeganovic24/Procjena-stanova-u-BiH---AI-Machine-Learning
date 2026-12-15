@@ -1,0 +1,1 @@
+Nema oglasa = 0
