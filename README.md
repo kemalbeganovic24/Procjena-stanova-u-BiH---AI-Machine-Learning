@@ -1,4 +1,4 @@
-# 🏠 Procjena cijena stanova u BiH: Machine Learning
+# Procjena cijena stanova u BiH: Machine Learning
 
 Model mašinskog učenja koji procjenjuje cijenu stana u KM na osnovu grada, regije, kvadrature, broja soba i ključnih riječi iz naslova oglasa. Treniran je na **stvarnim oglasima sa olx.ba** prikupljenim iz cijele Bosne i Hercegovine.
 
