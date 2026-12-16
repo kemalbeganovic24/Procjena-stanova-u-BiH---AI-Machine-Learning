@@ -107,4 +107,4 @@ Python · pandas · NumPy · scikit-learn · Matplotlib · Jupyter · Streamlit 
 
 ## Autor
 - Kemal Beganović - Student 3. godine softverskog inženjerstva - Politehnički fakultet Univerziteta u Zenici
-- Podaci su skupljeni sa OLX stranice u periodu od 10.12.2026. godine do 15.12.2026.
+- Podaci su skupljeni u periodu od 10.12.2026. godine do 15.12.2026. godine.
