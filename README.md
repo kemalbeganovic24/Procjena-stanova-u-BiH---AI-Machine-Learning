@@ -104,3 +104,7 @@ Model ne zna sprat, stanje zgrade ni tačno naselje unutar grada, pa je procjena
 ## Tehnologije
 
 Python · pandas · NumPy · scikit-learn · Matplotlib · Jupyter · Streamlit · Git
+
+## Autor
+- Kemal Beganović - Student 3. godine softverskog inženjerstva - Politehnički fakultet Univerziteta u Zenici
+- Podaci su skupljeni sa OLX stranice u periodu od 10.12.2026. godine do 15.12.2026.
