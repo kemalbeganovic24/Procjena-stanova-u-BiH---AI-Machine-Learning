@@ -2,7 +2,7 @@
 
 Model mašinskog učenja koji procjenjuje cijenu stana u KM na osnovu grada, regije, kvadrature, broja soba i ključnih riječi iz naslova oglasa. Treniran je na **stvarnim oglasima sa olx.ba** prikupljenim iz cijele Bosne i Hercegovine.
 
-**Probaj aplikaciju:** [procjena-stanova.streamlit.app](https://procjena-stanova.streamlit.app) <!-- zamijeni pravim linkom nakon objave -->
+**Probaj aplikaciju:** [procjena-stanova-u-bih.streamlit.app](https://procjena-stanova-u-bih.streamlit.app)
 
 ![Cijene po regijama](images/cijene_po_regiji.png)
 
