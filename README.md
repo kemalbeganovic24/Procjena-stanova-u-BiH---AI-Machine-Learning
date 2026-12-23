@@ -1,8 +1,10 @@
 # Procjena cijena stanova u BiH: Machine Learning
 
-Model mašinskog učenja koji procjenjuje cijenu stana u KM na osnovu grada, regije, kvadrature, broja soba i ključnih riječi iz naslova oglasa. Treniran je na **stvarnim oglasima sa olx.ba** prikupljenim iz cijele Bosne i Hercegovine.
+Model mašinskog učenja koji procjenjuje cijenu stana u KM na osnovu grada, općine (za Sarajevo), regije, kvadrature, broja soba i osobina iz teksta oglasa. Treniran je na **2.474 stvarna oglasa** sa olx.ba i GoHome.ba iz cijele Bosne i Hercegovine, koje sam sam prikupio i očistio.
 
-**Probaj aplikaciju:** [procjena-stanova-u-bih.streamlit.app](https://procjena-stanova-u-bih.streamlit.app)
+Model radi na tri mjesta: u Jupyter notebooku, kao **Streamlit web aplikacija** i kao **iOS aplikacija** sa Core ML-om, koja radi i bez interneta.
+
+🔗 **Probaj aplikaciju:** [procjena-stanova-u-bih.streamlit.app](https://procjena-stanova-u-bih.streamlit.app)
 
 ![Cijene po regijama](images/cijene_po_regiji.png)
 
@@ -10,62 +12,90 @@ Model mašinskog učenja koji procjenjuje cijenu stana u KM na osnovu grada, reg
 
 | | |
 |---|---|
-| **Podaci** | 619 oglasa nakon čišćenja, 74 grada, 16 kantona/regija (FBiH, RS, Brčko distrikt) |
-| **Najbolji model** | Ridge regresija nad logaritmom cijene |
-| **Tipična greška** | 12,8% (medijan, 5-fold cross-validation) |
-| **R²** | 0,65 |
+| **Podaci** | 2.474 oglasa nakon čišćenja (1.897 olx.ba + 577 GoHome.ba), 77 gradova, FBiH, RS i Brčko distrikt |
+| **Period oglasa** | januar 2025 – decembar 2026 |
+| **Najbolji model** | Gradient Boosting nad logaritmom cijene, sa općinom za Sarajevo |
+| **R²** | 0,76 |
+| **Tipična greška** | 13,4% (medijan, 5-fold cross-validation) |
 
 ## Rezultati
 
-Svi modeli su ocijenjeni **5-fold cross-validationom**: svaki oglas je jednom bio u testnom skupu.
+Svi modeli su ocijenjeni **5-fold cross-validationom**, tako da je svaki oglas jednom bio u testnom skupu.
 
-| Model | MAE (KM) | R² |
-|---|---|---|
-| Baseline (prosječna cijena) | 94.161 | −0,02 |
-| **Ridge regresija (log)** | **45.116** | **0,65** |
-| Random Forest (log) | 48.078 | 0,64 |
-| Gradient Boosting (log) | 48.298 | 0,65 |
+| Model | MAE (KM) | R² | Medijan greške |
+|---|---|---|---|
+| Baseline (prosječna cijena) | 118.609 | 0,00 | 37,0% |
+| Ridge regresija (log) | 52.447 | 0,75 | 13,5% |
+| Gradient Boosting (log) | 50.934 | 0,76 | 13,8% |
+| Ridge (log) + općina | 51.489 | 0,76 | 13,3% |
+| **Gradient Boosting (log) + općina** | **50.168** | **0,76** | **13,4%** |
 
-- Za **polovinu stanova** model promaši za manje od 13%, a za **65%** stanova za manje od 20%.
-- Jednostavna Ridge regresija je jednako dobra kao složeniji modeli (Random Forest, Gradient Boosting), jer na ~600 oglasa stabla nemaju dovoljno podataka da pokažu prednost.
+- Svi modeli su višestruko bolji od baselinea, ali razlike između Ridge regresije i Gradient Boostinga su male. Na ovoliko podataka jednostavan linearni model je skoro jednako dobar kao stabla.
+- Podaci o liftu, balkonu, grijanju i spratu skoro ništa nisu popravili, pa ih aplikacije ne koriste.
 
-### Analiza grešaka
+### Općina u Sarajevu
 
-![Analiza grešaka](images/analiza_gresaka.png)
+![Sarajevo po općinama](images/opcine_sarajevo.png)
 
-Model najviše griješi kod:
-- **stanova u selima i devastiranih stanova** (npr. Vareš Majdan, Miljevina), koji su mnogo jeftiniji od prosjeka grada
-- **luksuznih stanova** (penthouse, Roof Gardens Trebević), jer naslov ne opisuje koliko su ekskluzivni
-- **pogrešno unesenih podataka** u oglasu (npr. naslov kaže 61 m², a oglas 29 m²)
-- **kantona s vrlo malo oglasa** (K10, PK, BPK imaju po 2–4 oglasa), gdje model nema iz čega učiti
+Za Sarajevo je sam grad preširok pojam: kvadrat u Novom Gradu je oko 1.000 KM jeftiniji nego u Centru. Kad model dobije općinu, srednja greška za sarajevske stanove pada sa **15,3% na 14,4%** (MAE sa 80.930 na 77.732 KM). Općina se koristi samo za Sarajevo, jer drugi gradovi nemaju dovoljno oglasa po općini.
 
-### Šta utiče na cijenu
+### Gdje model griješi
 
-![Uticaj osobina i regija](images/uticaj_osobina.png)
+- **Luksuzni stanovi i penthouse**: tekst oglasa ne opisuje koliko je stan ekskluzivan.
+- **Stari ili devastirani stanovi u manjim mjestima**: mnogo su jeftiniji od prosjeka grada.
+- **Pogrešno uneseni podaci u oglasu**: npr. naslov kaže 61 m², a opis 29 m².
+- **Kantoni sa malo oglasa** (Posavski, Bosansko-podrinjski, Zapadnohercegovački i Kanton 10 imaju po 1–2 oglasa): model nema iz čega učiti.
 
-Kod istog grada i kvadrature, oglasi s riječima *garaža/parking*, *namješten* i *luksuz* u naslovu su 10–20% skuplji. Najskuplje regije su Kanton Sarajevo i Hercegovačko-neretvanski kanton.
+## Šta sam otkrio u podacima
+
+- **Masovno ponovo objavljeni stari oglasi.** Na GoHome.ba je 122 oglasa sa nekretnine.ba imalo isti datum, a stare cijene iz ranijih godina. Zbog njih su cijene sa GoHome-a izgledale upola niže nego na olx.ba. Pravilo koje to hvata: više od 25 oglasa istog izvora istog dana se uklanja.
+- **„Na upit" kod novogradnje.** Svi oglasi većeg investitora na olx.ba (74 oglasa) nemaju cijenu, pa ne mogu ući u model.
+- **Isti stan na više portala.** Duplikati se prepoznaju po gradu, cijeni, kvadraturi i početku opisa.
+- **Iznajmljivanje i nepotpuni oglasi.** Od sirovih stranica olx.ba preskočeno je 1.560 oglasa za iznajmljivanje, 1.273 bez cijene i 143 nepotpuna.
+
+## Poređenje sa zvaničnom statistikom
+
+Prema Agenciji za statistiku BiH, prosječna cijena **prodatih novih stanova** u Q2 2026 bila je **3.311 KM/m²** (7,3% više nego godinu ranije). Medijan u mojim podacima je **4.298 KM/m²**. Razlika ima tri razloga:
+
+1. **Tražena, a ne prodajna cijena.** Oglas pokazuje koliko prodavač traži, a kupac se često spusti.
+2. **Više Sarajeva.** Oko 40% oglasa je iz Kantona Sarajevo, gdje je kvadrat najskuplji (medijan 5.600 KM/m²).
+3. **Različita grupa stanova.** Statistika gleda samo nove stanove, a moji podaci uključuju i polovne.
+
+## Ograničenja
+
+- Model predviđa **traženu cijenu iz oglasa**, ne stvarnu prodajnu cijenu.
+- Oglasi su prikupljeni **ručno kopiranjem stranica**, pa je to snimak tržišta u jednom trenutku. Za nove podatke postupak treba ponoviti.
+- Lokacija je gruba: grad, općina za Sarajevo i regija. Ulica, sprat i stanje zgrade nisu u modelu.
+- Za manje gradove ima malo oglasa, pa je procjena tamo nesigurnija.
+- iOS aplikacija koristi model istreniran u **Create ML-u** (Apple bira algoritam automatski), pa njeni brojevi nisu isti kao brojevi iz notebooka.
+- Validacija je nasumična (cross-validation). Provjera na najnovijim oglasima, odvojenim po vremenu, još nije urađena.
 
 ## Šta projekat pokazuje
 
-- **Prikupljanje podataka:** vlastita Python skripta (`prikupi_oglase.py`) pretvara tekst stranice olx.ba u CSV, a regiju uzima iz strukture foldera
-- **Čišćenje podataka:** spajanje različitih naziva istog grada (`Brcko` / `Brčko`), uklanjanje 184 duplikata, grešaka u cijenama i oglasa iz inostranstva
-- **Feature engineering:** regija i entitet, ključne riječi iz naslova (novogradnja, renoviran, namješten, centar, garaža, planina, luksuz), log transformacija
-- **Modeliranje:** Ridge regresija s regularizacijom, Random Forest, Gradient Boosting i poređenje uz cross-validation
-- **Analiza grešaka i interpretacija modela**
-- **Web aplikacija:** Streamlit (`app.py`)
+- **Prikupljanje podataka:** Python skripte (`prikupi_oglase.py`, `prikupi_gohome.py`) koje tekst stranica pretvaraju u CSV. Regija se uzima iz strukture foldera, a općina iz imena fajla.
+- **Čišćenje podataka:** spajanje dva izvora, duplikati, outlieri po cijeni po m², masovno ponovo objavljeni oglasi.
+- **Feature engineering:** regija, entitet, općina, ključne riječi iz teksta (novogradnja, renoviran, namješten, centar, garaža, planina, luksuz), log transformacija cijene i kvadrature.
+- **Modeliranje:** Ridge, Random Forest i Gradient Boosting, poređenje uz cross-validation i baseline.
+- **Analiza grešaka i interpretacija modela.**
+- **Aplikacije:** Streamlit (`app.py`) i iOS (SwiftUI + Core ML).
 
 ## Struktura
 
 ```
 ├── app.py                     # Streamlit web aplikacija
-├── prikupi_oglase.py          # skripta: tekst sa olx.ba → CSV
-├── stanovi_olx.ipynb          # glavni notebook: pravi podaci, modeli, analiza grešaka
-├── stanovi_cijene.ipynb       # prvi notebook: osnove na sintetičkim podacima
-├── generisi_podatke.py        # generator sintetičkih podataka za vježbu
+├── prikupi_oglase.py          # tekst stranica olx.ba → data/stanovi_olx.csv
+├── prikupi_gohome.py          # tekst stranica GoHome.ba → data/stanovi_gohome.csv
+├── stanovi_v4.ipynb           # glavni notebook: olx + GoHome, općine, modeli
+├── stanovi_v3.ipynb           # spajanje olx.ba i GoHome.ba
+├── stanovi_olx.ipynb          # V2: samo olx.ba
+├── stanovi_cijene.ipynb       # V1: osnove na sintetičkim podacima
 ├── data/
-│   ├── stanovi_olx.csv        # sirovi prikupljeni oglasi
-│   └── stanovi_ocisceno.csv   # očišćeni podaci (koristi ih app.py)
-├── sirovi/                    # kopirani tekst stranica, po kantonima/regijama
+│   ├── stanovi_olx.csv        # sirovi oglasi sa olx.ba
+│   ├── stanovi_gohome.csv     # sirovi oglasi sa GoHome.ba
+│   ├── stanovi_v3_svi.csv     # spojeni i očišćeni oglasi sa svim kolonama
+│   └── stanovi_ocisceno.csv   # podaci za app.py i Create ML
+├── sirovi/                    # kopirane stranice olx.ba, po kantonima i regijama
+├── sirovi_gohome/             # kopirane stranice GoHome.ba
 ├── images/
 └── requirements.txt
 ```
@@ -75,36 +105,20 @@ Kod istog grada i kvadrature, oglasi s riječima *garaža/parking*, *namješten*
 ```bash
 pip install -r requirements.txt
 
-# 1. (opcionalno) ponovo napravi CSV iz fajlova u sirovi/
+# 1. (opcionalno) ponovo napravi CSV iz kopiranih stranica
 python prikupi_oglase.py
+python prikupi_gohome.py
 
-# 2. notebook: čišćenje, modeli, analiza; pravi data/stanovi_ocisceno.csv
-jupyter notebook stanovi_olx.ipynb
+# 2. otvori stanovi_v4.ipynb i pokreni sve ćelije (Run All)
 
-# 3. web aplikacija
+# 3. pokreni web aplikaciju
 streamlit run app.py
 ```
 
-## O podacima
-
-- Oglasi su prikupljeni u decembru 2026. sa olx.ba (kategorija *Stanovi i apartmani*, samo prodaja).
-- Oglasi s cijenom **"Na upit"** nisu korišteni. Takvih je bilo preko 500, uglavnom od agencija i investitora.
-- **Zapadnohercegovački kanton nije uključen:** svih 74 prikupljena oglasa (Široki Brijeg, Ljubuški, Grude, Posušje) imaju cijenu "Na upit".
-- Cijene su **tražene cijene iz oglasa**, a ne stvarne cijene po kojima su stanovi prodani.
-- `data/stanovi_bih.csv` je sintetički dataset korišten samo za učenje u `stanovi_cijene.ipynb`.
-
-## Ograničenja i plan
-
-Model ne zna sprat, stanje zgrade ni tačno naselje unutar grada, pa je procjena okvirna.
-
-- [ ] Naselje iz naslova oglasa (Grbavica, Stup, Marijin Dvor, Dobrinja...)
-- [ ] Više oglasa iz manjih gradova
-- [ ] iOS aplikacija (Create ML → Core ML → SwiftUI)
-
 ## Tehnologije
 
-Python · pandas · NumPy · scikit-learn · Matplotlib · Jupyter · Streamlit · Git
+Python · pandas · NumPy · scikit-learn · Matplotlib · Jupyter · Streamlit · Create ML · Core ML · SwiftUI
 
-## Autor
-- Kemal Beganović - Student 3. godine softverskog inženjerstva - Politehnički fakultet Univerziteta u Zenici
-- Podaci su skupljeni u periodu od 10.12.2026. godine do 15.12.2026. godine.
+---
+
+Napravio **Kemal Beganović**, student softverskog inženjerstva, Politehnički fakultet Univerziteta u Zenici.
