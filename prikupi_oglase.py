@@ -78,7 +78,7 @@ def grad_iz_naziva(putanja):
 
 
 def main(folder="sirovi", izlaz="data/stanovi_olx.csv"):
-    # Traži .txt i u podfolderima (npr. sirovi/ZDK/Zenica.txt)
+    # Traži .txt i u podfolderima (npr. sirovi/ZDK/Zenica_1.txt)
     fajlovi = sorted(glob.glob(os.path.join(folder, "**", "*.txt"), recursive=True))
     if not fajlovi:
         sys.exit(f"Nema .txt fajlova u folderu '{folder}/'. Pogledaj upute na vrhu skripte.")

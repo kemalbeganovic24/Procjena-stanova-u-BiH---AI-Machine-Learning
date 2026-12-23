@@ -1,4 +1,4 @@
-Preskoči na sadržaj
+
 PIK
 Početna
 Kategorije
@@ -9,21 +9,15 @@ Blog
 Sigurnost
 Više
 
-1
-
-KE
-Kemal244
-Lični profil
 
 Pretraži oglase
-Pretraži Golf 7
-
 AI pretraga
 Odaberi:
 Stanje
+Vrsta oglasa
 Broj soba
 Kvadrata
-Filteri (4)
+Filteri (3)
 Kategorija
 Lokacija
 Blizu mene
@@ -35,19 +29,21 @@ Mostar
 Cijena
 Cijena u KM
 Cijena u KM od
-Od
+
 KM
 Cijena u KM do
-Do
+
 KM
 Prodavač
-
 
 Svi
 
 Privatno
 
 PIK shop
+Samo aukcije
+Samo oglasi na aukciji
+
 Mapa
 
 Karakteristike
@@ -56,9 +52,7 @@ Stanje
 Sve opcije
 Vrsta oglasa
 
-Dodaj ili izmijeni odabir
-Prodaja
-
+Sve opcije
 Broj soba
 
 Sve opcije
@@ -66,9 +60,9 @@ Kvadrata
 
 Kvadrata
 Kvadrata od
-Od
+
 Kvadrata do
-Do
+
 Opremljenost
 
 Sve opcije
@@ -100,9 +94,9 @@ Kvadratura balkona
 
 Kvadratura balkona
 Kvadratura balkona od
-Od
+
 Kvadratura balkona do
-Do
+
 Dodatne opcije
 
 Garaža
@@ -150,7 +144,6 @@ Premium filteri
 Svi oglasi
 Datum objave
 Datum objave
-Sve
 
 Plaćanje i ostale opcije
 
@@ -168,428 +161,436 @@ Besplatna PIK dostava
 
 Samo PIK shopovi
 Stanovi i apartmani – Mostar
-53 oglasa
-
+72 oglasa
 Prati ovu pretragu
 Obavijest za nove oglase.
-
 Sortiraj oglase
-Preporučeno
 
-Komforan stan 58m2 (avenija) — fotografija 1
-Izdvojeno
-
-Fotografija 1 od 5
-Komforan stan 58m2 (avenija)
-58 ㎡
-jednosoban (1)
-prije 4 h
-230.000 KM
-Mostarka, dvosoban stan — fotografija 1
-Izdvojeno
-
-Fotografija 1 od 5
-Mostarka, dvosoban stan
-65 ㎡
-dvosoban (2)
-Novogradnja
-prije 6 h
-219.000 KM
-Stan Mostar 77m2 — fotografija 1
-Izdvojeno
-
-Fotografija 1 od 5
-Stan Mostar 77m2
-77 ㎡
-dvosoban (2)
-prije 12 h
-277.000 KM
-PRODAJA Trosoban Stan/Mostar 107m2 — fotografija 1
-Izdvojeno
-
-Fotografija 1 od 5
-PRODAJA Trosoban Stan/Mostar 107m2
-107 ㎡
-trosoban (3)
-Jučer
-470.000 KM
-PRODAJE SE RENOVIRAN ČETVEROSOBAN STAN 100 m2 - TOP LOKACIJA! — fotografija 1
-
-Fotografija 1 od 5
-PRODAJE SE RENOVIRAN ČETVEROSOBAN STAN 100 m2 - TOP LOKACIJA!
-100 ㎡
-Četverosoban (4)
-prije 1 h
-500.000 KM
-Prodajem garsonjeru u Mostaru C2 PROJECT 23m2 — fotografija 1
-
-Fotografija 1 od 5
-Prodajem garsonjeru u Mostaru C2 PROJECT 23m2
-25 ㎡
-garsonjera
-prije 11 h
-145.000 KM
-Prodaje useljiv dvosoban stan u kvartu Bišće polje u Mostaru — fotografija 1
-
-Fotografija 1 od 5
-Prodaje useljiv dvosoban stan u kvartu Bišće polje u Mostaru
-71 ㎡
-dvosoban (2)
-prije 12 h
-165.000 KM
-Stan u ulici Gojka Vukovića u Mostaru 83m2 — fotografija 1
-
-Fotografija 1 od 5
-Stan u ulici Gojka Vukovića u Mostaru 83m2
-83 ㎡
-dvosoban (2)
-prije 12 h
-399.000 KM
-Stan Mostar 71m2 — fotografija 1
-
-Fotografija 1 od 5
-Stan Mostar 71m2
-71 ㎡
-dvosoban (2)
-prije 12 h
-248.500 KM
-Prodaje se dvosoban stan 88 m2 u Splitskoj s predivnim pogledom — fotografija 1
-
-Fotografija 1 od 5
-Prodaje se dvosoban stan 88 m2 u Splitskoj s predivnim pogledom
-88 ㎡
-dvosoban (2)
-Jučer
-355.000 KM
-Prodaje se dvosoban namješten stan u Ulici Kralja Tvrtka — fotografija 1
-
-Fotografija 1 od 5
-Prodaje se dvosoban namješten stan u Ulici Kralja Tvrtka
-85 ㎡
-dvosoban (2)
-Jučer
-380.000 KM
-Stan u Splitskoj ulici u Mostara (73m2) — fotografija 1
-
-Fotografija 1 od 5
-Stan u Splitskoj ulici u Mostara (73m2)
-73 ㎡
-dvosoban (2)
-Jučer
-312.000 KM
-PRODAJA STANA u Vatikanu 90 m2 — fotografija 1
-
-Fotografija 1 od 5
-PRODAJA STANA u Vatikanu 90 m2
-90 ㎡
-dvosoban (2)
-Dostupno odmah
-prije 2 dana
-370.000 KM
-Stan u ulici BNR u Mostaru (71m2) — fotografija 1
-
-Fotografija 1 od 5
-Stan u ulici BNR u Mostaru (71m2)
-71 ㎡
-jednosoban (1)
-prije 2 dana
-368.000 KM
-Komforan stan - centar grada — fotografija 1
-
-Fotografija 1 od 5
-Komforan stan - centar grada
-124 ㎡
-Četverosoban (4)
-−2%
-prije 2 dana
-450.000 KM
-Akcijska cijena:440.000 KM
-Stan Mostar
-Stan Mostar
-99 ㎡
-trosoban (3)
-prije 3 dana
-Na upit
-Stan u Ulici braće Fejića u Mostaru - 500 m od Starog grada — fotografija 1
-
-Fotografija 1 od 5
-Stan u Ulici braće Fejića u Mostaru - 500 m od Starog grada
-86 ㎡
-trosoban (3)
-prije 3 dana
-Na upit
-Stan Mostar — fotografija 1
-
-Fotografija 1 od 5
-Stan Mostar
-103 ㎡
-trosoban (3)
-Dostupno odmah
-prije 3 dana
-325.000 KM
-Trosoban stan 73 m2 s prostranim balkonom - Hills Residence 3 — fotografija 1
-
-Fotografija 1 od 5
-Trosoban stan 73 m2 s prostranim balkonom - Hills Residence 3
-72.92 ㎡
-trosoban (3)
-Dostupno odmah
-prije 4 dana
-Na upit
-Stan od 68m2 - zgrada "Mostarka" — fotografija 1
-
-Fotografija 1 od 5
-Stan od 68m2 - zgrada "Mostarka"
-68 ㎡
-jednosoban (1)
-prije 5 dana
-240.000 KM
-Prodaja, dvosoban stan sa terasom,Splitska ulica — fotografija 1
-
-Fotografija 1 od 5
-Prodaja, dvosoban stan sa terasom,Splitska ulica
-86 ㎡
-dvosoban (2)
-Dostupno odmah
-prije 5 dana
-350.000 KM
-Stan u Hadžajlića sokaku u Mostaru 93m2 — fotografija 1
-
-Fotografija 1 od 5
-Stan u Hadžajlića sokaku u Mostaru 93m2
-93 ㎡
-dvosoban (2)
-prije 5 dana
-375.000 KM
-Stan u ulici Tina Ujevića u Ljubuškom (62m2) — fotografija 1
-
-Fotografija 1 od 5
-Stan u ulici Tina Ujevića u Ljubuškom (62m2)
-62 ㎡
-dvosoban (2)
-prije 5 dana
-167.000 KM
-Stan Mostar kod Starog Mosta - 53m2 — fotografija 1
-
-Fotografija 1 od 5
-Stan Mostar kod Starog Mosta - 53m2
-53 ㎡
-dvosoban (2)
-−3%
-Renovirano
-prije 6 dana
-299.000 KM
-Akcijska cijena:289.000 KM
-Stan na TOP LOKACIJI — fotografija 1
-
-Fotografija 1 od 5
-Stan na TOP LOKACIJI
-50 ㎡
-trosoban (3)
-prije 7 dana
-325.000 KM
-Stanovi i apartmani Blidinje 48m2 — fotografija 1
-
-Fotografija 1 od 5
-Stanovi i apartmani Blidinje 48m2
-48 ㎡
-jednosoban (1)
-prije 7 dana
-Na upit
-Stan u ulici Trg Ivana Krndelja zgrada Bejrut (83,36m2) — fotografija 1
-
-Fotografija 1 od 5
-Stan u ulici Trg Ivana Krndelja zgrada Bejrut (83,36m2)
-83 ㎡
-trosoban (3)
-prije 7 dana
-350.000 KM
-MAKARSKA - trosoban stan s garažom u samom centru — fotografija 1
-
-Fotografija 1 od 2
-MAKARSKA - trosoban stan s garažom u samom centru
-81.52 ㎡
-trosoban (3)
-Dostupno odmah
-prije 7 dana
-1.304.000 KM
-Trosoban Stan 79 m2 1.02 Novogradnja Mostar M.Tita Extra Cijena — fotografija 1
-
-Fotografija 1 od 5
-Trosoban Stan 79 m2 1.02 Novogradnja Mostar M.Tita Extra Cijena
-Novo
-79 ㎡
-trosoban (3)
-Dostupno odmah
-prije 7 dana
-Na upit
-Jednoiposoban Stan 1.06 57,80 m2 Novogradnja Mostar M.Tita — fotografija 1
-
-Fotografija 1 od 5
-Jednoiposoban Stan 1.06 57,80 m2 Novogradnja Mostar M.Tita
-57.8 ㎡
-jednoiposoban (1.5)
-prije 7 dana
-Na upit
-Dvosoban Stan 1.05 65,50 m2 Novogradnja Mostar M.Tita — fotografija 1
-
-Fotografija 1 od 5
-Dvosoban Stan 1.05 65,50 m2 Novogradnja Mostar M.Tita
-65.5 ㎡
-dvosoban (2)
-prije 7 dana
-Na upit
-Jednosoban Stan 1.03-1.04 56,70 m2  Novogradnja Mostar M.Tita — fotografija 1
-
-Fotografija 1 od 5
-Jednosoban Stan 1.03-1.04 56,70 m2 Novogradnja Mostar M.Tita
-56.7 ㎡
-jednosoban (1)
-prije 7 dana
-Na upit
-Kartel ,TROSOBAN STAN/MOSTAR /CENTAR/130M2 — fotografija 1
-
-Fotografija 1 od 5
-Kartel ,TROSOBAN STAN/MOSTAR /CENTAR/130M2
-130 ㎡
-trosoban (3)
-Dostupno odmah
-prije 8 dana
-Na upit
-PIK
-Fotografija nije dostupna
-Stanovi i apartmani Mostar 32m2
-32 ㎡
-garsonjera
-prije 12 dana
-Na upit
-Garsonijera, useljiva, namjestena — fotografija 1
-
-Fotografija 1 od 5
-Garsonijera, useljiva, namjestena
-35 ㎡
-garsonjera
-prije 13 dana
-119.000 KM
-Stan Mostar (jednosoban) 40 kvadrata — fotografija 1
-
-Fotografija 1 od 4
-Stan Mostar (jednosoban) 40 kvadrata
-40 ㎡
-jednosoban (1)
-Dostupno odmah
-prije 13 dana
-199.999 KM
-Stanovi i apartmani Mostar 109m2 — fotografija 1
-
-Fotografija 1 od 5
-Stanovi i apartmani Mostar 109m2
-109 ㎡
-trosoban (3)
-prije 14 dana
-450.000 KM
-Dvosoban stan na atraktivnoj lokaciji — fotografija 1
-
-Fotografija 1 od 5
-Dvosoban stan na atraktivnoj lokaciji
-61 ㎡
-dvosoban (2)
-prije 15 dana
-250.000 KM
-PIK
-Fotografija nije dostupna
-Stanovi i apartmani Mostar 45m2
-45 ㎡
-jednosoban (1)
-prije 15 dana
-200.000 KM
 Stanovi i apartmani Mostar 80.99m2 — fotografija 1
-
+Izdvojeno
 Fotografija 1 od 5
 Stanovi i apartmani Mostar 80.99m2
 80.99 ㎡
 dvosoban (2)
-prije 15 dana
+prije 17 min
 Na upit
-Stan Mostar — fotografija 1
-
+Stanovi i apartmani Mostar — fotografija 1
+Izdvojeno
 Fotografija 1 od 5
-Stan Mostar
-100 ㎡
+Stanovi i apartmani Mostar
+74 ㎡
 dvosoban (2)
-Dostupno odmah
-prije 16 dana
-Na upit
-Stan Mostar / Novogradnja / 46m2 — fotografija 1
-
+Iznajmljivanje
+prije 1 h
+1.000 KM
+Stanovi i apartmani Mostar 30m2 — fotografija 1
 Fotografija 1 od 5
-Stan Mostar / Novogradnja / 46m2
-46 ㎡
+Stanovi i apartmani Mostar 30m2
+30 ㎡
 jednosoban (1)
-prije 17 dana
-Na upit
-Stanovi i apartmani Mostar 60m2 — fotografija 1
-
-Fotografija 1 od 5
-Stanovi i apartmani Mostar 60m2
-60 ㎡
-dvosoban (2)
-prije 18 dana
-Na upit
-Stan Mostar Avenija — fotografija 1
-
-Fotografija 1 od 3
-Stan Mostar Avenija
-53 ㎡
-jednosoban (1)
-prije 18 dana
-Na upit
+Iznajmljivanje
+Upravo sada
+700 KM
 Stan Mostar, Zalik centar, prvi sprat, bez tereta, prodaja — fotografija 1
-
 Fotografija 1 od 5
 Stan Mostar, Zalik centar, prvi sprat, bez tereta, prodaja
 60 ㎡
 dvosoban (2)
 Dostupno odmah
-prije 19 dana
+prije 1 h
 255.000 KM
-Stanovi i apartmani Mostar 109.89m2 — fotografija 1
-
-Fotografija 1 od 2
-Stanovi i apartmani Mostar 109.89m2
-109.89 ㎡
-trosoban (3)
-prije 20 dana
-585.000 KM
-(Prodaja) Četverosoban dvoetažni stan Šemovac — fotografija 1
-
+Komforan stan - centar grada — fotografija 1
 Fotografija 1 od 5
-(Prodaja) Četverosoban dvoetažni stan Šemovac
-115 ㎡
+Komforan stan - centar grada
+124 ㎡
 Četverosoban (4)
-Renovirano
-prije 22 dana
-Na upit
-Novogradnja Mostar STAN S5 - 56,10 m2 — fotografija 1
-
+−2%
+Dostupno odmah
+prije 5 h
+450.000 KM
+Akcijska cijena: 440.000 KM
+Dvosoban stan - Najam s uključenim režijama — fotografija 1
 Fotografija 1 od 5
-Novogradnja Mostar STAN S5 - 56,10 m2
-56.1 ㎡
+Dvosoban stan - Najam s uključenim režijama
+63 ㎡
+dvosoban (2)
+Iznajmljivanje
+Dostupno odmah
+prije 15 h
+1.500 KM
+Stanovi i apartmani Mostar 74m2 sa garazom 20 KMm2 — fotografija 1
+Fotografija 1 od 5
+Stanovi i apartmani Mostar 74m2 sa garazom 20 KMm2
+74 ㎡
 trosoban (3)
-prije 24 dana
-308.500 KM
+Jučer
+380.000 KM
+Prodajem Stan ili zamjena za kucu — fotografija 1
+Fotografija 1 od 5
+Prodajem Stan ili zamjena za kucu
+72 ㎡
+dvosoban (2)
+Dostupno odmah
+Jučer
+340.000 KM
+Trosoban stan 73 m2 s prostranim balkonom - Hills Residence 3 — fotografija 1
+Fotografija 1 od 5
+Trosoban stan 73 m2 s prostranim balkonom - Hills Residence 3
+72.92 ㎡
+trosoban (3)
+Dostupno odmah
+Jučer
+Na upit
+Stan od 68m2 - zgrada "Mostarka" — fotografija 1
+Fotografija 1 od 5
+Stan od 68m2 - zgrada "Mostarka"
+68 ㎡
+jednosoban (1)
+Dostupno odmah
+Jučer
+240.000 KM
+Stanovi i apartmani Mostar 57m2 — fotografija 1
+Fotografija 1 od 5
+Stanovi i apartmani Mostar 57m2
+57 ㎡
+jednosoban (1)
+Iznajmljivanje
+Jučer
+Na upit
+Stanovi i apartmani Mostar 51m2 — fotografija 1
+Fotografija 1 od 5
+Stanovi i apartmani Mostar 51m2
+51 ㎡
+dvosoban (2)
+prije 2 dana
+5.000 KM
+Stan Mostar — fotografija 1
+Fotografija 1 od 5
+Stan Mostar
+36 ㎡
+jednosoban (1)
+Iznajmljivanje
+Dostupno odmah
+prije 3 dana
+Na upit
+Jednosoban Stan 1.03-1.04 56,70 m2  Novogradnja Mostar M.Tita — fotografija 1
+Fotografija 1 od 5
+Jednosoban Stan 1.03-1.04 56,70 m2 Novogradnja Mostar M.Tita
+56.7 ㎡
+jednosoban (1)
+Novogradnja
+prije 3 dana
+Na upit
+Dvosoban Stan 1.05 65,50 m2 Novogradnja Mostar M.Tita — fotografija 1
+Fotografija 1 od 5
+Dvosoban Stan 1.05 65,50 m2 Novogradnja Mostar M.Tita
+65.5 ㎡
+dvosoban (2)
+Novogradnja
+prije 3 dana
+Na upit
+Jednoiposoban Stan 1.06 57,80 m2 Novogradnja Mostar M.Tita — fotografija 1
+Fotografija 1 od 5
+Jednoiposoban Stan 1.06 57,80 m2 Novogradnja Mostar M.Tita
+57.8 ㎡
+jednoiposoban (1.5)
+Novogradnja
+prije 3 dana
+Na upit
+Trosoban Stan 79 m2 1.02 Novogradnja Mostar M.Tita — fotografija 1
+Fotografija 1 od 5
+Trosoban Stan 79 m2 1.02 Novogradnja Mostar M.Tita
+Novo
+79 ㎡
+trosoban (3)
+Dostupno odmah
+Novogradnja
+prije 3 dana
+Na upit
+Garsonjera Mostar- Nova Godina — fotografija 1
+Fotografija 1 od 5
+Garsonjera Mostar- Nova Godina
+27 ㎡
+garsonjera
+Iznajmljivanje
+prije 4 dana
+Na upit
+Stan/apartman na dan MOSTAR — fotografija 1
+Fotografija 1 od 5
+Stan/apartman na dan MOSTAR
+25 ㎡
+garsonjera
+Iznajmljivanje
+prije 4 dana
+70 KM
+Stan u ulici Trg Ivana Krndelja zgrada Bejrut (83,36m2) — fotografija 1
+Fotografija 1 od 5
+Stan u ulici Trg Ivana Krndelja zgrada Bejrut (83,36m2)
+83 ㎡
+trosoban (3)
+prije 4 dana
+350.000 KM
+
+Iz ponude: arden_dobrinja
+Promovisano
+Arden Dobrinja
+Trosoban stan - Sarajevo - Dobrinja- Odmah useljivo 80.97m2
+Izdvojeno
+Trosoban stan - Sarajevo - Dobrinja- Odmah useljivo 80.97m2
+Upravo sada
+Na upit
+Trosoban stan Sarajevo Dobrinja 80.97 m2
+Izdvojeno
+Trosoban stan Sarajevo Dobrinja 80.97 m2
+Upravo sada
+Na upit
+Odmah useljivo - novogradnja - Dobrinja 80.97m2
+Izdvojeno
+Odmah useljivo - novogradnja - Dobrinja 80.97m2
+prije 48 min
+Na upit
+Mostarka, dvosoban stan — fotografija 1
+Fotografija 1 od 5
+Mostarka, dvosoban stan
+65 ㎡
+dvosoban (2)
+Novogradnja
+prije 4 dana
+219.000 KM
+MAKARSKA - trosoban stan s garažom u samom centru — fotografija 1
+Fotografija 1 od 2
+MAKARSKA - trosoban stan s garažom u samom centru
+81.52 ㎡
+trosoban (3)
+Dostupno odmah
+prije 5 dana
+1.304.000 KM
+Stan u ulici Gojka Vukovića u Mostaru 83m2 — fotografija 1
+Fotografija 1 od 5
+Stan u ulici Gojka Vukovića u Mostaru 83m2
+83 ㎡
+dvosoban (2)
+prije 5 dana
+399.000 KM
+Stan Mostar 75m2 — fotografija 1
+Fotografija 1 od 5
+Stan Mostar 75m2
+75 ㎡
+dvosoban (2)
+Iznajmljivanje
+prije 5 dana
+1.000 KM
+Stan za najam - Rondo — fotografija 1
+Fotografija 1 od 5
+Stan za najam - Rondo
+65 ㎡
+dvosoban (2)
+Iznajmljivanje
+prije 5 dana
+Na upit
+Stan u ulici BNR u Mostaru (71m2) — fotografija 1
+Fotografija 1 od 5
+Stan u ulici BNR u Mostaru (71m2)
+71 ㎡
+jednosoban (1)
+prije 6 dana
+368.000 KM
+Stan u ulici Tina Ujevića u Ljubuškom (62m2) — fotografija 1
+Fotografija 1 od 5
+Stan u ulici Tina Ujevića u Ljubuškom (62m2)
+62 ㎡
+dvosoban (2)
+prije 6 dana
+167.000 KM
+Stan u Hadžajlića sokaku u Mostaru 93m2 — fotografija 1
+Fotografija 1 od 5
+Stan u Hadžajlića sokaku u Mostaru 93m2
+93 ㎡
+dvosoban (2)
+prije 6 dana
+375.000 KM
+Stan u Splitskoj ulici u Mostara (73m2) — fotografija 1
+Fotografija 1 od 5
+Stan u Splitskoj ulici u Mostara (73m2)
+73 ㎡
+dvosoban (2)
+prije 6 dana
+312.000 KM
+Stan u ulici N.H.Hasana Zahirovića Lace, u naselju Musala, Mostar — fotografija 1
+Fotografija 1 od 5
+Stan u ulici N.H.Hasana Zahirovića Lace, u naselju Musala, Mostar
+89 ㎡
+dvosoban (2)
+prije 6 dana
+515.000 KM
+Stan u ulici Stjepana Radića u Mostaru (111 m2) — fotografija 1
+Fotografija 1 od 3
+Stan u ulici Stjepana Radića u Mostaru (111 m2)
+111 ㎡
+trosoban (3)
+prije 6 dana
+495.000 KM
+Prodaje se dvosoban stan 88 m2 u Splitskoj s predivnim pogledom — fotografija 1
+Fotografija 1 od 5
+Prodaje se dvosoban stan 88 m2 u Splitskoj s predivnim pogledom
+88 ㎡
+dvosoban (2)
+prije 6 dana
+355.000 KM
+PRODAJA STANA u Vatikanu 90 m2 — fotografija 1
+Fotografija 1 od 5
+PRODAJA STANA u Vatikanu 90 m2
+90 ㎡
+dvosoban (2)
+Dostupno odmah
+prije 6 dana
+370.000 KM
+Soba za studenta (autobuska stanica) — fotografija 1
+Fotografija 1 od 5
+Soba za studenta (autobuska stanica)
+97 ㎡
+trosoban (3)
+Iznajmljivanje
+prije 6 dana
+Na upit
+Kuća sa avlijom Stari Grad Mostar — fotografija 1
+Fotografija 1 od 5
+Kuća sa avlijom Stari Grad Mostar
+60 ㎡
+jednosoban (1)
+Iznajmljivanje
+Dostupno odmah
+prije 7 dana
+80 KM
+Stan/apartman Mostar — fotografija 1
+Fotografija 1 od 5
+Stan/apartman Mostar
+26 ㎡
+garsonjera
+Dostupno odmah
+prije 9 dana
+125.000 KM
+Stanovi i apartmani Mostar 80m2 — fotografija 1
+Fotografija 1 od 5
+Stanovi i apartmani Mostar 80m2
+80 ㎡
+trosoban (3)
+prije 9 dana
+408.000 KM
+REZERVIRANNNNNStanovi i apartmani Mostar 23m2 — fotografija 1
+Fotografija 1 od 5
+REZERVIRANNNNNStanovi i apartmani Mostar 23m2
+23 ㎡
+garsonjera
+prije 10 dana
+143.000 KM
+Stanovi i apartmani Mostar 35 m2 — fotografija 1
+Fotografija 1 od 5
+Stanovi i apartmani Mostar 35 m2
+35 ㎡
+jednosoban (1)
+Iznajmljivanje
+Dostupno odmah
+prije 10 dana
+500 KM
+Dvosoban stan Mostar 75m2
+Dvosoban stan Mostar 75m2
+75 ㎡
+dvosoban (2)
+Iznajmljivanje
+prije 10 dana
+1.300 KM
+
+Iz ponude: arden_dobrinja
+Promovisano
+Arden Dobrinja
+Trosoban stan - Sarajevo - Dobrinja- Odmah useljivo 80.97m2
+Izdvojeno
+Trosoban stan - Sarajevo - Dobrinja- Odmah useljivo 80.97m2
+Upravo sada
+Na upit
+Trosoban stan Sarajevo Dobrinja 80.97 m2
+Izdvojeno
+Trosoban stan Sarajevo Dobrinja 80.97 m2
+Upravo sada
+Na upit
+Odmah useljivo - novogradnja - Dobrinja 80.97m2
+Izdvojeno
+Odmah useljivo - novogradnja - Dobrinja 80.97m2
+prije 48 min
+Na upit
+Stan Mostar 77m2 — fotografija 1
+Fotografija 1 od 5
+Stan Mostar 77m2
+77 ㎡
+dvosoban (2)
+prije 11 dana
+277.000 KM
+PRODAJE SE RENOVIRAN ČETVEROSOBAN STAN 100 m2 - TOP LOKACIJA! — fotografija 1
+Fotografija 1 od 5
+PRODAJE SE RENOVIRAN ČETVEROSOBAN STAN 100 m2 - TOP LOKACIJA!
+100 ㎡
+Četverosoban (4)
+prije 12 dana
+500.000 KM
+Stan Mostar 80m2 — fotografija 1
+Fotografija 1 od 5
+Stan Mostar 80m2
+80 ㎡
+dvosoban (2)
+Iznajmljivanje
+prije 13 dana
+1.300 KM
+Prodaje useljiv dvosoban stan u kvartu Bišće polje u Mostaru — fotografija 1
+Fotografija 1 od 5
+Prodaje useljiv dvosoban stan u kvartu Bišće polje u Mostaru
+71 ㎡
+dvosoban (2)
+prije 13 dana
+165.000 KM
+Stan Mostar 71m2 — fotografija 1
+Fotografija 1 od 5
+Stan Mostar 71m2
+71 ㎡
+dvosoban (2)
+prije 13 dana
+248.500 KM
+PRODAJA Trosoban Stan/Mostar 107m2 — fotografija 1
+Fotografija 1 od 5
+PRODAJA Trosoban Stan/Mostar 107m2
+107 ㎡
+trosoban (3)
+prije 13 dana
+470.000 KM
+Stan Mostar Novogradnja — fotografija 1
+Fotografija 1 od 5
+Stan Mostar Novogradnja
+54 ㎡
+dvosoban (2)
+Iznajmljivanje
+prije 14 dana
+600 KM
+Stan Mostar
+Stan Mostar
+99 ㎡
+trosoban (3)
+prije 15 dana
+Na upit
 PIK
 Informacije i kontakt
+
 O nama
 Uslovi korištenja
 Online sigurnost
 Marketing
 Ostali linkovi
+
 PIK blog
 Shopovi
 Šta je PIK dostava
 Pridruži se PIK timu
 Vaš PIK
+
 PIK kredit
 Sigurnost i zaštita
 Privatnost podataka
@@ -597,17 +598,14 @@ Politika kolačića
 Novosti iz PIK svijeta
 Dobre prilike stižu i na email.
 Najnovije pogodnosti, korisni savjeti i akcije. Prijavi se na naš newsletter.
-
 Email adresa za newsletter*
-Tvoja email adresa
-Odjavi se kad god želiš. Pročitaj više o privatnosti podataka.
 
+Odjavi se kad god želiš. Pročitaj više o privatnosti podataka.
 Prati nas
 PIK uvijek uz tebe
 
 
 © 2009 – 2026 Pik d.o.o. Sva prava zadržana.
-
 Tema
 
 Svijetla
@@ -617,4 +615,4 @@ Tamna
 Sistem
 Privatnost
 Uslovi korištenja
-Pomoć(novi prozor)
+Pomoć (novi prozor)
